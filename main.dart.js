@@ -1568,7 +1568,7 @@ case 8:return"900"}return""},
 ch9(a,b){var s
 switch(a){case B.hS:return"left"
 case B.iK:return"right"
-case B.ba:return"center"
+case B.b7:return"center"
 case B.q4:return"justify"
 case B.np:switch(b.a){case 1:s="end"
 break
@@ -10581,7 +10581,7 @@ q=A.a([],r)
 p=A.a([],r)
 if(d3.cS(c2)==null)o=c1
 else{n=d3.cS(c2)
-o=new A.hp(A.aj(n.ga4(),n.ga1(),n.ga5(),0,0,0,0))}if(d3.gdR()===B.b9&&d3.cS(c3)==null&&!J.h(d0.h(0,"erinnerung_woche"),!1)&&o!=null)for(n=o.a,m=t.N,l=t.X,k=4;k<=41;++k){j=A.aj(n.ga4(),n.ga1(),n.ga5()+-280,0,0,0,0)
+o=new A.hp(A.aj(n.ga4(),n.ga1(),n.ga5(),0,0,0,0))}if(d3.gdR()===B.ba&&d3.cS(c3)==null&&!J.h(d0.h(0,"erinnerung_woche"),!1)&&o!=null)for(n=o.a,m=t.N,l=t.X,k=4;k<=41;++k){j=A.aj(n.ga4(),n.ga1(),n.ga5()+-280,0,0,0,0)
 i=A.aj(j.ga4(),j.ga1(),j.ga5()+k*7,0,0,0,0)
 h=A.aj(A.cO(i),A.da(i),A.hq(i),9,0,0,0)
 j=h.a
@@ -10589,7 +10589,7 @@ if(j<=d2.gdf())j=j===d2.gdf()&&h.b>d2.gel()
 else j=!0
 if(!j)continue
 j=s?A.b("{w} Wochen schwanger",A.y(["w",k],m,l)):A.b("Dein Wochen-Update",c1)
-q.push(new A.l4(9e5+k,h,c1,j,A.b("Schau dir an, was sich diese Woche bei euch tut.",c1),"/heute/woche/"+k))}if(d3.gdR()===B.b9&&d3.cS(c3)==null&&!J.h(d0.h(0,c4),!1)&&o!=null&&d3.gjI()===B.f4)for(n=[new A.el([80,31,A.b("Elternzeit ab der Geburt anmelden",c1),A.b("Wer ab der Geburt Elternzeit nimmt, meldet sie sp\xe4testens sieben Wochen vorher beim Arbeitgeber an.",c1)]),new A.el([81,33,A.b("Mutterschaftsgeld beantragen",c1),A.b("Die Bescheinigung \xfcber den Termin gibt es ab sieben Wochen vorher. Damit beantragst du das Geld bei der Krankenkasse.",c1)])],m=n.length,l=o.a,g=0;g<m;++g){j=n[g].a
+q.push(new A.l4(9e5+k,h,c1,j,A.b("Schau dir an, was sich diese Woche bei euch tut.",c1),"/heute/woche/"+k))}if(d3.gdR()===B.ba&&d3.cS(c3)==null&&!J.h(d0.h(0,c4),!1)&&o!=null&&d3.gjI()===B.f4)for(n=[new A.el([80,31,A.b("Elternzeit ab der Geburt anmelden",c1),A.b("Wer ab der Geburt Elternzeit nimmt, meldet sie sp\xe4testens sieben Wochen vorher beim Arbeitgeber an.",c1)]),new A.el([81,33,A.b("Mutterschaftsgeld beantragen",c1),A.b("Die Bescheinigung \xfcber den Termin gibt es ab sieben Wochen vorher. Damit beantragst du das Geld bei der Krankenkasse.",c1)])],m=n.length,l=o.a,g=0;g<m;++g){j=n[g].a
 f=j[0]
 e=j[1]
 d=j[2]
@@ -11453,13 +11453,13 @@ o=A.a([A.bt(e,A.a6(A.a([B.bSQ,new A.W(B.arV,A.a6(A.a([A.e(n,e,e,e,e,e,k==null?e:
 if(q!=null)B.f.D(o,A.a([B.a1,new A.aje(q,s,e)],j))
 o.push(B.a1)
 p=d.ch
-o.push(A.ct(A.ai(A.a([new A.eE(B.DX,d.at,48,e),B.bD,A.ax(A.a6(A.a([A.e(A.b("Bereitschafts-Check",e),e,e,e,e,e,A.d(a).ok.w,e,e,e),A.e(A.b("Wo stehst du bei K\xf6rper, Psyche, Finanzen und Lebenssituation?",e),e,e,e,e,e,A.d(a).ok.Q,e,e,e)],j),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,p,e,e,e)],j),B.F,B.r,B.v,0,e,e),e,e,e,new A.bzQ(a),B.b8,18,e))
+o.push(A.ct(A.ai(A.a([new A.eE(B.DX,d.at,48,e),B.bD,A.ax(A.a6(A.a([A.e(A.b("Bereitschafts-Check",e),e,e,e,e,e,A.d(a).ok.w,e,e,e),A.e(A.b("Wo stehst du bei K\xf6rper, Psyche, Finanzen und Lebenssituation?",e),e,e,e,e,e,A.d(a).ok.Q,e,e,e)],j),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,p,e,e,e)],j),B.F,B.r,B.v,0,e,e),e,e,e,new A.bzQ(a),B.b9,18,e))
 o.push(B.a1)
 n=A.b("Fols\xe4ure nicht vergessen",e)
 o.push(new A.cH(A.b("Nimm am besten schon vier Wochen vor der Empf\xe4ngnis t\xe4glich 400 \xb5g Fols\xe4ure ein.",e),n,B.ij,B.iV,e,e))
 o.push(B.a1)
 n=d.a
-o.push(A.ct(A.ai(A.a([new A.eE(B.dn,n,48,e),B.bD,A.ax(A.a6(A.a([A.e(A.b("Test positiv?",e),e,e,e,e,e,A.d(a).ok.w,e,e,e),A.e(A.b("Wechsle in den Schwangerschaftsbereich.",e),e,e,e,e,e,A.d(a).ok.Q,e,e,e)],j),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,p,e,e,e)],j),B.F,B.r,B.v,0,e,e),d.z,e,e,new A.bzR(a,b,q,c),B.b8,18,e))
+o.push(A.ct(A.ai(A.a([new A.eE(B.dn,n,48,e),B.bD,A.ax(A.a6(A.a([A.e(A.b("Test positiv?",e),e,e,e,e,e,A.d(a).ok.w,e,e,e),A.e(A.b("Wechsle in den Schwangerschaftsbereich.",e),e,e,e,e,e,A.d(a).ok.Q,e,e,e)],j),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,p,e,e,e)],j),B.F,B.r,B.v,0,e,e),d.z,e,e,new A.bzR(a,b,q,c),B.b9,18,e))
 o=A.adi(o)
 d=A.b("Werkzeuge",e)
 p=A.a([],j)
@@ -12292,7 +12292,7 @@ q=A.e(A.b("Es tut uns sehr leid.",a1),a1,a1,a1,a1,a1,A.d(a3).ok.f,a1,a1,a1)
 p=A.b("Du musst gerade nichts erledigen und nichts erkl\xe4ren. Babyliebe h\xe4lt Wochen-Inhalte und Erinnerungen an. Nichts wird gel\xf6scht, du kannst jederzeit zur\xfcck.",a1)
 o=A.d(a3).ok.y
 n=t.p
-o=A.ct(A.a6(A.a([q,B.av,A.e(p,a1,a1,a1,a1,a1,o==null?a1:o.eH(1.5),a1,a1,a1)],n),B.P,B.r,B.v,0,B.E),a2.ax,a1,a1,a1,B.b8,18,a1)
+o=A.ct(A.a6(A.a([q,B.av,A.e(p,a1,a1,a1,a1,a1,o==null?a1:o.eH(1.5),a1,a1,a1)],n),B.P,B.r,B.v,0,B.E),a2.ax,a1,a1,a1,B.b9,18,a1)
 p=A.b("K\xf6rperlich gut aufpassen",a1)
 p=A.a([B.bSM,B.a1,o,B.a1,new A.cH(A.b("Bei starken Blutungen, starken Schmerzen, Fieber oder Kreislaufproblemen hol dir bitte \xe4rztliche Hilfe: 116 117, im Notfall 112.",a1),p,B.io,B.dT,A.cy(A.e(A.b("Notfall und Nummern",a1),a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,a1,new A.bAb(a3),a1,a1),a1),B.a1,s.$4$onTap(B.mc,A.b("Was du wissen kannst",a1),A.b(u.gV,a1),new A.bAc(a3)),s.$3(B.rM,A.b("Hebamme und \xc4rztin",a1),A.b("Auch nach einem Verlust darfst du eine Hebamme um Begleitung bitten und \xe4rztliche Nachsorge in Anspruch nehmen. Frag bei deiner Krankenkasse, welche Leistungen f\xfcr dich gelten.",a1)),s.$4$source(B.Mh,A.b("Arbeit und Mutterschutz",a1),A.b("Seit 1. Juni 2025 gilt nach einer Fehlgeburt ein Mutterschutz: ab der 13. Schwangerschaftswoche zwei Wochen, ab der 17. Woche sechs Wochen, ab der 20. Woche acht Wochen. In dieser Zeit darfst du nicht arbeiten, au\xdfer du m\xf6chtest es ausdr\xfccklich, und das kannst du jederzeit widerrufen. Lass dir die Fehlgeburt von deiner \xc4rztin bescheinigen. Vor der 13. Woche kann dich deine \xc4rztin krankschreiben.",a1),A.b("Mutterschutzgesetz \xa7 3 Abs. 5 MuSchG (seit 01.06.2025), gepr\xfcft 10/2026",a1)),s.$3(B.dn,A.b("Trauer hat keinen Zeitplan",a1),A.b("Manche trauern stark, andere weniger, beides ist in Ordnung. Austausch und Begleitung findest du zum Beispiel beim Verein Verwaiste Eltern und Geschwister Deutschland e. V. und bei der Initiative Regenbogen \u201eGl\xfccklose Schwangerschaft\u201c e. V.",a1)),new A.bM(A.b("Mit jemandem sprechen",a1),a1,a1,new A.T(0,12,0,8),a1)],n)
 for(q=A.cfb(a5.gjI()),o=q.length,m=a2.b,l=t.N,k=t.X,j=0;j<q.length;q.length===o||(0,A.B)(q),++j){i={}
@@ -12370,7 +12370,7 @@ o=A.e(A.b("Trag deinen Geburtstermin ein",h),h,h,h,h,h,A.d(a).ok.r,h,h,h)
 n=A.b("Dann zeigen wir dir Woche f\xfcr Woche, was sich bei deinem Baby und dir tut.",h)
 m=A.d(a).ok.z
 l=t.p
-l=A.a([new A.i0(B.arS,new A.dv(A.ct(A.a6(A.a([new A.eE(B.h3,p,48,h),B.cB,o,B.b6,A.e(n,h,h,h,h,h,m==null?h:m.an(q.a(A.d(a).c.h(0,A.a0(r))).ch),h,h,h),B.a1,A.d3(A.e(A.b("Geburtstermin eintragen",h),h,h,h,h,h,h,h,h,h),h,new A.bB3(a),h)],l),B.P,B.r,B.v,0,B.E),h,h,h,new A.bB4(a),B.b8,18,h),h),h)],l)
+l=A.a([new A.i0(B.arS,new A.dv(A.ct(A.a6(A.a([new A.eE(B.h3,p,48,h),B.cB,o,B.b6,A.e(n,h,h,h,h,h,m==null?h:m.an(q.a(A.d(a).c.h(0,A.a0(r))).ch),h,h,h),B.a1,A.d3(A.e(A.b("Geburtstermin eintragen",h),h,h,h,h,h,h,h,h,h),h,new A.bB3(a),h)],l),B.P,B.r,B.v,0,B.E),h,h,h,new A.bB4(a),B.b9,18,h),h),h)],l)
 B.f.D(l,A.c9x(a,b,6))
 return l}k=B.q.C(s.io(f),1,42)
 j=A.na(k)
@@ -12396,18 +12396,18 @@ r=t.F
 q=t.o
 n=q.a(A.d(a).c.h(0,A.a0(r))).a
 q.a(A.d(a).c.h(0,A.a0(r))).toString
-p.push(A.ct(A.ai(A.a([new A.eE(B.ma,n,48,h),B.bD,A.ax(A.a6(A.a([A.e(A.b("Woche teilen",h),h,h,h,h,h,A.d(a).ok.w,h,h,h),A.e(A.b("Ein sch\xf6nes Bild f\xfcr Familie und Freunde",h),h,h,h,h,h,A.d(a).ok.Q,h,h,h)],o),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,q.a(A.d(a).c.h(0,A.a0(r))).ch,h,h,h)],o),B.F,B.r,B.v,0,h,h),h,h,B.c4W,new A.bB8(a,k,c),B.b8,18,h))
+p.push(A.ct(A.ai(A.a([new A.eE(B.ma,n,48,h),B.bD,A.ax(A.a6(A.a([A.e(A.b("Woche teilen",h),h,h,h,h,h,A.d(a).ok.w,h,h,h),A.e(A.b("Ein sch\xf6nes Bild f\xfcr Familie und Freunde",h),h,h,h,h,h,A.d(a).ok.Q,h,h,h)],o),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,q.a(A.d(a).c.h(0,A.a0(r))).ch,h,h,h)],o),B.F,B.r,B.v,0,h,h),h,h,B.c4W,new A.bB8(a,k,c),B.b9,18,h))
 p=A.a([new A.i0(B.id,A.adi(p),h),new A.dv(new A.bM(A.b("Das Wichtigste dieser Woche",h),A.b("Alle",h),new A.bB9(a),h,h),h),new A.dv(new A.ZD(k,h),h),new A.dv(new A.a4I(s,f,c.gB_()!=="mutter",c.gq3(),B.o.c8(c.gwX(),"Ja"),h),h),B.bTe],o)
 if(k>=34){n=q.a(A.d(a).c.h(0,A.a0(r))).x
 q.a(A.d(a).c.h(0,A.a0(r))).toString
-p.push(new A.i0(B.rl,new A.dv(A.ct(A.ai(A.a([new A.eE(B.hw,n,48,h),B.bD,A.ax(A.a6(A.a([A.e(A.b("Dein Baby ist da?",h),h,h,h,h,h,A.d(a).ok.w,h,h,h),A.e(A.b("Trag die Geburt ein, Babyliebe begleitet euch weiter.",h),h,h,h,h,h,A.d(a).ok.Q,h,h,h)],o),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,q.a(A.d(a).c.h(0,A.a0(r))).ch,h,h,h)],o),B.F,B.r,B.v,0,h,h),h,h,h,new A.bBa(a),B.b8,18,h),h),h))}return p},
+p.push(new A.i0(B.rl,new A.dv(A.ct(A.ai(A.a([new A.eE(B.hw,n,48,h),B.bD,A.ax(A.a6(A.a([A.e(A.b("Dein Baby ist da?",h),h,h,h,h,h,A.d(a).ok.w,h,h,h),A.e(A.b("Trag die Geburt ein, Babyliebe begleitet euch weiter.",h),h,h,h,h,h,A.d(a).ok.Q,h,h,h)],o),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,q.a(A.d(a).c.h(0,A.a0(r))).ch,h,h,h)],o),B.F,B.r,B.v,0,h,h),h,h,h,new A.bBa(a),B.b9,18,h),h),h))}return p},
 c9x(a,b,c){var s=null
 return A.a([new A.dv(new A.bM(A.b("Ratgeber f\xfcr dich",s),A.b("Alle",s),new A.btK(a),s,s),s),new A.dv(new A.ZD(c,s),s)],t.p)},
 cch(a8,a9,b0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5=null,a6="dd.MM.yyyy",a7=t.o.a(A.d(a8).c.h(0,A.a0(t.F)))
 a7.toString
 s=b0.cS("baby_geburt")
 if(s==null){a7=t.p
-return A.a([new A.i0(B.aJ,new A.dv(A.ct(A.a6(A.a([A.e(A.b("Trag den Geburtstag deines Babys ein",a5),a5,a5,a5,a5,a5,A.d(a8).ok.r,a5,a5,a5),B.ai,A.d3(A.e(A.b("Jetzt eintragen",a5),a5,a5,a5,a5,a5,a5,a5,a5,a5),a5,new A.bxl(a8),a5)],a7),B.P,B.r,B.v,0,B.E),a5,a5,a5,new A.bxm(a8),B.b8,18,a5),a5),a5)],a7)}r=a9.au($.ez(),t.j)
+return A.a([new A.i0(B.aJ,new A.dv(A.ct(A.a6(A.a([A.e(A.b("Trag den Geburtstag deines Babys ein",a5),a5,a5,a5,a5,a5,A.d(a8).ok.r,a5,a5,a5),B.ai,A.d3(A.e(A.b("Jetzt eintragen",a5),a5,a5,a5,a5,a5,a5,a5,a5,a5),a5,new A.bxl(a8),a5)],a7),B.P,B.r,B.v,0,B.E),a5,a5,a5,new A.bxm(a8),B.b9,18,a5),a5),a5)],a7)}r=a9.au($.ez(),t.j)
 q=B.q.C(A.e4(A.aj(s.ga4(),s.ga1(),s.ga5(),0,0,0,0),A.aj(r.ga4(),r.ga1(),r.ga5(),0,0,0,0)),0,1e5)
 p=new A.vv(s,q)
 o=b0.go9().length===0?A.b("Dein Baby",a5):b0.go9()
@@ -28646,7 +28646,7 @@ bOX(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=null
 A:{s=0
 if(B.hS===a)break A
 if(B.iK===a){s=1
-break A}if(B.ba===a){s=0.5
+break A}if(B.b7===a){s=0.5
 break A}r=B.aE===a
 q=r
 p=!q
@@ -56620,7 +56620,7 @@ e1=h.Q
 return e1.d-e1.b},
 aVS(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=this.a,f=g.a,e=f.aUT()
 if(a===1/0&&e!==B.hS){for(g=this.e,f=g.length,s=0,r=0;r<f;++r){q=g[r].Q
-s=Math.max(s,q.c-q.a)}return}for(q=this.e,p=q.length,o=e===B.ba,n=e===B.iK,m=e===B.hS,l=e===B.q4,f=f.b===B.N,r=0;r<q.length;q.length===p||(0,A.B)(q),++r){k=q[r]
+s=Math.max(s,q.c-q.a)}return}for(q=this.e,p=q.length,o=e===B.b7,n=e===B.iK,m=e===B.hS,l=e===B.q4,f=f.b===B.N,r=0;r<q.length;q.length===p||(0,A.B)(q),++r){k=q[r]
 j=g.z
 i=k.Q
 h=j-(i.c-i.a)
@@ -66962,7 +66962,7 @@ else{f=a.cS("geburtstermin")
 f=new A.hp(A.aj(f.ga4(),f.ga1(),f.ga5(),0,0,0,0))}a1=f==null?null:f.io(a0)
 f=A.F(e,t.X)
 f.m(0,"phase",a.gdR().b)
-if(a.gdR()===B.b9&&a1!=null)f.m(0,"woche",B.q.C(a1,1,42))
+if(a.gdR()===B.ba&&a1!=null)f.m(0,"woche",B.q.C(a1,1,42))
 s=7
 return A.k(a3.pV("ki-chat",A.y(["nachrichten",m,"kontext",f],e,t.K)).a_8(B.aqe),$async$Ia)
 case 7:l=a9
@@ -67157,7 +67157,7 @@ A.aR1.prototype={
 $1(a){return a.b===this.a.a.h(0,"phase")},
 $S:584}
 A.aR2.prototype={
-$0(){return B.b9},
+$0(){return B.ba},
 $S:588}
 A.aR_.prototype={
 $1(a){return a.b===this.a.a.h(0,"termin_basis")},
@@ -68468,7 +68468,7 @@ o=A.b("Datum",j)
 n=k.a
 m=n.a
 l=t.p
-return A.a6(A.a([g,B.aO,r,B.aO,p,B.aO,new A.kr(A.a([A.jQ(o,!0,new A.bcv(n,a,b),A.bR("d. MMMM yyyy",i,i).aP(m))],l),j),B.a1,A.d3(A.e(A.b("Speichern",j),j,j,j,j,j,j,j,j,j),j,new A.bcw(n,k.b,k.f,h,s,q,a),j)],l),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([g,B.aO,r,B.aO,p,B.aO,new A.kr(A.a([A.jQ(o,!0,new A.bcv(n,a,b),A.bR("d. MMMM yyyy",i,i).aP(m))],l),j),B.a1,A.d3(A.e(A.b("Speichern",j),j,j,j,j,j,j,j,j,j),j,new A.bcw(n,k.b,k.f,h,s,q,a),j)],l),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.bcv.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p,o,n
@@ -68997,7 +68997,7 @@ $S:57}
 A.baJ.prototype={
 $2(a,b){var s,r,q,p=null,o=this.c,n=A.dS(p,B.b1,!0,p,!0,B.X,p,A.e_(),o,p,p,p,p,p,2,A.dQ(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.b("Menge",p),!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,"ml",p),B.a4,!0,p,!0,p,!1,p,B.b4,p,p,p,p,p,B.fp,p,p,p,1,p,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aJ,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.aE,p,B.c0,p,p,p,p),m=t.p,l=A.a([],m)
 for(s=this.a,r=0;r<3;++r){q=B.blS[r]
-l.push(A.hQ(p,A.e(A.b(q,p),p,p,p,p,p,p,p,p,p),new A.baG(s,b,q),s.a===q,p))}return A.a6(A.a([n,B.ai,A.ka(B.dg,l,B.dR,0,8),B.ai,new A.kr(A.a([A.jQ(A.b("Zeit",p),!0,new A.baH(s,a,b),A.tg(s.b))],m),p),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.baI(s,this.b,o,a),p)],m),B.b7,B.r,B.v,0,B.E)},
+l.push(A.hQ(p,A.e(A.b(q,p),p,p,p,p,p,p,p,p,p),new A.baG(s,b,q),s.a===q,p))}return A.a6(A.a([n,B.ai,A.ka(B.dg,l,B.dR,0,8),B.ai,new A.kr(A.a([A.jQ(A.b("Zeit",p),!0,new A.baH(s,a,b),A.tg(s.b))],m),p),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.baI(s,this.b,o,a),p)],m),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.baG.prototype={
 $1(a){return this.b.$1(new A.baF(this.a,this.c))},
@@ -69220,7 +69220,7 @@ $1(a){return new A.l9(new A.bmp(this.a,this.b),null)},
 $S:57}
 A.bmp.prototype={
 $2(a,b){var s=null,r=this.a,q=t.p
-return A.a6(A.a([new A.kr(A.a([A.jQ(A.b("Eingeschlafen",s),!1,new A.bmm(r,a,b),A.tg(r.a)),A.jQ(A.b("Aufgewacht",s),!0,new A.bmn(r,a,b),A.tg(r.b))],q),s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.bmo(r,this.b,a),s)],q),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([new A.kr(A.a([A.jQ(A.b("Eingeschlafen",s),!1,new A.bmm(r,a,b),A.tg(r.a)),A.jQ(A.b("Aufgewacht",s),!0,new A.bmn(r,a,b),A.tg(r.b))],q),s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.bmo(r,this.b,a),s)],q),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.bmm.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p,o
@@ -69498,7 +69498,7 @@ i=i==null?h:i.an(f)
 i=A.e(k+" \xb7 "+j,h,h,h,h,h,i,h,h,h)
 m=A.b4(m.h(0,"text"))
 if(m==null)m=""
-q.push(new A.W(B.fc,new A.iv(A.ai(A.a([new A.cZ(1,B.aT,A.a6(A.a([i,B.bR,A.e(m,h,h,h,h,h,A.d(a).ok.z,h,h,h)],p),B.P,B.r,B.v,0,B.E),h),A.dz(h,h,h,B.h4,h,h,new A.bnW(b,n),h,h,h,A.b("L\xf6schen",h))],p),B.P,B.r,B.v,0,h,h),h,B.are,h,h,18,h,h),h))}return A.a6(q,B.b7,B.r,B.v,0,B.E)},
+q.push(new A.W(B.fc,new A.iv(A.ai(A.a([new A.cZ(1,B.aT,A.a6(A.a([i,B.bR,A.e(m,h,h,h,h,h,A.d(a).ok.z,h,h,h)],p),B.P,B.r,B.v,0,B.E),h),A.dz(h,h,h,B.h4,h,h,new A.bnW(b,n),h,h,h,A.b("L\xf6schen",h))],p),B.P,B.r,B.v,0,h,h),h,B.are,h,h,18,h,h),h))}return A.a6(q,B.b8,B.r,B.v,0,B.E)},
 Dk(a,b){return this.aI1(a,b)},
 aI1(a,b){var s=0,r=A.u(t.H),q,p,o,n,m
 var $async$Dk=A.o(function(c,d){if(c===1)return A.q(d,r)
@@ -69542,7 +69542,7 @@ s.p2$=0
 this.az()},
 B(a){var s,r,q=this,p=null,o=t.p,n=A.a([],o)
 for(s=0;s<4;++s){r=B.UO[s]
-n.push(A.hQ(p,A.e(A.bG4(r),p,p,p,p,p,p,p,p,p),new A.bfP(q,r),q.e===r,p))}return A.a6(A.a([A.ka(B.dg,n,B.dR,8,8),B.ai,A.dS(p,B.b1,!0,p,!0,B.X,p,A.e_(),q.d,p,p,p,p,p,2,A.dQ(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.b("Was war heute neu?",p),!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.a4,!0,p,!0,p,!1,p,B.b4,p,p,p,B.c4M,p,p,p,p,p,4,2,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aJ,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.aE,p,B.lg,p,p,p,p),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.bfQ(q,a),p)],o),B.b7,B.r,B.b2,0,B.E)}}
+n.push(A.hQ(p,A.e(A.bG4(r),p,p,p,p,p,p,p,p,p),new A.bfP(q,r),q.e===r,p))}return A.a6(A.a([A.ka(B.dg,n,B.dR,8,8),B.ai,A.dS(p,B.b1,!0,p,!0,B.X,p,A.e_(),q.d,p,p,p,p,p,2,A.dQ(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.b("Was war heute neu?",p),!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.a4,!0,p,!0,p,!1,p,B.b4,p,p,p,B.c4M,p,p,p,p,p,4,2,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aJ,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.aE,p,B.lg,p,p,p,p),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.bfQ(q,a),p)],o),B.b8,B.r,B.b2,0,B.E)}}
 A.bfP.prototype={
 $1(a){var s=this.a
 return s.M(new A.bfO(s,a,this.b))},
@@ -69736,7 +69736,7 @@ j=A.ax(A.dS(e,B.b1,!1,e,!0,B.X,e,A.e_(),f.w,e,e,e,e,e,2,A.dQ(e,e,e,e,e,e,"",e,!0
 i=A.b("Senden",e)
 j=A.ai(A.a([j,B.ck,A.bF1(B.aC_,e,q?e:new A.b6A(f),e,i)],k),B.F,B.r,B.v,0,e,e)
 i=r===B.qF?"Du schreibst mit einer KI. Antworten k\xf6nnen Fehler enthalten, keine Diagnose und keine individuelle Empfehlung. Im Notfall {number}.":"Allgemeine Informationen, keine Diagnose und keine individuelle Empfehlung. Im Notfall {number}."
-return A.bT(m,e,A.a6(A.a([n,A.jt(!0,A.bt(e,A.a6(A.a([j,B.bR,A.e(A.b(i,A.y(["number",A.vq(s.au($.cs(),p).gjI()).b],t.N,t.X)),e,e,e,e,e,A.d(a).ok.Q,B.ba,e,e)],k),B.F,B.r,B.b2,0,B.E),B.O,e,e,new A.b1(c.cx,e,new A.fm(new A.bb(c.db,1,B.a7,-1),B.a9,B.a9,B.a9),e,e,e,B.aj),e,e,e,e,B.on,e,e,e),B.an,!1)],k),B.F,B.r,B.v,0,B.E),e,e,e)}}
+return A.bT(m,e,A.a6(A.a([n,A.jt(!0,A.bt(e,A.a6(A.a([j,B.bR,A.e(A.b(i,A.y(["number",A.vq(s.au($.cs(),p).gjI()).b],t.N,t.X)),e,e,e,e,e,A.d(a).ok.Q,B.b7,e,e)],k),B.F,B.r,B.b2,0,B.E),B.O,e,e,new A.b1(c.cx,e,new A.fm(new A.bb(c.db,1,B.a7,-1),B.a9,B.a9,B.a9),e,e,e,B.aj),e,e,e,e,B.on,e,e,e),B.an,!1)],k),B.F,B.r,B.v,0,B.E),e,e,e)}}
 A.b6w.prototype={
 $2(a,b){return a.d.bw(0,b.d)},
 $S:30}
@@ -69788,7 +69788,7 @@ A.bfF.prototype={
 $0(){return A.bh(this.a,"/recht/datenschutz",t.X)},
 $S:0}
 A.akc.prototype={
-B(a){var s,r,q,p,o,n=this,m=null,l=A.a([n.d,B.a1,A.cR(new A.eE(B.Mm,t.o.a(A.d(a).c.h(0,A.a0(t.F))).a,72,m),m,m),B.a1,A.e(A.b("Was m\xf6chtest du wissen?",m),m,m,m,m,m,A.d(a).ok.f,B.ba,m,m),B.b6,A.e(A.b("Stell deine Frage in eigenen Worten. Bei Warnzeichen zeige ich dir sofort, wo du Hilfe bekommst.",m),m,m,m,m,m,A.d(a).ok.z,B.ba,m,m),B.cx],t.p)
+B(a){var s,r,q,p,o,n=this,m=null,l=A.a([n.d,B.a1,A.cR(new A.eE(B.Mm,t.o.a(A.d(a).c.h(0,A.a0(t.F))).a,72,m),m,m),B.a1,A.e(A.b("Was m\xf6chtest du wissen?",m),m,m,m,m,m,A.d(a).ok.f,B.b7,m,m),B.b6,A.e(A.b("Stell deine Frage in eigenen Worten. Bei Warnzeichen zeige ich dir sofort, wo du Hilfe bekommst.",m),m,m,m,m,m,A.d(a).ok.z,B.b7,m,m),B.cx],t.p)
 for(s=A.ccD(n.c,n.e),r=s.length,q=0;q<s.length;s.length===r||(0,A.B)(s),++q){p=s[q]
 o=A.aOp(B.fs,m,m,m,m,m,m,m,m,m,m,m,B.KT,m,m,m,m,m,m,m)
 l.push(new A.W(B.fc,A.wr(A.e(p,m,m,m,m,m,m,m,m,m),new A.ba7(n,p),o),m))}return A.bS(l,m,B.arQ,m,B.Z,!1)}}
@@ -69914,7 +69914,7 @@ j=i.b.test(j)}else j=!0
 if(j)r.push(B.ou)
 r.push(new A.Rx(o,b))
 if(q){j=A.b9(16)
-r.push(A.bt(b,A.a6(A.a([A.e(A.b("Weiterlesen mit Babyliebe Plus",b),b,b,b,b,b,A.d(a0).ok.r,B.ba,b,b),B.b6,A.e(A.b("Alle Ratgeber in voller L\xe4nge, Training, Rezepte, Meditation und mehr, ohne Werbung.",b),b,b,b,b,b,A.d(a0).ok.z,B.ba,b,b),B.cB,A.d3(A.e(A.b("Plus ansehen",b),b,b,b,b,b,b,b,b,b),b,new A.b3K(a0,s),b)],k),B.F,B.r,B.v,0,B.E),B.O,b,b,new A.b1(a.b,b,b,j,b,b,B.aj),b,b,B.c4J,B.D2,B.aJ,b,b,b))}a=A.b(p,b)
+r.push(A.bt(b,A.a6(A.a([A.e(A.b("Weiterlesen mit Babyliebe Plus",b),b,b,b,b,b,A.d(a0).ok.r,B.b7,b,b),B.b6,A.e(A.b("Alle Ratgeber in voller L\xe4nge, Training, Rezepte, Meditation und mehr, ohne Werbung.",b),b,b,b,b,b,A.d(a0).ok.z,B.b7,b,b),B.cB,A.d3(A.e(A.b("Plus ansehen",b),b,b,b,b,b,b,b,b,b),b,new A.b3K(a0,s),b)],k),B.F,B.r,B.v,0,B.E),B.O,b,b,new A.b1(a.b,b,b,j,b,b,B.aj),b,b,B.c4J,B.D2,B.aJ,b,b,b))}a=A.b(p,b)
 p=$.bDr()
 if(p.b.test(a))r.push(B.aoO)
 if(n===B.i0)B.f.D(r,A.a([B.a1,A.tT(B.aBG,A.e(A.b("Hilfe finden",b),b,b,b,b,b,b,b,b,b),new A.b3L(a0),b)],k))
@@ -70003,7 +70003,7 @@ if(!r){c=A.a([new A.dv(new A.bM(A.b("{length} Artikel",A.y(["length",n.length],t
 if(k.length!==0)B.f.D(c,A.a([new A.dv(new A.bM(A.b("Fragen & Antworten",f),A.b(d,f),new A.b9x(a),B.KZ,f),f),new A.i0(B.bi,A.aYo(new A.b9y(k),k.length),f)],i))
 if(j.length!==0)B.f.D(c,A.a([new A.dv(new A.bM(A.b("Lexikon",f),A.b(d,f),new A.b9z(a),B.KZ,f),f),A.aYo(new A.b9A(j),j.length)],i))
 B.f.D(l,c)}else{c=A.a([B.bTb],i)
-if(p!=null&&b.gdR()===B.b9&&!J.h(b.a.h(0,"verlust"),!0)){r=A.a([new A.dv(new A.bM(A.b("Diese Woche f\xfcr dich",f),f,f,B.arG,f),f),new A.dv(new A.asf(p,b.gq3(),B.o.c8(b.gwX(),"Ja"),f),f)],i)
+if(p!=null&&b.gdR()===B.ba&&!J.h(b.a.h(0,"verlust"),!0)){r=A.a([new A.dv(new A.bM(A.b("Diese Woche f\xfcr dich",f),f,f,B.arG,f),f),new A.dv(new A.asf(p,b.gq3(),B.o.c8(b.gwX(),"Ja"),f),f)],i)
 if(p<42)B.f.D(r,A.a([new A.dv(new A.bM(A.b("Bald wichtig",f),f,f,B.op,f),f),new A.dv(new A.aqk(p,b.gq3(),B.o.c8(b.gwX(),"Ja"),f),f)],i))
 B.f.D(c,r)}c.push(new A.dv(new A.bM(A.b("Alle Themen",f),f,f,new A.T(20,28,20,12),f),f))
 c.push(B.bTc)
@@ -70133,7 +70133,7 @@ m=A.vr(n)
 r=A.ay(s.c,s.a,o,o,26)
 q=A.vr(n)
 p=A.d(a).ok.w
-return A.ct(A.a6(A.a([r,B.nn,A.e(q,o,2,B.bd,o,o,p==null?o:p.zD(B.aS),o,o,o),A.e(j,o,o,o,o,o,A.d(a).ok.Q,o,o,o)],t.p),B.P,B.r,B.v,0,B.E),o,o,o,new A.b0g(a,n),B.b8,18,m+", "+j)}return A.bNx("assets/fotos/"+k.a,o,o,B.fv,new A.b0h(a,n),j,A.vr(n))},
+return A.ct(A.a6(A.a([r,B.nn,A.e(q,o,2,B.bd,o,o,p==null?o:p.zD(B.aS),o,o,o),A.e(j,o,o,o,o,o,A.d(a).ok.Q,o,o,o)],t.p),B.P,B.r,B.v,0,B.E),o,o,o,new A.b0g(a,n),B.b9,18,m+", "+j)}return A.bNx("assets/fotos/"+k.a,o,o,B.fv,new A.b0h(a,n),j,A.vr(n))},
 $S:773}
 A.b0f.prototype={
 $1(a){return a.c===this.a},
@@ -70207,7 +70207,7 @@ o=A.tk(B.j7,A.e(A.b("Periode eintragen",a7),a7,a7,a7,a7,a7,a7,a7,a7,a7),new A.b8
 g=A.dz(a7,a7,a7,B.My,a7,a7,new A.b84(a6),a7,a7,a7,A.b("Vorheriger Monat",a7))
 f=a6.w
 e=t.p
-f=A.ai(A.a([g,A.ax(A.e(A.bR(a8,a8,a8).aP(f),a7,a7,a7,a7,a7,A.d(b1).ok.w,B.ba,a7,a7),1),A.dz(a7,a7,a7,B.oE,a7,a7,new A.b85(a6),a7,a7,a7,A.b("N\xe4chster Monat",a7))],e),B.F,B.r,B.v,0,a7,a7)
+f=A.ai(A.a([g,A.ax(A.e(A.bR(a8,a8,a8).aP(f),a7,a7,a7,a7,a7,A.d(b1).ok.w,B.b7,a7,a7),1),A.dz(a7,a7,a7,B.oE,a7,a7,new A.b85(a6),a7,a7,a7,A.b("N\xe4chster Monat",a7))],e),B.F,B.r,B.v,0,a7,a7)
 g=A.a([],e)
 for(d=[A.b("Mo",a7),A.b("Di",a7),A.b("Mi",a7),A.b("Do",a7),A.b("Fr",a7),A.b("Sa",a7),A.b("So",a7)],a1=d.length,a2=0;a2<a1;++a2)g.push(new A.cZ(1,B.aT,new A.jK(B.ag,a7,a7,A.e(d[a2],a7,a7,a7,a7,a7,A.d(b1).ok.ax,a7,a7,a7),a7),a7))
 g=A.ai(g,B.F,B.r,B.v,0,a7,a7)
@@ -70329,7 +70329,7 @@ r=s.length
 q=r>35?B.f.iG(s,r-35):s
 r=A.c3(i,i,i,!0,!0,i,i,1,i,i,i,!1,i,!1,i,i,i,i,!0,i,i,i,i,i,A.e(A.b("Basaltemperatur",i),i,i,i,i,i,i,i,i,i),i,i,i,1,i,!0)
 p=A.tk(B.j7,A.e(A.b("Messung",i),i,i,i,i,i,i,i,i,i),new A.b_l(this,a,b))
-if(q.length<2)g=A.cR(A.e(A.b("Ab zwei Messungen siehst du hier deine Kurve.",i),i,i,i,i,i,A.d(a).ok.z,B.ba,i,i),i,i)
+if(q.length<2)g=A.cR(A.e(A.b("Ab zwei Messungen siehst du hier deine Kurve.",i),i,i,i,i,i,A.d(a).ok.z,B.b7,i,i),i,i)
 else{o=A.a([],t.n)
 for(n=q.length,m=0;m<q.length;q.length===n||(0,A.B)(q),++m){l=A.dN(q[m].c.h(0,"grad"))
 if(l==null)l=i
@@ -70383,7 +70383,7 @@ s=A.b("Datum",o)
 r=this.a
 q=r.a
 p=t.p
-return A.a6(A.a([l,B.ai,new A.kr(A.a([A.jQ(s,!0,new A.b_g(r,a,b),A.bR("d. MMMM yyyy",n,n).aP(q))],p),o),B.a1,A.d3(A.e(A.b("Speichern",o),o,o,o,o,o,o,o,o,o),o,new A.b_h(r,m,a,this.c),o)],p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([l,B.ai,new A.kr(A.a([A.jQ(s,!0,new A.b_g(r,a,b),A.bR("d. MMMM yyyy",n,n).aP(q))],p),o),B.a1,A.d3(A.e(A.b("Speichern",o),o,o,o,o,o,o,o,o,o),o,new A.b_h(r,m,a,this.c),o)],p),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.b_g.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p,o,n
@@ -70486,7 +70486,7 @@ if((c?a0:A.b(d,a0))!=null){d=c?a0:A.b(d,a0)
 d.toString
 e.push(A.e(d,a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0))}e.push(B.av)
 d=A.a([],p)
-for(c=f.a,b=1;b<=5;++b)d.push(new A.cZ(1,B.aT,new A.W(B.L3,A.hQ(a0,new A.aM(1/0,a0,A.e(""+b,a0,a0,a0,a0,a0,a0,B.ba,a0,a0),a0),new A.bjJ(a,f,b),a2.h(0,c)===b,!1),a0),a0))
+for(c=f.a,b=1;b<=5;++b)d.push(new A.cZ(1,B.aT,new A.W(B.L3,A.hQ(a0,new A.aM(1/0,a0,A.e(""+b,a0,a0,a0,a0,a0,a0,B.b7,a0,a0),a0),new A.bjJ(a,f,b),a2.h(0,c)===b,!1),a0),a0))
 e.push(A.ai(d,B.F,B.r,B.v,0,a0,a0))
 m.push(new A.W(B.ok,A.a6(e,B.P,B.r,B.v,0,B.E),a0))}B.f.D(o,m)}o.push(B.av)
 a2=h<17
@@ -70672,7 +70672,7 @@ d.r=c.gp()
 d.b=B.bX
 d.c=2.5
 a0.f6(i,d)
-h=A.pg(f,B.dm,f,f,f,f,B.ba,B.N,f,B.f9,B.bS)
+h=A.pg(f,B.dm,f,f,f,f,B.b7,B.N,f,B.f9,B.bS)
 for(d=g.f,c=g.c,k=0;k<b;++k){r=c[k]
 r=A.bY(r," & ","\n& ")
 h.seL(new A.fA(r,f,f,B.bC,f,f,f,f,f,f,new A.S(!0,d,f,f,f,f,12,B.bm,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f)))
@@ -71113,8 +71113,8 @@ dP(a,b){var s,r,q,p=null,o="verlust",n="geburtstermin",m=b.au($.cs(),t.Q),l=b.au
 if(m.gdR()!==B.c3)j.push(new A.el([A.b("Training",p),A.b("\xdcbungen mit Anleitung",p),B.ik,"/tool/training"]))
 if(m.gdR()!==B.c3)j.push(new A.el([A.b("Yoga",p),A.b("Sanfte Abl\xe4ufe",p),B.im,"/tool/yoga"]))
 j.push(new A.el([A.b("Meditation",p),A.b("Ruhe und Schlaf",p),B.ih,"/tool/meditation"]))
-if(m.gdR()===B.b9&&!J.h(m.a.h(0,o),!0))j.push(new A.el([A.b("Ultraschall",p),A.b("Was du wann siehst",p),B.oD,"/tool/ultraschall"]))
-if(m.gdR()===B.b9&&!J.h(m.a.h(0,o),!0))j.push(new A.el([A.b("Zwillinge",p),A.b("Formen, Kontrollen, Ratgeber",p),B.oy,"/tool/zwillinge"]))
+if(m.gdR()===B.ba&&!J.h(m.a.h(0,o),!0))j.push(new A.el([A.b("Ultraschall",p),A.b("Was du wann siehst",p),B.oD,"/tool/ultraschall"]))
+if(m.gdR()===B.ba&&!J.h(m.a.h(0,o),!0))j.push(new A.el([A.b("Zwillinge",p),A.b("Formen, Kontrollen, Ratgeber",p),B.oy,"/tool/zwillinge"]))
 j.push(new A.el([A.b("Rezepte",p),A.b("Nahrhaft und sicher",p),B.h2,"/tool/rezepte"]))
 s=t.N
 r=t.X
@@ -71204,9 +71204,9 @@ n=A.ax(A.d3(A.e(A.b("Stimmt",f),f,f,f,f,f,f,f,f,f),f,new A.bg_(g),n),1)
 e=A.O_(f,e.dx,f,f,f,f,f,f,f,f)
 r.push(A.ai(A.a([n,B.bE,A.ax(A.d3(A.e(A.b("Stimmt nicht",f),f,f,f,f,f,f,f,f,f),f,new A.bg0(g),e),1)],p),B.F,B.r,B.v,0,f,f))}else r.push(A.d3(A.e(A.b("N\xe4chster Mythos",f),f,f,f,f,f,f,f,f,f),f,new A.bg1(g),f))
 r.push(B.ai)
-r.push(A.e(A.b("\u201eTeils\u201c und \u201eNicht belegt\u201c sind ausdr\xfccklich m\xf6glich: Nicht alles ist schwarz oder wei\xdf.",f),f,f,f,f,f,A.d(a).ok.Q,B.ba,f,f))
+r.push(A.e(A.b("\u201eTeils\u201c und \u201eNicht belegt\u201c sind ausdr\xfccklich m\xf6glich: Nicht alles ist schwarz oder wei\xdf.",f),f,f,f,f,f,A.d(a).ok.Q,B.b7,f,f))
 B.f.D(q,r)}q.push(B.cB)
-q.push(A.e(A.b("Allgemeine Informationen, keine individuelle Beratung.",f),f,f,f,f,f,A.d(a).ok.Q,B.ba,f,f))
+q.push(A.e(A.b("Allgemeine Informationen, keine individuelle Beratung.",f),f,f,f,f,f,A.d(a).ok.Q,B.b7,f,f))
 return A.bT(s,f,A.bS(q,f,B.lT,f,B.Z,!1),f,f,f)}}
 A.bfV.prototype={
 $0(){var s=this.a,r=this.b
@@ -71307,7 +71307,7 @@ o=A.e(o,m,m,m,m,m,A.d(a).ok.at,m,m,m)
 if(p){p=s.c
 p=A.b("Serie: {streak} {x}",A.y(["streak",p,"x",p===1?A.b("Tag",m):A.b("Tage",m)],t.N,t.X))}else p=A.b(r.a,m)
 n=t.p
-return A.ct(A.ai(A.a([new A.eE(B.LU,q,48,m),B.bD,A.ax(A.a6(A.a([o,B.bZ,A.e(p,m,3,B.bd,m,m,A.d(a).ok.x,m,m,m)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l.ch,m,m,m)],n),B.F,B.r,B.v,0,m,m),m,m,m,new A.aRB(a),B.b8,18,m)}}
+return A.ct(A.ai(A.a([new A.eE(B.LU,q,48,m),B.bD,A.ax(A.a6(A.a([o,B.bZ,A.e(p,m,3,B.bd,m,m,A.d(a).ok.x,m,m,m)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l.ch,m,m,m)],n),B.F,B.r,B.v,0,m,m),m,m,m,new A.aRB(a),B.b9,18,m)}}
 A.aRB.prototype={
 $0(){return A.bh(this.a,"/entdecken/quiz",t.X)},
 $S:0}
@@ -71351,13 +71351,13 @@ l=r.c
 n=l===1?A.b("Tag",e):A.b("Tage",e)
 l=A.ax(A.i2(A.b("Serie",e),n,""+l),1)
 n=r.a
-n=A.ai(A.a([l,B.fn,A.ax(A.i2("richtig","%",""+(n===0?0:B.m.aB(r.b*100/n))),1),B.fn,A.ax(A.i2(A.b("Fragen",e),"",""+n),1)],k),B.b7,B.r,B.v,0,e,e)
+n=A.ai(A.a([l,B.fn,A.ax(A.i2("richtig","%",""+(n===0?0:B.m.aB(r.b*100/n))),1),B.fn,A.ax(A.i2(A.b("Fragen",e),"",""+n),1)],k),B.b8,B.r,B.v,0,e,e)
 m=A.b("Trainieren",e)
 l=A.a([A.hQ(e,A.e(A.b("Alles gemischt",e),e,e,e,e,e,e,e,e,e),new A.bje(f),f.w==null,e)],k)
 for(j=0;j<7;++j){i=B.bkE[j]
 l.push(A.hQ(e,A.e(A.bNO(i),e,e,e,e,e,e,e,e,e),new A.bjf(f,i),f.w===i,e))}h=t.N
 g=t.X
-return A.bT(s,e,A.bS(A.a([o,B.a1,new A.Ag(n,e),new A.bM(m,e,e,new A.T(4,26,0,10),e),A.ka(B.dg,l,B.dR,8,8),B.a1,A.qi(B.rS,e,A.e(A.b("Runde starten ({min} Fragen)",A.y(["min",Math.min(10,p.length)],h,g)),e,e,e,e,e,e,e,e,e),new A.bjg(f,p),e),B.aO,A.e(A.b("{length} Fragen mit Erkl\xe4rung und Quelle. Nur zum Lernen: Das Quiz ersetzt keine \xe4rztliche Beratung.",A.y(["length",92],h,g)),e,e,e,e,e,A.d(a).ok.Q,B.ba,e,e),B.b6,A.cR(A.cy(A.e(A.b("Weiter zu \u201eStimmt das?\u201c",e),e,e,e,e,e,A.bz(e,e,d.a,e,e,e,e,e,e,e,e,e,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e,e,new A.bjh(a),e,e),e,e)],k),e,B.lT,e,B.Z,!1),e,e,e)}}
+return A.bT(s,e,A.bS(A.a([o,B.a1,new A.Ag(n,e),new A.bM(m,e,e,new A.T(4,26,0,10),e),A.ka(B.dg,l,B.dR,8,8),B.a1,A.qi(B.rS,e,A.e(A.b("Runde starten ({min} Fragen)",A.y(["min",Math.min(10,p.length)],h,g)),e,e,e,e,e,e,e,e,e),new A.bjg(f,p),e),B.aO,A.e(A.b("{length} Fragen mit Erkl\xe4rung und Quelle. Nur zum Lernen: Das Quiz ersetzt keine \xe4rztliche Beratung.",A.y(["length",92],h,g)),e,e,e,e,e,A.d(a).ok.Q,B.b7,e,e),B.b6,A.cR(A.cy(A.e(A.b("Weiter zu \u201eStimmt das?\u201c",e),e,e,e,e,e,A.bz(e,e,d.a,e,e,e,e,e,e,e,e,e,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e,e),e,e,e,new A.bjh(a),e,e),e,e)],k),e,B.lT,e,B.Z,!1),e,e,e)}}
 A.bj9.prototype={
 $1(a){return new A.Bq(this.a,this.b,null)},
 $S:828}
@@ -71537,7 +71537,7 @@ s=p.d
 r=s===0?0:p.c/s
 if(r>=0.9)q=A.b("Ausgezeichnet, du bist bestens informiert.",o)
 else q=r>=0.6?A.b("Stark! Da steckt schon viel Wissen drin.",o):A.b("Guter Start. Jede Frage bringt dich weiter.",o)
-return A.bT(A.c3(o,o,o,!0,!0,o,o,1,o,o,o,!1,o,!1,o,o,o,o,!0,o,o,o,o,o,A.e(A.b("Ergebnis",o),o,o,o,o,o,o,o,o,o),o,o,o,1,o,!0),o,new A.W(B.aJ,A.a6(A.a([A.xd(new A.blb(p,n,a),o,B.hq,B.oj,o,new A.aW(0,r,t.Y),t.i),B.GV,A.e(q,o,o,o,o,o,A.d(a).ok.r,B.ba,o,o),B.Ax,A.d3(A.e(A.b("Noch einmal",o),o,o,o,o,o,o,o,o,o),o,p.e,o),B.aO,A.wr(A.e(A.b("Fertig",o),o,o,o,o,o,o,o,o,o),new A.blc(a),o)],t.p),B.F,B.e4,B.v,0,B.E),o),o,o,o)}}
+return A.bT(A.c3(o,o,o,!0,!0,o,o,1,o,o,o,!1,o,!1,o,o,o,o,!0,o,o,o,o,o,A.e(A.b("Ergebnis",o),o,o,o,o,o,o,o,o,o),o,o,o,1,o,!0),o,new A.W(B.aJ,A.a6(A.a([A.xd(new A.blb(p,n,a),o,B.hq,B.oj,o,new A.aW(0,r,t.Y),t.i),B.GV,A.e(q,o,o,o,o,o,A.d(a).ok.r,B.b7,o,o),B.Ax,A.d3(A.e(A.b("Noch einmal",o),o,o,o,o,o,o,o,o,o),o,p.e,o),B.aO,A.wr(A.e(A.b("Fertig",o),o,o,o,o,o,o,o,o,o),new A.blc(a),o)],t.p),B.F,B.e4,B.v,0,B.E),o),o,o,o)}}
 A.blb.prototype={
 $3(a,b,c){var s=null,r=this.b,q=this.a
 return new A.aM(170,170,A.dC(B.ag,A.a([A.aYa(A.aze(r.e,r.d,s,12,b),s),A.e(""+q.c+"/"+q.d,s,s,s,s,s,A.d(this.c).ok.c,s,s,s)],t.p),B.X,B.bz,s),s)},
@@ -71584,7 +71584,7 @@ m.push(A.nd(e,e,B.fa,new A.b1(i,e,e,new A.cK(g,g,g,g),e,e,B.aj),B.ku,e,7,B.L3,e,
 if(r===3)d=f.a.d
 else{r=A.d3(A.e(A.b("Weiter",e),e,e,e,e,e,e,e,e,e),B.c57,new A.bdR(f),e)
 d=A.ij(e,e,e,e,e,e,e,e,e,d.ch,e,e,e,e,e,e,e,e,e,e)
-d=A.a6(A.a([r,B.bR,A.cy(A.e(A.b("\xdcberspringen",e),e,e,e,e,e,e,e,e,e),B.c4S,e,e,new A.bdS(f,s),e,d)],n),B.b7,B.r,B.v,0,B.E)}return A.a6(A.a([new A.W(B.bi,new A.eB(B.fr,e,e,q,e),e),p,B.cB,o,B.dN,new A.W(B.as1,A.a11(B.fU,d,B.fa,B.ku),e)],n),B.b7,B.r,B.v,0,B.E)}}
+d=A.a6(A.a([r,B.bR,A.cy(A.e(A.b("\xdcberspringen",e),e,e,e,e,e,e,e,e,e),B.c4S,e,e,new A.bdS(f,s),e,d)],n),B.b8,B.r,B.v,0,B.E)}return A.a6(A.a([new A.W(B.bi,new A.eB(B.fr,e,e,q,e),e),p,B.cB,o,B.dN,new A.W(B.as1,A.a11(B.fU,d,B.fa,B.ku),e)],n),B.b8,B.r,B.v,0,B.E)}}
 A.bdT.prototype={
 $2(a,b){},
 $S:84}
@@ -71622,14 +71622,14 @@ if(k)p.push(A.eH(-30,A.cR(A.bt(l,B.ais,B.O,l,l,new A.b1(this.b.cx,l,l,l,A.a([new
 p=A.ax(A.dC(B.bA,p,B.O,B.bz,l),1)
 k=k?46:26
 o=B.m.C(1-Math.abs(r),0,1)
-n=A.e(j.b,l,l,l,l,l,A.d(a).ok.e,B.ba,l,l)
+n=A.e(j.b,l,l,l,l,l,A.d(a).ok.e,B.b7,l,l)
 m=A.d(a).ok.y
 m=m==null?l:m.an(this.b.ch)
-return new A.W(B.as3,A.a6(A.a([p,new A.aM(l,k,l,l),A.tP(A.Cw(A.a6(A.a([n,B.aO,A.e(j.c,l,l,l,l,l,m,B.ba,l,l)],q),B.F,B.r,B.v,0,B.E),new A.w(r*28,0)),o)],q),B.F,B.r,B.v,0,B.E),l)},
+return new A.W(B.as3,A.a6(A.a([p,new A.aM(l,k,l,l),A.tP(A.Cw(A.a6(A.a([n,B.aO,A.e(j.c,l,l,l,l,l,m,B.b7,l,l)],q),B.F,B.r,B.v,0,B.E),new A.w(r*28,0)),o)],q),B.F,B.r,B.v,0,B.E),l)},
 $S:843}
 A.B1.prototype={
 W(){var s=$.ao()
-return new A.WW(B.Bq,B.b9,new A.dk(B.cc,s),B.j0,new A.dk(B.cc,s),A.aB(t.N))}}
+return new A.WW(B.Bq,B.ba,new A.dk(B.cc,s),B.j0,new A.dk(B.cc,s),A.aB(t.N))}}
 A.ob.prototype={
 I(){return"_Step."+this.b}}
 A.WW.prototype={
@@ -71693,7 +71693,7 @@ return A.k(f.fa("einwilligungen",A.y(["typ",j.a,"erteilt",j.b,"textversion","202
 case 6:case 4:++k
 s=3
 break
-case 5:if(p.as===B.b9&&p.cx!=null){o=p.CW
+case 5:if(p.as===B.ba&&p.cx!=null){o=p.CW
 n=p.cx
 n.toString
 i=A.aQp(o,n,p.cy).a}else i=null
@@ -71717,7 +71717,7 @@ o.m(0,"onboarding_fertig",!0)
 o.m(0,"erinnerung_woche",a)
 o.m(0,"erinnerung_termine",a)
 if(i!=null)o.m(0,"geburtstermin",i.da())
-if(p.as===B.b9&&p.cx!=null)o.D(0,A.y(["termin_basis",p.CW.b,"basis_datum",p.cx.da(),"zykluslaenge",p.cy],m,l))
+if(p.as===B.ba&&p.cx!=null)o.D(0,A.y(["termin_basis",p.CW.b,"basis_datum",p.cx.da(),"zykluslaenge",p.cy],m,l))
 if(p.as===B.aV&&p.cx!=null)o.D(0,A.y(["baby_geburt",p.cx.da(),"baby_name",B.o.cP(p.db.a.a),"baby_geschlecht",p.dx],m,l))
 if(p.as===B.c3)o.m(0,"zykluslaenge",p.cy)
 s=7
@@ -71787,8 +71787,8 @@ q.push(B.aO)
 l=A.b("Ohne Werbung. Deine Eintr\xe4ge bleiben auf deinem Ger\xe4t, solange du kein Konto anlegst.",m)
 s=n.c
 s.toString
-q.push(A.e(l,m,m,m,m,m,A.d(s).ok.Q,B.ba,m,m))
-return new A.OP(p,A.a6(q,B.b7,B.r,B.b2,0,B.E),m)},
+q.push(A.e(l,m,m,m,m,m,A.d(s).ok.Q,B.b7,m,m))
+return new A.OP(p,A.a6(q,B.b8,B.r,B.b2,0,B.E),m)},
 aKC(){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=g.c
 e.toString
 e=t.o.a(A.d(e).c.h(0,A.a0(t.F)))
@@ -71811,7 +71811,7 @@ i=A.a([new A.IX(q,new A.bhj(g),p,o,B.c53),B.cB,new A.IX(n,new A.bhk(g),m,f,B.c52
 if(!g.y||!g.Q||!g.z)B.f.D(i,A.a([B.cB,A.e(A.b("Alle drei Best\xe4tigungen sind n\xf6tig, damit die App deine Angaben speichern darf.",f),f,f,f,f,f,A.bz(f,f,e.ch,f,f,f,f,f,f,f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f),f,f,f)],h))
 return new A.oc(s,f,i,r,g.gqU(),f)},
 aKj(){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.b("Wo stehst du gerade?",i),g=A.b("Babyliebe passt sich an. Du kannst die Phase sp\xe4ter jederzeit wechseln.",i),f=A.d3(A.e(A.b("Weiter",i),i,i,i,i,i,i,i,i,i),i,new A.bhd(j),i),e=A.a([],t.p)
-for(s=[new A.el([B.c3,B.dn,A.b("Wir w\xfcnschen uns ein Kind",i),A.b("Zyklus, fruchtbare Tage und Bereitschafts-Check",i)]),new A.el([B.b9,B.ik,A.b("Ich bin schwanger",i),A.b("Woche f\xfcr Woche, Werkzeuge und Ratgeber",i)]),new A.el([B.aV,B.hw,A.b("Unser Baby ist da",i),A.b("Stillen, Schlaf, Wachstum, Impfungen und U-Termine",i)])],r=s.length,q=0;q<r;++q){p={}
+for(s=[new A.el([B.c3,B.dn,A.b("Wir w\xfcnschen uns ein Kind",i),A.b("Zyklus, fruchtbare Tage und Bereitschafts-Check",i)]),new A.el([B.ba,B.ik,A.b("Ich bin schwanger",i),A.b("Woche f\xfcr Woche, Werkzeuge und Ratgeber",i)]),new A.el([B.aV,B.hw,A.b("Unser Baby ist da",i),A.b("Stillen, Schlaf, Wachstum, Impfungen und U-Termine",i)])],r=s.length,q=0;q<r;++q){p={}
 o=s[q]
 p.a=null
 o=o.a
@@ -71920,7 +71920,7 @@ r=A.b("W\xe4hle alles, was passt. Danach richten wir Babyliebe f\xfcr dich ein."
 q=A.d3(A.e(A.b("Weiter",a3),a3,a3,a3,a3,a3,a3,a3,a3,a3),B.c4R,new A.bhx(a2),a3)
 p=t.p
 o=A.a([],p)
-for(n=t.Wy,n=A.y([B.c3,A.a([new A.j("zyklus",A.b("Meinen Zyklus verstehen",a3)),new A.j("fruchtbar",A.b("Fruchtbare Tage kennen",a3)),new A.j("gesund",A.b("Mich gut vorbereiten",a3)),new A.j("ruhe",A.b("Gelassen bleiben",a3)),new A.j("paar",A.b("Als Paar gemeinsam planen",a3))],n),B.b9,A.a([new A.j("woche",A.b("Verstehen, was sich jede Woche tut",a3)),new A.j("ernaehrung",A.b("Gesund essen und bewegen",a3)),new A.j("ruhe",A.b("Ruhe finden und gut schlafen",a3)),new A.j("geburt",A.b("Mich auf die Geburt vorbereiten",a3)),new A.j("termine",A.b("Termine und Vorsorge im Blick",a3)),new A.j("paar",A.b("Meine Partnerin oder meinen Partner einbeziehen",a3))],n),B.aV,A.a([new A.j("schlaf",A.b("Besser schlafen, f\xfcr uns alle",a3)),new A.j("stillen",A.b("Stillen oder Fl\xe4schchen meistern",a3)),new A.j("entwicklung",A.b("Die Entwicklung verfolgen",a3)),new A.j("termine",A.b("U-Untersuchungen und Impfungen im Blick",a3)),new A.j("ich",A.b("Auch auf mich achten",a3))],n)],t.PV,t.Qa).h(0,a2.as),m=n.length,l=a4.db,k=a2.dy,j=a4.cx,i=a4.b,a4=a4.a,h=0;h<n.length;n.length===m||(0,A.B)(n),++h){g={}
+for(n=t.Wy,n=A.y([B.c3,A.a([new A.j("zyklus",A.b("Meinen Zyklus verstehen",a3)),new A.j("fruchtbar",A.b("Fruchtbare Tage kennen",a3)),new A.j("gesund",A.b("Mich gut vorbereiten",a3)),new A.j("ruhe",A.b("Gelassen bleiben",a3)),new A.j("paar",A.b("Als Paar gemeinsam planen",a3))],n),B.ba,A.a([new A.j("woche",A.b("Verstehen, was sich jede Woche tut",a3)),new A.j("ernaehrung",A.b("Gesund essen und bewegen",a3)),new A.j("ruhe",A.b("Ruhe finden und gut schlafen",a3)),new A.j("geburt",A.b("Mich auf die Geburt vorbereiten",a3)),new A.j("termine",A.b("Termine und Vorsorge im Blick",a3)),new A.j("paar",A.b("Meine Partnerin oder meinen Partner einbeziehen",a3))],n),B.aV,A.a([new A.j("schlaf",A.b("Besser schlafen, f\xfcr uns alle",a3)),new A.j("stillen",A.b("Stillen oder Fl\xe4schchen meistern",a3)),new A.j("entwicklung",A.b("Die Entwicklung verfolgen",a3)),new A.j("termine",A.b("U-Untersuchungen und Impfungen im Blick",a3)),new A.j("ich",A.b("Auch auf mich achten",a3))],n)],t.PV,t.Qa).h(0,a2.as),m=n.length,l=a4.db,k=a2.dy,j=a4.cx,i=a4.b,a4=a4.a,h=0;h<n.length;n.length===m||(0,A.B)(n),++h){g={}
 f=n[h]
 g.a=null
 e=g.a=f.a
@@ -71936,7 +71936,7 @@ a0=A.e(f.b,a3,a3,a3,a3,a3,A.d(a0).ok.w,a3,a3,a3)
 f=k.n(0,g.a)?B.il:B.ox
 o.push(new A.W(B.cu,new A.wk(A.dA(!1,new A.cK(b,b,b,b),!0,A.bt(a3,A.ai(A.a([new A.cZ(1,B.aT,a0,a3),A.ay(f,k.n(0,g.a)?a4:l,a3,a3,a3)],p),B.F,B.r,B.v,0,a3,a3),B.O,a3,a3,new A.b1(a3,a3,new A.fm(a1,a1,a1,a1),new A.cK(a,a,a,a),a3,a3,B.aj),a3,a3,a3,a3,B.e_,a3,a3,a3),a3,!0,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,new A.bhy(g,a2),a3,a3,a3,a3,a3,a3,a3),B.bQ,!1,0,d,a3,a3,a3,a3,!0,B.O,B.aa,new A.cK(c,c,c,c),a3),a3))}return new A.oc(s,r,o,q,a2.gqU(),a3)},
 aIa(){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.b("Sollen wir dich erinnern?",i),g=A.b("Wir melden uns nur, wenn es wirklich hilft.",i),f=t.p,e=A.a6(A.a([A.d3(A.e(A.b("Erinnerungen erlauben",i),i,i,i,i,i,i,i,i,i),i,new A.bh9(j),i),A.cy(A.e(A.b("Jetzt nicht",i),i,i,i,i,i,i,i,i,i),i,i,i,new A.bha(j),i,i)],f),B.F,B.r,B.v,0,B.E),d=A.a([],f),c=A.a([],t.UT)
-if(j.as===B.b9)c.push(new A.c6(B.mc,A.b("Dein w\xf6chentliches Update",i),A.b("Zu Beginn jeder Woche: was sich bei deinem Baby und dir tut.",i)))
+if(j.as===B.ba)c.push(new A.c6(B.mc,A.b("Dein w\xf6chentliches Update",i),A.b("Zu Beginn jeder Woche: was sich bei deinem Baby und dir tut.",i)))
 c.push(new A.c6(B.md,A.b("Deine Termine",i),A.b("Am Vortag der Termine, die du in Babyliebe eintr\xe4gst.",i)))
 c.push(new A.c6(B.LY,A.b("Jederzeit \xe4nderbar",i),A.b("In den Einstellungen kannst du alles einzeln abschalten.",i)))
 s=c.length
@@ -72220,7 +72220,7 @@ p=t.X
 o=j.$2(B.md,A.b("Dein errechneter Geburtstermin ist der {date}.",A.y(["date",A.bR("d. MMMM yyyy",k,k).aP(r.a)],q,p)))
 r=j.$2(B.ik,A.b("Du bist {weeksLabel} schwanger \u2013 das ist die {ssw}. SSW.",A.y(["weeksLabel",A.aaX(m.b,m.c),"ssw",r.io(m.d)+1],q,p)))
 n=m.e
-return new A.W(B.L1,A.a6(A.a([s,B.cx,o,r,j.$2(B.h3,n>=0?A.b("Noch {floor} Wochen und {zahl} Tage bis zum Termin.",A.y(["floor",B.m.eW(n/7),"zahl",B.q.Z(n,7)],q,p)):A.b("Dein Termin ist bereits \xfcberschritten.",l)),B.av,A.d3(A.e(A.b("\xdcbernehmen",l),l,l,l,l,l,l,l,l,l),l,new A.bho(a),l)],t.p),B.b7,B.r,B.b2,0,B.E),l)},
+return new A.W(B.L1,A.a6(A.a([s,B.cx,o,r,j.$2(B.h3,n>=0?A.b("Noch {floor} Wochen und {zahl} Tage bis zum Termin.",A.y(["floor",B.m.eW(n/7),"zahl",B.q.Z(n,7)],q,p)):A.b("Dein Termin ist bereits \xfcberschritten.",l)),B.av,A.d3(A.e(A.b("\xdcbernehmen",l),l,l,l,l,l,l,l,l,l),l,new A.bho(a),l)],t.p),B.b8,B.r,B.b2,0,B.E),l)},
 $S:364}
 A.bhq.prototype={
 $2(a,b){var s=null
@@ -72305,7 +72305,7 @@ B(a){var s,r=this,q=null,p=A.rd(B.aBX,q,A.e(A.b("Zur\xfcck",q),q,q,q,q,q,q,q,q,q
 if(m!=null){s=A.d(a).ok.y
 B.f.D(n,A.a([B.aO,A.e(m,q,q,q,q,q,s==null?q:s.an(t.o.a(A.d(a).c.h(0,A.a0(t.F))).ch),q,q,q)],o))}n.push(B.GV)
 B.f.D(n,r.e)
-return A.a6(A.a([new A.eB(B.fs,q,q,p,q),A.ax(A.bS(n,q,B.as_,q,B.Z,!1),1),new A.W(B.as0,r.f,q)],o),B.b7,B.r,B.v,0,B.E)}}
+return A.a6(A.a([new A.eB(B.fs,q,q,p,q),A.ax(A.bS(n,q,B.as_,q,B.Z,!1),1),new A.W(B.as0,r.f,q)],o),B.b8,B.r,B.v,0,B.E)}}
 A.IX.prototype={
 B(a){var s,r,q,p,o,n,m,l=this,k=null,j=t.o.a(A.d(a).c.h(0,A.a0(t.F)))
 j.toString
@@ -72340,7 +72340,7 @@ m.push(B.jR)
 m.push(A.ax(A.a6(A.a([A.e(l.f,k,k,k,k,k,A.d(a).ok.w,k,k,k),B.bZ,A.e(l.r,k,k,k,k,k,A.d(a).ok.Q,k,k,k)],n),B.P,B.r,B.v,0,B.E),1))
 n=s?B.M5:B.ox
 m.push(A.ay(n,s?j.a:j.db,k,k,k))
-return A.aT(k,!0,k,A.dA(!1,r,!0,A.nd(A.ai(m,B.F,B.r,B.v,0,k,k),k,B.as,new A.b1(q,k,o,p,k,k,B.aj),B.CT,k,k,k,B.b8,k),k,!0,k,k,k,k,k,k,k,k,k,k,k,l.w,k,k,k,k,k,k,k),!1,k,k,k,!1,k,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,s,k,k,k,k,k,k,B.S,k)}}
+return A.aT(k,!0,k,A.dA(!1,r,!0,A.nd(A.ai(m,B.F,B.r,B.v,0,k,k),k,B.as,new A.b1(q,k,o,p,k,k,B.aj),B.CT,k,k,k,B.b9,k),k,!0,k,k,k,k,k,k,k,k,k,k,k,l.w,k,k,k,k,k,k,k),!1,k,k,k,!1,k,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,s,k,k,k,k,k,k,B.S,k)}}
 A.b6P.prototype={
 $3(a,b,c){return A.ay(this.a.d,this.b.ch,null,null,null)},
 $S:371}
@@ -72446,17 +72446,17 @@ B.f.D(p,A.a([B.cB,A.ai(A.a([new A.W(B.aqM,A.ay(B.aBa,l.a,m,m,20),m),B.bE,A.ax(A.
 p.push(B.cx)
 p.push(B.bHZ)
 p.push(B.aO)
-p.push(A.e(A.b("Notfall-Nummern und Warnzeichen sind immer frei zug\xe4nglich, auch ohne Kauf.",m),m,m,m,m,m,A.d(a).ok.Q,B.ba,m,m))
+p.push(A.e(A.b("Notfall-Nummern und Warnzeichen sind immer frei zug\xe4nglich, auch ohne Kauf.",m),m,m,m,m,m,A.d(a).ok.Q,B.b7,m,m))
 return p},
 ava(a,b){var s,r,q,p,o=null,n="d MMMM yyyy",m=t.o.a(A.d(a).c.h(0,A.a0(t.F)))
 m.toString
 s=b.a
 r=s.h(0,"premium_bis")
 q=A.cF(A.x(r==null?"":r))
-r=A.e(A.b("Babyliebe ist f\xfcr immer freigeschaltet",o),B.c5b,o,o,o,o,A.d(a).ok.e,B.ba,o,o)
+r=A.e(A.b("Babyliebe ist f\xfcr immer freigeschaltet",o),B.c5b,o,o,o,o,A.d(a).ok.e,B.b7,o,o)
 s=J.h(s.h(0,"premium_dauerhaft"),!0)||q==null?A.b("Danke, dass du Babyliebe unterst\xfctzt.",o):A.b("L\xe4uft bis {datum} und verl\xe4ngert sich, wenn du nicht k\xfcndigst. K\xfcndigen kannst du jederzeit in den Abo-Einstellungen von App Store oder Google Play.",A.y(["datum",A.bR("d. MMMM yyyy",n,n).aP(q)],t.N,t.X))
 p=A.d(a).ok.y
-return A.a([B.aka,B.a1,r,B.av,A.e(s,o,o,o,o,o,p==null?o:p.an(m.ch),B.ba,o,o),B.a1,A.d3(A.e(A.b("Weiter",o),o,o,o,o,o,o,o,o,o),o,new A.aOS(this,a),o)],t.p)}}
+return A.a([B.aka,B.a1,r,B.av,A.e(s,o,o,o,o,o,p==null?o:p.an(m.ch),B.b7,o,o),B.a1,A.d3(A.e(A.b("Weiter",o),o,o,o,o,o,o,o,o,o),o,new A.aOS(this,a),o)],t.p)}}
 A.aOT.prototype={
 $1(a){return a.gq8()},
 $S:873}
@@ -72505,10 +72505,10 @@ o=A.iw(p,1)
 n=A.eH(0,A.oA(b,a.b,!0),b,b,b,0,0,74)
 m=A.b("Ohne Kauf",b)
 l=r==null
-m=A.e(m,b,b,b,b,b,l?b:r.an(a.ch),B.ba,b,b)
+m=A.e(m,b,b,b,b,b,l?b:r.an(a.ch),B.b7,b,b)
 k=A.b("Mit Babyliebe",b)
 j=t.p
-k=A.a([new A.W(B.arf,A.ai(A.a([B.atx,new A.aM(74,b,m,b),new A.aM(74,b,A.e(k,b,b,b,b,b,l?b:r.an(a.a),B.ba,b,b),b)],j),B.F,B.r,B.v,0,b,b),b)],j)
+k=A.a([new A.W(B.arf,A.ai(A.a([B.atx,new A.aM(74,b,m,b),new A.aM(74,b,A.e(k,b,b,b,b,b,l?b:r.an(a.a),B.b7,b,b),b)],j),B.F,B.r,B.v,0,b,b),b)],j)
 for(m=t.N,l=t.X,l=A.oK(A.a([new A.j(A.b("Notfall-Nummern und Warnzeichen",b),!0),new A.j(A.b("Trittz\xe4hler, Wehen-Timer und Wochenbett",b),!0),new A.j(A.b("Woche f\xfcr Woche mit Baby in 3D",b),!1),new A.j(A.b("{n} Ratgeber mit Quellen",A.y(["n",$.pJ().length],m,l)),!1),new A.j(A.b("\xdcbungen, Meditationen und eigene Musik",b),!1),new A.j(A.b("{n} Rezepte mit Sicherheitshinweisen",A.y(["n",19],m,l)),!1),new A.j(A.b("Kliniktasche, Kalender und alle Werkzeuge",b),!1),new A.j(A.b("Partner-Modus und Bericht f\xfcr Hebamme oder \xc4rztin",b),!1),new A.j(A.b("Ohne Werbung, Daten bleiben bei dir",b),!1)],t.ZV),0,t.mn),m=J.b0(l.a),l=l.b,i=new A.ks(m,l);i.q();){h=i.c
 h=h>=0?new A.j(l+h,m.gO()):A.ag(A.cU())
 g=h.b
@@ -72537,7 +72537,7 @@ q.toString
 this.gbJ().au($.a0J(),t.Jd)
 this.a.toString
 s=A.b9(18)
-return A.bt(r,A.a6(A.a([A.ay(B.Md,q.ay,r,r,30),B.av,A.e(A.b("Babyliebe Plus kannst du in der App auf deinem iPhone oder Android-Handy kaufen.",r),r,r,r,r,r,A.bz(r,r,q.ch,r,r,r,r,r,r,r,r,r,r,r,r,r,1.4,!0,r,r,r,r,r,r,r,r),B.ba,r,r)],t.p),B.F,B.r,B.v,0,B.E),B.O,r,r,new A.b1(q.cx,r,r,s,r,r,B.aj),r,r,B.c4U,r,B.b8,r,r,r)}}
+return A.bt(r,A.a6(A.a([A.ay(B.Md,q.ay,r,r,30),B.av,A.e(A.b("Babyliebe Plus kannst du in der App auf deinem iPhone oder Android-Handy kaufen.",r),r,r,r,r,r,A.bz(r,r,q.ch,r,r,r,r,r,r,r,r,r,r,r,r,r,1.4,!0,r,r,r,r,r,r,r,r),B.b7,r,r)],t.p),B.F,B.r,B.v,0,B.E),B.O,r,r,new A.b1(q.cx,r,r,s,r,r,B.aj),r,r,B.c4U,r,B.b9,r,r,r)}}
 A.Qv.prototype={
 dP(a,b){return B.bk}}
 A.aaO.prototype={
@@ -72578,13 +72578,13 @@ n=t.p
 m=A.a([],n)
 if(r)m.push(new A.An(A.b("Hilfe",a),A.b(a0,a),new A.Bm(s.gfZ(),new A.aUL(a2),a),a,B.aqI,a))
 l=a1.ch
-m.push(A.ct(A.ai(A.a([new A.eE(B.ip,a1.dx,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Notfall-Nummern und Warnzeichen",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.bDS(s.gjI())+" \xb7 "+A.b(A.yt(s.gjI()),a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a1.dy,a,a,new A.aUM(a2),B.b8,18,a))
+m.push(A.ct(A.ai(A.a([new A.eE(B.ip,a1.dx,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Notfall-Nummern und Warnzeichen",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.bDS(s.gjI())+" \xb7 "+A.b(A.yt(s.gjI()),a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a1.dy,a,a,new A.aUM(a2),B.b9,18,a))
 m.push(B.aO)
 k=A.d(a2).ax
 j=k.e
 k=j==null?k.c:j
-m.push(A.ct(A.ai(A.a([new A.eE(B.DV,k,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Hilfe finden",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.b(u.b1,a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a,a,a,new A.aUN(a2),B.b8,18,a))
-if(s.gdR()===B.b9&&!J.h(s.a.h(0,"verlust"),!0))B.f.D(m,A.a([B.aO,A.ct(A.ai(A.a([new A.eE(B.dn,a1.f,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Schwangerschaft verloren?",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.b("Ruhiger Modus mit Hilfe und Nummern, ohne Wochen-Inhalte",a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a,a,a,new A.aUO(a2,a3,s),B.b8,18,a)],n))
+m.push(A.ct(A.ai(A.a([new A.eE(B.DV,k,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Hilfe finden",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.b(u.b1,a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a,a,a,new A.aUN(a2),B.b9,18,a))
+if(s.gdR()===B.ba&&!J.h(s.a.h(0,"verlust"),!0))B.f.D(m,A.a([B.aO,A.ct(A.ai(A.a([new A.eE(B.dn,a1.f,48,a),B.bD,A.ax(A.a6(A.a([A.e(A.b("Schwangerschaft verloren?",a),a,a,a,a,a,A.d(a2).ok.w,a,a,a),A.e(A.b("Ruhiger Modus mit Hilfe und Nummern, ohne Wochen-Inhalte",a),a,a,a,a,a,A.d(a2).ok.Q,a,a,a)],n),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,l,a,a,a)],n),B.F,B.r,B.v,0,a,a),a,a,a,new A.aUO(a2,a3,s),B.b9,18,a)],n))
 m.push(new A.bM(A.b("Werkzeuge",a),a,a,B.KM,a))
 k=t.wx
 j=A.a([],k)
@@ -72688,7 +72688,7 @@ p=A.e(A.b("Angemeldet",h),h,h,h,h,h,A.d(a).ok.at,h,h,h)
 o=q.z
 if(o==null)o=""
 n=t.p
-o=A.ct(A.ai(A.a([new A.eE(B.Mn,e.y,48,h),B.bD,A.ax(A.a6(A.a([p,A.e(o,h,h,h,h,h,A.d(a).ok.w,h,h,h),new A.jz(r.b,new A.b2L(a),h,h,t.Sj)],n),B.P,B.r,B.v,0,B.E),1)],n),B.F,B.r,B.v,0,h,h),h,h,h,h,B.b8,18,h)
+o=A.ct(A.ai(A.a([new A.eE(B.Mn,e.y,48,h),B.bD,A.ax(A.a6(A.a([p,A.e(o,h,h,h,h,h,A.d(a).ok.w,h,h,h),new A.jz(r.b,new A.b2L(a),h,h,t.Sj)],n),B.P,B.r,B.v,0,B.E),1)],n),B.F,B.r,B.v,0,h,h),h,h,h,h,B.b9,18,h)
 p=A.wr(A.e(A.b("Abmelden",h),h,h,h,h,h,h,h,h,h),new A.b2M(a,r),h)
 m=A.ij(h,h,h,h,h,h,h,h,h,e.dx,h,h,h,h,h,h,h,h,h,h)
 return A.bT(s,h,A.bS(A.a([o,B.a1,new A.jz(r.c,new A.b2N(r),h,h,t.D0),B.ai,p,B.Ax,A.cy(A.e(A.b("Konto und Cloud-Daten l\xf6schen",h),h,h,h,h,h,h,h,h,h),h,h,h,new A.b2O(i,a,e,r),h,m)],n),h,B.aJ,h,B.Z,!1),h,h,h)}s=A.c3(h,h,h,!0,!0,h,h,1,h,h,h,!1,h,!1,h,h,h,h,!0,h,h,h,h,h,A.e(i.grC()?A.b(g,h):A.b(f,h),h,h,h,h,h,h,h,h,h),h,h,h,1,h,!0)
@@ -73021,7 +73021,7 @@ q=A.c3(g,g,g,!0,!0,g,g,1,g,g,g,!1,g,!1,g,g,g,g,!0,g,g,g,g,g,A.e(A.b("Daten & Dat
 p=A.b("Babyliebe verkauft deine Daten nicht und gibt deine Eintr\xe4ge und Gesundheitsdaten nicht f\xfcr Werbung weiter. Werbung in der kostenlosen Version ist nicht personalisiert. Ohne Konto bleibt alles auf diesem Ger\xe4t.",g)
 o=A.b("Deine Daten",g)
 n=t.p
-m=A.ct(A.ai(A.a([new A.eE(B.aBx,e.a,48,g),B.bD,A.ax(A.a6(A.a([A.e(A.b("Daten exportieren",g),g,g,g,g,g,A.d(a).ok.w,g,g,g),A.e(A.b("Alle Eintr\xe4ge als Datei (JSON) \u2013 z. B. zum Sichern oder Weitergeben.",g),g,g,g,g,g,A.d(a).ok.Q,g,g,g)],n),B.P,B.r,B.v,0,B.E),1)],n),B.F,B.r,B.v,0,g,g),g,g,g,new A.aAv(this,a,b),B.b8,18,g)
+m=A.ct(A.ai(A.a([new A.eE(B.aBx,e.a,48,g),B.bD,A.ax(A.a6(A.a([A.e(A.b("Daten exportieren",g),g,g,g,g,g,A.d(a).ok.w,g,g,g),A.e(A.b("Alle Eintr\xe4ge als Datei (JSON) \u2013 z. B. zum Sichern oder Weitergeben.",g),g,g,g,g,g,A.d(a).ok.Q,g,g,g)],n),B.P,B.r,B.v,0,B.E),1)],n),B.F,B.r,B.v,0,g,g),g,g,g,new A.aAv(this,a,b),B.b9,18,g)
 l=A.b("Einwilligungen",g)
 k=A.e(A.b("Verarbeitung von Gesundheitsdaten (Art. 9 DSGVO)",g),g,g,g,g,g,A.d(a).ok.x,g,g,g)
 if(J.h(r.a.h(0,"einwilligung_gesundheit"),!0)){j=J.bw(s)
@@ -73032,7 +73032,7 @@ j=A.e(j,g,g,g,g,g,A.d(a).ok.Q,g,g,g)
 i=A.e(A.b("Ohne diese Einwilligung kann Babyliebe deine Angaben nicht speichern. Wenn du sie widerrufst, werden alle Daten auf diesem Ger\xe4t und, falls du ein Konto hast, dein Konto mit allen Cloud-Daten gel\xf6scht.",g),g,g,g,g,g,A.d(a).ok.z,g,g,g)
 e=e.dx
 h=A.ij(g,g,g,g,g,g,g,g,g,e,g,g,B.an,g,g,g,g,g,g,g)
-h=A.ct(A.a6(A.a([k,B.bR,j,B.ai,i,B.av,A.cy(A.e(A.b("Einwilligung widerrufen und Daten l\xf6schen",g),g,g,g,g,g,g,g,g,g),g,g,g,new A.aAw(this,a,b),g,h)],n),B.P,B.r,B.v,0,B.E),g,g,g,g,B.b8,18,g)
+h=A.ct(A.a6(A.a([k,B.bR,j,B.ai,i,B.av,A.cy(A.e(A.b("Einwilligung widerrufen und Daten l\xf6schen",g),g,g,g,g,g,g,g,g,g),g,g,g,new A.aAw(this,a,b),g,h)],n),B.P,B.r,B.v,0,B.E),g,g,g,g,B.b9,18,g)
 i=A.b("L\xf6schen",g)
 e=A.aOp(g,g,g,g,g,g,g,g,g,e,g,g,g,g,g,g,g,g,g,g)
 return A.bT(q,g,A.bS(A.a([new A.cH(p,g,B.io,B.hl,g,g),new A.bM(o,g,g,new A.T(0,24,0,8),g),m,new A.bM(l,g,g,new A.T(0,24,0,8),g),h,new A.bM(i,g,g,new A.T(0,24,0,8),g),A.tT(B.h4,A.e(A.b("Alle Daten von diesem Ger\xe4t l\xf6schen",g),g,g,g,g,g,g,g,g,g),new A.aAx(this,a,b),e),B.cx,A.cy(A.e(A.b("Datenschutzerkl\xe4rung lesen",g),g,g,g,g,g,g,g,g,g),g,g,g,new A.aAy(a),g,g)],n),g,B.aJ,g,B.Z,!1),g,g,g)}}
@@ -73079,7 +73079,7 @@ a=A.a([l,B.bZ,A.e(k,h,h,h,h,h,j==null?h:j.an(a.ch),h,h,h)],i)
 if(s.gq8()){l=A.b9(20)
 k=A.b("FREIGESCHALTET",h)
 j=A.d(a0).ok.ax
-B.f.D(a,A.a([B.av,A.bt(h,A.e(k,h,h,h,h,h,j==null?h:j.aeL(B.I,B.bU,1.4),h,h,h),B.O,h,h,new A.b1(h,h,h,l,h,B.E6,B.aj),h,h,h,h,B.KP,h,h,h)],i))}a=A.a([new A.W(B.id,A.ct(A.ai(A.a([m,B.jR,A.ax(A.a6(a,B.P,B.r,B.v,0,B.E),1)],i),B.F,B.r,B.v,0,h,h),h,h,h,h,B.b8,18,h),h)],i)
+B.f.D(a,A.a([B.av,A.bt(h,A.e(k,h,h,h,h,h,j==null?h:j.aeL(B.I,B.bU,1.4),h,h,h),B.O,h,h,new A.b1(h,h,h,l,h,B.E6,B.aj),h,h,h,h,B.KP,h,h,h)],i))}a=A.a([new A.W(B.id,A.ct(A.ai(A.a([m,B.jR,A.ax(A.a6(a,B.P,B.r,B.v,0,B.E),1)],i),B.F,B.r,B.v,0,h,h),h,h,h,h,B.b9,18,h),h)],i)
 if(!s.gq8()&&!J.h(s.a.h(0,g),!0)){m=A.bt(h,B.Mu,B.O,h,h,new A.b1(B.I.cI(0.14),h,h,A.b9(14),h,h,B.aj),h,44,h,h,h,h,h,44)
 l=A.b("Babyliebe freischalten",h)
 k=A.d(a0).ok.w
@@ -73094,12 +73094,12 @@ m=A.b("Lebensphase",h)
 k=B.py.h(0,s.gdR())
 k.toString
 k=A.a([l,q.$4$onTap$subtitle(B.aAU,m,new A.aQD(a0,s,a1),A.b(k,h))],i)
-if(s.gdR()===B.b9){m=A.b("Geburtstermin",h)
+if(s.gdR()===B.ba){m=A.b("Geburtstermin",h)
 if(s.cS(f)==null)l=A.b(e,h)
 else{l=s.cS(f)
 l.toString
-l=A.bR(d,c,c).aP(l)}k.push(q.$4$onTap$subtitle(B.h3,m,new A.aQO(a0),l))}if(s.gdR()===B.b9&&!J.h(s.a.h(0,g),!0))k.push(q.$4$onTap$subtitle(B.dn,A.b("Schwangerschaftsverlust",h),new A.aQR(a0,a1,s),A.b("Ruhiger Modus mit Hilfe und Unterst\xfctzung",h)))
-if(s.gdR()===B.b9&&J.h(s.a.h(0,g),!0))k.push(q.$4$onTap$subtitle(B.dn,A.b("Ruhiger Modus ist an",h),new A.aQS(a1),A.b("Tippe, um die Schwangerschaft wieder anzuzeigen",h)))
+l=A.bR(d,c,c).aP(l)}k.push(q.$4$onTap$subtitle(B.h3,m,new A.aQO(a0),l))}if(s.gdR()===B.ba&&!J.h(s.a.h(0,g),!0))k.push(q.$4$onTap$subtitle(B.dn,A.b("Schwangerschaftsverlust",h),new A.aQR(a0,a1,s),A.b("Ruhiger Modus mit Hilfe und Unterst\xfctzung",h)))
+if(s.gdR()===B.ba&&J.h(s.a.h(0,g),!0))k.push(q.$4$onTap$subtitle(B.dn,A.b("Ruhiger Modus ist an",h),new A.aQS(a1),A.b("Tippe, um die Schwangerschaft wieder anzuzeigen",h)))
 if(s.gdR()===B.aV){m=A.b("Unser Baby",h)
 if(s.cS(b)==null)l=A.b(e,h)
 else{l=s.go9().length===0?"Geboren":s.go9()
@@ -73156,7 +73156,7 @@ return A.t($async$$0,r)},
 $S:4}
 A.aQA.prototype={
 $1(a){var s=null,r=this.a
-return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,B.aCr,B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.q5,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.aQy(this.b,r,a),s)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,B.aCr,B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.q5,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.aQy(this.b,r,a),s)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.aQy.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p
@@ -73184,7 +73184,7 @@ if(o===B.aV&&l.cS("baby_geburt")==null){if(n.e!=null)A.bh(n,"/baby-da",t.X)
 s=1
 break}s=4
 return A.k(p.c.aD($.bp(),t.V).fm("profil","me",A.y(["phase",o.b],t.N,t.z)),$async$$0)
-case 4:if(o===B.b9&&l.cS("geburtstermin")==null&&n.e!=null)A.bh(n,"/profil/termin",t.X)
+case 4:if(o===B.ba&&l.cS("geburtstermin")==null&&n.e!=null)A.bh(n,"/profil/termin",t.X)
 case 1:return A.r(q,r)}})
 return A.t($async$$0,r)},
 $S:4}
@@ -73307,7 +73307,7 @@ A.GR.prototype={
 dP(a,b){var s,r,q=null,p=b.au($.cs(),t.Q),o=b.aD($.bp(),t.V),n=b.au($.bJ9(),t.gn).gp(),m=p.a,l=A.b4(m.h(0,"vitamin_erinnerung")),k=A.c3(q,q,q,!0,!0,q,q,1,q,q,q,!1,q,!1,q,q,q,q,!0,q,q,q,q,q,A.e(A.b("Erinnerungen",q),q,q,q,q,q,q,q,q,q),q,q,q,1,q,!0),j=A.a([],t.p)
 if(n===!1){s=A.b("Mitteilungen sind auf deinem Handy aus",q)
 j.push(new A.W(B.L_,new A.cH(A.b("Babyliebe kann dich gerade nicht erinnern. Erlaube Mitteilungen in den Einstellungen deines Handys unter Apps \u2192 Babyliebe \u2192 Mitteilungen.",q),s,B.LY,B.dT,A.cy(A.e(A.b("Erneut fragen",q),q,q,q,q,q,q,q,q,q),q,q,q,new A.aSn(b),q,q),q),q))}if(J.h(m.h(0,"verlust"),!0))j.push(new A.W(B.L_,A.e(A.b("Im ruhigen Modus pausieren alle Erinnerungen. Sie gehen weiter, wenn du ihn beendest.",q),q,q,q,q,q,A.d(a).ok.z,q,q,q),q))
-if(p.gdR()===B.b9){s=J.h(m.h(0,"erinnerung_woche"),!1)
+if(p.gdR()===B.ba){s=J.h(m.h(0,"erinnerung_woche"),!1)
 r=A.e(A.b("W\xf6chentliches Update",q),q,q,q,q,q,q,q,q,q)
 j.push(A.x1(q,q,new A.aSo(o),A.e(A.b("Zu Beginn jeder Schwangerschaftswoche um 9 Uhr",q),q,q,q,q,q,q,q,q,q),r,!s))}s=J.h(m.h(0,"erinnerung_termine"),!1)
 r=A.e(A.b("Termine",q),q,q,q,q,q,q,q,q,q)
@@ -73645,7 +73645,7 @@ k=A.b("N\xe4chste Woche",h)
 l=i.gh2()<42?new A.b4L(i):h
 r.push(A.eH(20,A.ai(A.a([new A.xM(B.LX,q,p,h),B.ck,m,B.ck,new A.xM(B.M2,k,l,h)],s),B.F,B.r,B.v,0,h,h),h,h,16,16,h,h))
 if(i.x!=null){q=A.fG(A.na(i.gh2()).y).length===0?A.b("Woche {week}",A.y(["week",i.gh2()],o,n)):B.f.gU(A.fG(A.na(i.gh2()).y))
-r.push(A.eH(h,A.e(q,h,h,h,h,h,A.bz(h,h,b,h,h,h,h,h,h,h,h,17,h,h,B.bm,h,1.3,!0,h,h,h,h,h,h,h,h),B.ba,h,h),h,h,24,24,64,h))}return A.bT(h,h,A.nd(A.dC(B.bA,A.a([a1,a2,a,A.jt(!0,A.dC(B.bA,r,B.X,B.bz,h),B.an,!0)],s),B.X,B.bz,h),h,B.as,new A.b1(h,h,h,h,h,new A.jX(B.fU,B.fT,B.df,a0,h,h),B.aj),B.j2,h,h,h,h,h),h,h,h)}}
+r.push(A.eH(h,A.e(q,h,h,h,h,h,A.bz(h,h,b,h,h,h,h,h,h,h,h,17,h,h,B.bm,h,1.3,!0,h,h,h,h,h,h,h,h),B.b7,h,h),h,h,24,24,64,h))}return A.bT(h,h,A.nd(A.dC(B.bA,A.a([a1,a2,a,A.jt(!0,A.dC(B.bA,r,B.X,B.bz,h),B.an,!0)],s),B.X,B.bz,h),h,B.as,new A.b1(h,h,h,h,h,new A.jX(B.fU,B.fT,B.df,a0,h,h),B.aj),B.j2,h,h,h,h,h),h,h,h)}}
 A.b4v.prototype={
 $0(){var s=this.a
 s.w=this.b
@@ -73860,7 +73860,7 @@ o=A.a([p,B.bR,A.e(c,s,s,s,s,s,o==null?s:o.ug(r.ch,1.45),s,s,s)],n)
 if(e!=null)B.f.D(o,A.a([B.b6,A.e(e,s,s,s,s,s,A.d(q).ok.Q,s,s,s)],n))
 q=A.a([new A.eE(a,r.at,44,s),B.bD,A.ax(A.a6(o,B.P,B.r,B.v,0,B.E),1)],n)
 if(d!=null)q.push(A.ay(B.bN,r.ch,s,s,s))
-return new A.W(B.j3,A.ct(A.ai(q,B.P,B.r,B.v,0,s,s),s,s,s,d,B.b8,18,s),s)},
+return new A.W(B.j3,A.ct(A.ai(q,B.P,B.r,B.v,0,s,s),s,s,s,d,B.b9,18,s),s)},
 $3(a,b,c){return this.$5$onTap$source(a,b,c,null,null)},
 $4$onTap(a,b,c,d){return this.$5$onTap$source(a,b,c,d,null)},
 $4$source(a,b,c,d){return this.$5$onTap$source(a,b,c,null,d)},
@@ -73896,7 +73896,7 @@ $1(a){var s,r=null,q=A.b("Wenn du deine Schwangerschaft verloren hast, tut uns d
 q=A.e(q,r,r,r,r,r,p==null?r:p.eH(1.5),r,r,r)
 p=A.b("Babyliebe blendet dann Wochen-Inhalte und Erinnerungen aus und zeigt dir stattdessen Unterst\xfctzung und Nummern. Nichts wird gel\xf6scht, du kannst jederzeit zur\xfcckwechseln.",r)
 s=A.d(a).ok.z
-return A.a6(A.a([q,B.aO,A.e(p,r,r,r,r,r,s==null?r:s.ug(t.o.a(A.d(a).c.h(0,A.a0(t.F))).ch,1.5),r,r,r),B.cx,A.d3(A.e(A.b("Ruhigen Modus einschalten",r),r,r,r,r,r,r,r,r,r),r,new A.byB(this.a,a,this.b,this.c),r),B.av,A.cy(A.e(A.b("Abbrechen",r),r,r,r,r,r,r,r,r,r),r,r,r,new A.byC(a),r,r)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([q,B.aO,A.e(p,r,r,r,r,r,s==null?r:s.ug(t.o.a(A.d(a).c.h(0,A.a0(t.F))).ch,1.5),r,r,r),B.cx,A.d3(A.e(A.b("Ruhigen Modus einschalten",r),r,r,r,r,r,r,r,r,r),r,new A.byB(this.a,a,this.b,this.c),r),B.av,A.cy(A.e(A.b("Abbrechen",r),r,r,r,r,r,r,r,r,r),r,r,r,new A.byC(a),r,r)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.byB.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p,o,n,m,l
@@ -73936,7 +73936,7 @@ q=b.au($.ez(),t.j)
 q=A.bR("EEEE, d. MMMM",m,m).aP(q)
 q=A.a([new A.dv(new A.An(r,n,new A.Bm(s.gfZ(),new A.b06(a),n),q,B.D6,n),n)],t.p)
 p=s.gdR()
-A:{o=B.b9===p
+A:{o=B.ba===p
 if(o&&J.h(s.a.h(0,"verlust"),!0)){r=A.cfc(a,b,s)
 break A}if(o){r=A.cfZ(a,b,s)
 break A}if(B.aV===p){r=A.cch(a,b,s)
@@ -74069,7 +74069,7 @@ p=A.d(a).ok.Q
 o=t.p
 o=A.a([A.ai(A.a([A.ax(A.a6(A.a([s,A.e(q,l,l,l,l,l,p==null?l:p.an(k.ch),l,l,l)],o),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,k.ch,l,l,l)],o),B.F,B.r,B.v,0,l,l),B.ai],o)
 for(k=r.length,s=this.c,n=0;n<r.length;r.length===k||(0,A.B)(r),++n){m=r[n]
-o.push(new A.W(B.fc,new A.Py(m,s>=m.b&&s<=m.c,l,l),l))}return A.ct(A.a6(o,B.P,B.r,B.v,0,B.E),l,l,l,new A.boZ(a),B.b8,18,l)}}
+o.push(new A.W(B.fc,new A.Py(m,s>=m.b&&s<=m.c,l,l),l))}return A.ct(A.a6(o,B.P,B.r,B.v,0,B.E),l,l,l,new A.boZ(a),B.b9,18,l)}}
 A.boY.prototype={
 $1(a){return a.c>=this.a.c},
 $S:158}
@@ -74121,7 +74121,7 @@ if(q){o=s.d
 o=A.b("So gro\xdf wie: {fruit}",A.y(["fruit",A.b(o==null?"":o,f)],t.N,t.X))}else o=A.b("Tippe, um die Gr\xf6\xdfe deines Babys diese Woche zu sehen",f)
 if(q){n=A.b("Diese Woche ist dein Baby so gro\xdf wie",f)
 m=A.d(a).ok.w
-n=A.e(n,f,f,f,f,f,m==null?f:m.an(e.x),B.ba,f,f)
+n=A.e(n,f,f,f,f,f,m==null?f:m.an(e.x),B.b7,f,f)
 m=s.d
 m.toString
 l=s.b
@@ -74196,7 +74196,7 @@ n=A.e(q.en("titel"),k,k,k,k,k,A.d(a).ok.w,k,k,k)
 m=q.cn("zeit")
 m.toString
 l=t.p
-return new A.W(B.j5,A.ct(A.ai(A.a([new A.eE(B.md,p,48,k),B.bD,A.ax(A.a6(A.a([o,n,A.e(A.tg(m),k,k,k,k,k,A.d(a).ok.Q,k,k,k)],l),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,s.ch,k,k,k)],l),B.F,B.r,B.v,0,k,k),k,k,k,new A.bpQ(a),B.b8,18,k),k)}}
+return new A.W(B.j5,A.ct(A.ai(A.a([new A.eE(B.md,p,48,k),B.bD,A.ax(A.a6(A.a([o,n,A.e(A.tg(m),k,k,k,k,k,A.d(a).ok.Q,k,k,k)],l),B.P,B.r,B.v,0,B.E),1),A.ay(B.bN,s.ch,k,k,k)],l),B.F,B.r,B.v,0,k,k),k,k,k,new A.bpQ(a),B.b9,18,k),k)}}
 A.bpO.prototype={
 $1(a){var s=a.cn("zeit")
 if(s==null)s=A.aj(1970,1,1,0,0,0,0)
@@ -74278,7 +74278,7 @@ s=s.e
 r=s==null
 if((r?l:A.b(s,l))!=null){s=A.b("Heute: {todo}",A.y(["todo",r?l:A.b(s,l)],p,o))
 p=A.d(a).ok.Q
-B.f.D(q,A.a([B.aO,A.e(s,l,l,l,l,l,p==null?l:p.an(k.ay),l,l,l)],m))}return A.ct(A.a6(q,B.P,B.r,B.v,0,B.E),l,l,l,new A.bqM(a),B.b8,18,n)}}
+B.f.D(q,A.a([B.aO,A.e(s,l,l,l,l,l,p==null?l:p.an(k.ay),l,l,l)],m))}return A.ct(A.a6(q,B.P,B.r,B.v,0,B.E),l,l,l,new A.bqM(a),B.b9,18,n)}}
 A.bqM.prototype={
 $0(){return A.bh(this.a,"/tool/wochenbett",t.X)},
 $S:0}
@@ -74318,7 +74318,7 @@ return r==null?A.b("noch nichts",null):A.c06(r)},
 $S:970}
 A.b4p.prototype={
 $4(a,b,c,d){var s=null,r=this.a
-return A.ax(A.dA(!1,A.b9(14),!0,new A.W(B.D1,A.a6(A.a([A.ay(a,this.b.a,s,s,s),B.b6,A.e(b,s,s,s,s,s,A.d(r).ok.at,s,s,s),B.bZ,A.e(c,s,s,s,s,s,B.c06,B.ba,s,s)],t.p),B.F,B.r,B.v,0,B.E),s),s,!0,s,s,s,s,s,s,s,s,s,s,s,new A.b4q(r,d),s,s,s,s,s,s,s),1)},
+return A.ax(A.dA(!1,A.b9(14),!0,new A.W(B.D1,A.a6(A.a([A.ay(a,this.b.a,s,s,s),B.b6,A.e(b,s,s,s,s,s,A.d(r).ok.at,s,s,s),B.bZ,A.e(c,s,s,s,s,s,B.c06,B.b7,s,s)],t.p),B.F,B.r,B.v,0,B.E),s),s,!0,s,s,s,s,s,s,s,s,s,s,s,new A.b4q(r,d),s,s,s,s,s,s,s),1)},
 $S:971}
 A.b4q.prototype={
 $0(){return A.bh(this.a,this.b,t.X)},
@@ -74465,7 +74465,7 @@ m=A.ax(A.i2(n.a>=20?A.b("L\xe4nge (Scheitel bis Fu\xdf)",b3):A.b("L\xe4nge (Sche
 k=n.c
 if((k==null?0:k)<1)k="< 1"
 else{k.toString
-k=A.ff("#,##0",A.f3($.e9)).aP(k)}k=A.ai(A.a([m,B.bE,A.ax(A.i2(A.b("Gewicht",b3),"g",k),1)],b),B.b7,B.r,B.v,0,b3,b3)
+k=A.ff("#,##0",A.f3($.e9)).aP(k)}k=A.ai(A.a([m,B.bE,A.ax(A.i2(A.b("Gewicht",b3),"g",k),1)],b),B.b8,B.r,B.v,0,b3,b3)
 m=A.ay(B.M8,a1,b3,b3,b3)
 i=A.d8(b3,b3,b3,b3,b3,b3,b3,b3,b3,b3,A.b("So gro\xdf wie ",b3))
 d=n.d
@@ -74689,7 +74689,7 @@ return A.t($async$$0,r)},
 $S:4}
 A.axq.prototype={
 $1(a){var s=this,r=null,q=s.a
-return A.a6(A.a([A.dS(r,B.b1,!0,r,!0,B.X,r,A.e_(),q,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Deine Gedanken und W\xfcnsche",r),r,r,r,r,r,r,r,r,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,r,r,r,r,5,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.lg,r,r,r,r),B.a1,A.d3(A.e(A.b("Speichern",r),r,r,r,r,r,r,r,r,r),r,new A.axp(s.b,s.c,s.d,s.e,q,a),r)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.dS(r,B.b1,!0,r,!0,B.X,r,A.e_(),q,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Deine Gedanken und W\xfcnsche",r),r,r,r,r,r,r,r,r,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,r,r,r,r,5,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.lg,r,r,r,r),B.a1,A.d3(A.e(A.b("Speichern",r),r,r,r,r,r,r,r,r,r),r,new A.axp(s.b,s.c,s.d,s.e,q,a),r)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.axp.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p
@@ -74800,7 +74800,7 @@ n=t.p
 q=A.c3(A.a([A.dz(f,f,f,A.ay(p.a?B.DS:B.Mk,f,f,f,f),f,f,new A.b5j(g),f,f,f,o)],n),f,f,!0,!0,f,f,1,f,f,f,!1,f,!1,f,f,f,f,!0,f,f,f,f,f,q,f,f,f,1,f,!0)
 o=A.a([A.cR(new A.aM(280,280,A.iQ(g.gDE(),new A.b5k(e,g,d,r),f,f),f),f,f),B.av],n)
 if(g.f){p=g.e*60-g.x
-o.push(A.cR(A.e(A.b("Noch {fmt}",A.y(["fmt",""+B.q.bv(p,60)+":"+B.o.d8(B.q.j(B.q.Z(p,60)),2,"0")],t.N,t.X)),f,f,f,f,f,A.d(a).ok.w,f,f,f),f,f))}else if(g.r)o.push(A.cR(A.e(A.b("Gut gemacht. Nimm dir einen Moment, bevor du weitermachst.",f),f,f,f,f,f,A.d(a).ok.w,B.ba,f,f),f,f))
+o.push(A.cR(A.e(A.b("Noch {fmt}",A.y(["fmt",""+B.q.bv(p,60)+":"+B.o.d8(B.q.j(B.q.Z(p,60)),2,"0")],t.N,t.X)),f,f,f,f,f,A.d(a).ok.w,f,f,f),f,f))}else if(g.r)o.push(A.cR(A.e(A.b("Gut gemacht. Nimm dir einen Moment, bevor du weitermachst.",f),f,f,f,f,f,A.d(a).ok.w,B.b7,f,f),f,f))
 o.push(B.a1)
 if(g.f)o.push(A.wr(A.e(A.b("Beenden",f),f,f,f,f,f,f,f,f,f),g.gaNy(),f))
 else o.push(A.qi(B.rS,f,A.e(A.b("{minutes} Minuten starten",A.y(["minutes",g.e],t.N,t.X)),f,f,f,f,f,f,f,f,f),g.gavJ(),f))
@@ -74811,7 +74811,7 @@ j=k.a
 i=j===g.d.a?d:f
 h=A.a([new A.eE(k.e,m,44,f),B.bD,new A.cZ(1,B.aT,A.a6(A.a([A.e(A.b(k.b,f),f,f,f,f,f,A.d(a).ok.w,f,f,f),B.bZ,A.e(A.b(k.c,f),f,f,f,f,f,A.d(a).ok.Q,f,f,f)],n),B.P,B.r,B.v,0,B.E),f)],n)
 if(j===g.d.a)h.push(A.ay(B.il,m,f,f,f))
-p.push(new A.W(B.cu,new A.iv(A.ai(h,B.P,B.r,B.v,0,f,f),new A.b5l(g,k),B.b8,i,f,18,f,f),f))}p.push(new A.bM(A.b("Dauer",f),f,f,new A.T(0,14,0,8),f))
+p.push(new A.W(B.cu,new A.iv(A.ai(h,B.P,B.r,B.v,0,f,f),new A.b5l(g,k),B.b9,i,f,18,f,f),f))}p.push(new A.bM(A.b("Dauer",f),f,f,new A.T(0,14,0,8),f))
 d=t.lM
 n=t.S
 p.push(A.BQ(new A.b5m(g),A.a([new A.ev(2,A.e(A.b("2 Min.",f),f,f,f,f,f,f,f,f,f),d),new A.ev(3,A.e(A.b("3 Min.",f),f,f,f,f,f,f,f,f,f),d),new A.ev(5,A.e(A.b("5 Min.",f),f,f,f,f,f,f,f,f,f),d),new A.ev(10,A.e(A.b("10 Min.",f),f,f,f,f,f,f,f,f,f),d)],t.OV),A.bK([g.e],n),!1,f,n))
@@ -74916,7 +74916,7 @@ g=A.tk(B.j7,A.e(A.b("Termin",a2),a2,a2,a2,a2,a2,a2,a2,a2,a2),new A.b6j(a1,a6))
 f=A.dz(a2,a2,a2,B.My,a2,a2,new A.b6k(a1),a2,a2,a2,A.b("Vorheriger Monat",a2))
 e=a1.w
 d=t.p
-e=A.ai(A.a([f,A.ax(A.e(A.bR(a3,a3,a3).aP(e),a2,a2,a2,a2,a2,A.d(a6).ok.w,B.ba,a2,a2),1),A.dz(a2,a2,a2,B.oE,a2,a2,new A.b6l(a1),a2,a2,a2,A.b("N\xe4chster Monat",a2))],d),B.F,B.r,B.v,0,a2,a2)
+e=A.ai(A.a([f,A.ax(A.e(A.bR(a3,a3,a3).aP(e),a2,a2,a2,a2,a2,A.d(a6).ok.w,B.b7,a2,a2),1),A.dz(a2,a2,a2,B.oE,a2,a2,new A.b6l(a1),a2,a2,a2,A.b("N\xe4chster Monat",a2))],d),B.F,B.r,B.v,0,a2,a2)
 f=A.a([],d)
 for(c=[A.b("Mo",a2),A.b("Di",a2),A.b("Mi",a2),A.b("Do",a2),A.b("Fr",a2),A.b("Sa",a2),A.b("So",a2)],b=c.length,n=0;n<b;++n)f.push(new A.cZ(1,B.aT,new A.jK(B.ag,a2,a2,A.e(c[n],a2,a2,a2,a2,a2,A.d(a6).ok.ax,a2,a2,a2),a2),a2))
 f=A.ai(f,B.F,B.r,B.v,0,a2,a2)
@@ -75049,7 +75049,7 @@ l=A.b("Notiz",i)
 k=j.e
 n=A.a([e,B.ai,r,B.ai,new A.kr(m,i),B.ai,A.dS(i,B.b1,!1,i,!0,B.X,i,A.e_(),n,i,i,i,i,i,2,A.dQ(i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,A.b("Fragen, Ergebnisse, Mitbringen \u2026",i),i,i,i,i,i,i,i,i,l,!0,!0,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i),B.a4,!0,i,!0,i,!1,i,B.b4,i,i,i,i,i,i,i,i,i,3,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aJ,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.aE,i,B.lg,i,i,i,i),B.a1,A.d3(A.e(A.b("Speichern",i),i,i,i,i,i,i,i,i,i),i,new A.byW(q,h,k,n,g,a),i)],s)
 if(!f){h=A.ij(i,i,i,i,i,i,i,i,i,t.o.a(A.d(a).c.h(0,A.a0(t.F))).dx,i,i,i,i,i,i,i,i,i,i)
-B.f.D(n,A.a([B.av,A.cy(A.e(A.b("Termin l\xf6schen",i),i,i,i,i,i,i,i,i,i),i,i,i,new A.byX(k,g,a),i,h)],s))}return A.a6(n,B.b7,B.r,B.v,0,B.E)},
+B.f.D(n,A.a([B.av,A.cy(A.e(A.b("Termin l\xf6schen",i),i,i,i,i,i,i,i,i,i),i,i,i,new A.byX(k,g,a),i,h)],s))}return A.a6(n,B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.byT.prototype={
 $1(a){return this.b.$1(new A.byS(this.a,this.c))},
@@ -75143,7 +75143,7 @@ g=a===0
 f=g?0:a0/a
 g=g?"0%":""+B.m.aB(a0/a*100)+"%"
 c=A.d(b6).ok.as
-r=A.a([new A.W(B.id,A.ct(A.ai(A.a([new A.ab5(f,64,7,A.e(g,b3,b3,b3,b3,b3,c==null?b3:c.WC(15,B.bU),b3,b3,b3),b3),B.jR,A.ax(A.e(A.b("{done} von {total} erledigt",A.y(["done",a0,"total",a],r,t.X)),b3,b3,b3,b3,b3,A.d(b6).ok.r,b3,b3,b3),1)],j),B.F,B.r,B.v,0,b3,b3),b3,b3,b3,b3,B.b8,18,b3),b3)],j)
+r=A.a([new A.W(B.id,A.ct(A.ai(A.a([new A.ab5(f,64,7,A.e(g,b3,b3,b3,b3,b3,c==null?b3:c.WC(15,B.bU),b3,b3,b3),b3),B.jR,A.ax(A.e(A.b("{done} von {total} erledigt",A.y(["done",a0,"total",a],r,t.X)),b3,b3,b3,b3,b3,A.d(b6).ok.r,b3,b3,b3),1)],j),B.F,B.r,B.v,0,b3,b3),b3,b3,b3,b3,B.b9,18,b3),b3)],j)
 for(g=A.bH8(l),f=g.length,l=l===B.Jz,c=t.kG,n=0;n<g.length;g.length===f||(0,A.B)(g),++n){h=g[n]
 a3=A.a([],j)
 if(B.f.eF(o,new A.az5(h))){a4=A.b(h.b,b3)
@@ -75325,7 +75325,7 @@ $1(a){return J.h(a.c.h(0,"ausgeblendet"),!0)},
 $S:11}
 A.ayW.prototype={
 $1(a){var s=null,r=this.b,q=new A.ayX(this.a,r,this.c,a)
-return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Was m\xf6chtest du hinzuf\xfcgen?",s),s,s,s,s,s,s,s,s,s,!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new A.ayV(q),s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.lg,s,s,s,s),B.a1,A.d3(A.e(A.b("Hinzuf\xfcgen",s),s,s,s,s,s,s,s,s,s),s,q,s)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Was m\xf6chtest du hinzuf\xfcgen?",s),s,s,s,s,s,s,s,s,s,!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new A.ayV(q),s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.lg,s,s,s,s),B.a1,A.d3(A.e(A.b("Hinzuf\xfcgen",s),s,s,s,s,s,s,s,s,s),s,q,s)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.ayX.prototype={
 $0(){var s=0,r=A.u(t.H),q,p=this,o,n
@@ -75684,7 +75684,7 @@ f=d.d
 e=d.e
 r=A.a([s,B.av,q,B.a1,o,B.ai,l,B.ai,new A.kr(A.a([A.jQ(j,!0,new A.aBi(m,a0,a1),A.bR("d. MMMM yyyy",b,b).aP(i))],r),c),B.a1,A.d3(A.e(A.b("Speichern",c),c,c,c,c,c,c,c,c,c),c,new A.aBj(m,f,p,n,e,a0),c)],r)
 if(e!=null){a=A.ij(c,c,c,c,c,c,c,c,c,a.dx,c,c,c,c,c,c,c,c,c,c)
-r.push(A.cy(A.e(A.b("Eintrag l\xf6schen",c),c,c,c,c,c,c,c,c,c),c,c,c,new A.aBk(f,e,a0),c,a))}return A.a6(r,B.b7,B.r,B.v,0,B.E)},
+r.push(A.cy(A.e(A.b("Eintrag l\xf6schen",c),c,c,c,c,c,c,c,c,c),c,c,c,new A.aBk(f,e,a0),c,a))}return A.a6(r,B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.aBh.prototype={
 $0(){return this.c.$1(new A.aBg(this.a,this.b))},
@@ -75824,10 +75824,10 @@ k=t.X
 h=A.e(A.b("Heute: {weeksLabel} ({ssw}. SSW, {trimester}. Trimester)",A.y(["weeksLabel",A.aaX(n,m),"ssw",o.io(r)+1,"trimester",o.ak9(r)],l,k)),f,f,f,f,f,f,f,f,f)
 h=A.a([h,B.bR,A.e(A.e4(r,p)>=0?A.b("Noch {daysLeft} Tage",A.y(["daysLeft",A.e4(r,p)],l,k)):A.b("{x} Tage \xfcber dem Termin",A.y(["x",-A.e4(r,p)],l,k)),f,f,f,f,f,f,f,f,f)],i)
 if(g.gbJ().au($.cs(),t.Q).gjI()===B.f4){p=A.aj(p.ga4(),p.ga1(),p.ga5()+-42,0,0,0,0)
-B.f.D(h,A.a([B.bR,A.e(A.b("Mutterschutz ab {date}",A.y(["date",A.bR(e,d,d).aP(p)],l,k)),f,f,f,f,f,f,f,f,f)],i))}B.f.D(q,h)}c=A.a([new A.kr(j,f),B.cx,A.ct(A.a6(q,B.P,B.r,B.v,0,B.E),c.e,f,f,f,B.b8,18,f)],i)
+B.f.D(h,A.a([B.bR,A.e(A.b("Mutterschutz ab {date}",A.y(["date",A.bR(e,d,d).aP(p)],l,k)),f,f,f,f,f,f,f,f,f)],i))}B.f.D(q,h)}c=A.a([new A.kr(j,f),B.cx,A.ct(A.a6(q,B.P,B.r,B.v,0,B.E),c.e,f,f,f,B.b9,18,f)],i)
 if(g.z>1)B.f.D(c,A.a([B.ai,new A.cH(g.gbJ().au($.cs(),t.Q).gjI()===B.f4?A.b("Mehrlinge kommen im Durchschnitt fr\xfcher zur Welt. Nach der Geburt verl\xe4ngert sich der Mutterschutz auf zw\xf6lf Wochen.",f):A.b("Mehrlinge kommen im Durchschnitt fr\xfcher zur Welt.",f),f,B.fC,B.cU,f,f)],i))
 c.push(B.cx)
-c.push(A.d3(A.e(g.a.d?A.b("Speichern",f):A.b("Als meinen Geburtstermin \xfcbernehmen",f),f,f,f,f,f,f,f,f,f),f,new A.ba4(g,o),f))
+c.push(A.d3(A.e(g.a.d?A.b("Speichern",f):A.b("Als Geburtstermin \xfcbernehmen",f),f,f,f,f,f,f,B.b7,f,f),f,new A.ba4(g,o),f))
 c.push(B.a1)
 c.push(new A.dW(B.SR,f,A.b("So rechnet Babyliebe: Naegele-Regel, also erster Tag der letzten Periode plus 280 Tage, angepasst an deine Zyklusl\xe4nge. Der erste Ultraschall kann den Termin genauer bestimmen.",f),f))
 return A.bT(s,f,A.bS(c,f,B.aJ,f,B.Z,!1),f,f,f)}}
@@ -76030,7 +76030,7 @@ A.b75.prototype={
 $1(a){var s=this,r=null,q=s.b,p=s.c,o=s.a,n=s.d
 q=A.a([A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),q,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Name (optional)",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.q5,r,r,r,r),B.ai,A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),p,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Telefonnummer",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.he,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),B.a1,A.d3(A.e(A.b("Speichern",r),r,r,r,r,r,r,r,r,r),r,new A.b73(o,p,a,n,q),r)],t.p)
 if(o.w!=null){p=A.ij(r,r,r,r,r,r,r,r,r,t.o.a(A.d(a).c.h(0,A.a0(t.F))).dx,r,r,r,r,r,r,r,r,r,r)
-q.push(A.cy(A.e(A.b("Entfernen",r),r,r,r,r,r,r,r,r,r),r,r,r,new A.b74(o,n,a),r,p))}return A.a6(q,B.b7,B.r,B.v,0,B.E)},
+q.push(A.cy(A.e(A.b("Entfernen",r),r,r,r,r,r,r,r,r,r),r,r,r,new A.b74(o,n,a),r,p))}return A.a6(q,B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.b73.prototype={
 $0(){var s=0,r=A.u(t.H),q,p=this,o,n,m
@@ -76303,7 +76303,7 @@ this.az()},
 a5l(a){return""+B.q.bv(a,60)+":"+B.o.d8(B.q.j(B.q.Z(a,60)),2,"0")},
 B(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=t.o.a(A.d(a).c.h(0,A.a0(t.F)))
 f.toString
-if(h.x)return A.a6(A.a([A.ay(B.il,f.a,g,g,72),B.ai,A.e(A.b("Fertig",g),g,g,g,g,g,A.d(a).ok.f,g,g,g),B.b6,A.e(A.b(h.a.r,g),g,g,g,g,g,A.d(a).ok.z,B.ba,g,g),B.cx,A.d3(A.e(A.b("Schlie\xdfen",g),g,g,g,g,g,g,g,g,g),g,new A.bcN(a),g)],t.p),B.F,B.r,B.b2,0,B.E)
+if(h.x)return A.a6(A.a([A.ay(B.il,f.a,g,g,72),B.ai,A.e(A.b("Fertig",g),g,g,g,g,g,A.d(a).ok.f,g,g,g),B.b6,A.e(A.b(h.a.r,g),g,g,g,g,g,A.d(a).ok.z,B.b7,g,g),B.cx,A.d3(A.e(A.b("Schlie\xdfen",g),g,g,g,g,g,g,g,g,g),g,new A.bcN(a),g)],t.p),B.F,B.r,B.b2,0,B.E)
 s=B.f.i1(h.a.e,0,new A.bcO(),t.S)
 r=h.a.e[h.e]
 q=r.e?f.y:f.a
@@ -76317,11 +76317,11 @@ k=A.d(a).ok.at
 f=k==null?g:k.an(f.ch)
 f=A.e(l.d,g,g,g,g,g,f,g,g,g)
 r=A.dC(B.ag,A.a([A.aYa(A.aze(q.cI(0.15),q,B.iH,9,1-p/r.c),g),A.a6(A.a([A.e(""+h.f,g,g,g,g,g,A.bz(g,g,q,g,g,g,g,g,g,g,g,54,g,g,B.bU,g,1,!0,g,g,g,g,g,g,g,g),g,g,g),A.e(A.b("Sekunden",g),g,g,g,g,g,A.d(a).ok.Q,g,g,g)],n),B.F,B.r,B.b2,0,B.E)],n),B.X,B.bz,g)
-p=A.e(h.a.e[h.e].a,g,g,g,g,g,A.d(a).ok.r,B.ba,g,g)
+p=A.e(h.a.e[h.e].a,g,g,g,g,g,A.d(a).ok.r,B.b7,g,g)
 l=h.a.e[h.e]
 k=A.d(a).ok.z
 k=k==null?g:k.eH(1.5)
-k=A.e(l.b,g,g,g,g,g,k,B.ba,g,g)
+k=A.e(l.b,g,g,g,g,g,k,B.b7,g,g)
 l=A.b("Zur\xfcck",g)
 l=A.bM3(B.aBT,h.e===0?g:new A.bcP(h),l)
 j=h.w?A.b("Weiter",g):A.b("Pause",g)
@@ -76491,7 +76491,7 @@ r=r==null?l:r.kS(h,B.aS)
 q=t.p
 r=A.a([p,A.e(g+" \xb7 "+n+s,l,l,l,l,l,r,l,l,l),B.av,A.e(f,l,l,l,l,l,A.d(o).ok.z,l,l,l)],q)
 if(k===B.IZ||k===B.IY)B.f.D(r,A.a([B.av,A.rd(B.rR,l,A.e(A.b("Notfall-Nummern",l),l,l,l,l,l,l,l,l,l),new A.axD(o),l)],q))
-return A.bt(l,A.a6(r,B.P,B.r,B.v,0,B.E),B.O,l,l,new A.b1(i,l,l,j,l,l,B.aj),l,l,l,l,B.b8,l,l,l)},
+return A.bt(l,A.a6(r,B.P,B.r,B.v,0,B.E),B.O,l,l,new A.b1(i,l,l,j,l,l,B.aj),l,l,l,l,B.b9,l,l,l)},
 $S:321}
 A.axD.prototype={
 $0(){return A.bh(this.a,"/tool/notfall",t.X)},
@@ -76513,7 +76513,7 @@ $0(){return this.a.aD($.bp(),t.V).fI("blutdruck",this.b.a)},
 $S:0}
 A.axB.prototype={
 $1(a){var s=this,r=null,q=s.a,p=s.b,o=t.p,n=s.c
-return A.a6(A.a([A.ai(A.a([A.ax(A.dS(r,B.b1,!0,r,!0,B.X,r,A.e_(),q,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Oben",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,"mmHg",r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),1),B.bE,A.ax(A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),p,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Unten",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,"mmHg",r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),1)],o),B.F,B.r,B.v,0,r,r),B.ai,A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),n,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Puls (optional)",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,A.b("pro Min.",r),r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),B.a1,A.d3(A.e(A.b("Speichern",r),r,r,r,r,r,r,r,r,r),r,new A.axA(q,p,n,a,s.d),r)],o),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.ai(A.a([A.ax(A.dS(r,B.b1,!0,r,!0,B.X,r,A.e_(),q,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Oben",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,"mmHg",r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),1),B.bE,A.ax(A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),p,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Unten",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,"mmHg",r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),1)],o),B.F,B.r,B.v,0,r,r),B.ai,A.dS(r,B.b1,!1,r,!0,B.X,r,A.e_(),n,r,r,r,r,r,2,A.dQ(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.b("Puls (optional)",r),!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,A.b("pro Min.",r),r),B.a4,!0,r,!0,r,!1,r,B.b4,r,r,r,r,r,B.fp,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,B.aJ,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.aE,r,B.c0,r,r,r,r),B.a1,A.d3(A.e(A.b("Speichern",r),r,r,r,r,r,r,r,r,r),r,new A.axA(q,p,n,a,s.d),r)],o),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.axA.prototype={
 $0(){var s=0,r=A.u(t.H),q,p=this,o,n,m,l,k
@@ -76620,7 +76620,7 @@ $S:57}
 A.axM.prototype={
 $2(a,b){var s,r,q,p=null,o=this.b,n=A.dS(p,B.b1,!0,p,!0,B.X,p,A.e_(),o,p,p,p,p,p,2,A.dQ(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.b("Wert",p),!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,"mg/dl",p),B.a4,!0,p,!0,p,!1,p,B.b4,p,p,p,p,p,B.fp,p,p,p,1,p,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.aJ,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.aE,p,B.c0,p,p,p,p),m=t.p,l=A.a([],m)
 for(s=this.a,r=0;r<3;++r){q=B.W0[r]
-l.push(A.hQ(p,A.e(A.bOG(q),p,p,p,p,p,p,p,p,p),new A.axK(s,b,q),s.a===q,p))}return A.a6(A.a([n,B.ai,A.ka(B.dg,l,B.dR,8,8),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.axL(s,o,a,this.c),p)],m),B.b7,B.r,B.v,0,B.E)},
+l.push(A.hQ(p,A.e(A.bOG(q),p,p,p,p,p,p,p,p,p),new A.axK(s,b,q),s.a===q,p))}return A.a6(A.a([n,B.ai,A.ka(B.dg,l,B.dR,8,8),B.a1,A.d3(A.e(A.b("Speichern",p),p,p,p,p,p,p,p,p,p),p,new A.axL(s,o,a,this.c),p)],m),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.axK.prototype={
 $1(a){return this.b.$1(new A.axJ(this.a,this.c))},
@@ -76869,7 +76869,7 @@ a3=a3.a
 j=t.N
 i=t.X
 h=t.p
-g=A.ct(A.ai(A.a([new A.eE(B.ih,a3,52,a2),B.bD,A.ax(A.a6(A.a([A.e(A.b("{minutes} Min. diese Woche",A.y(["minutes",o],j,i)),a2,a2,a2,a2,a2,A.d(a4).ok.w,a2,a2,a2),A.e(A.b("Mit Stimme, Text und Zeitanzeige. W\xe4hle eine \xdcbung und leg los.",a2),a2,a2,a2,a2,a2,A.d(a4).ok.Q,a2,a2,a2)],h),B.P,B.r,B.v,0,B.E),1)],h),B.F,B.r,B.v,0,a2,a2),a2,a2,a2,a2,B.b8,18,a2)
+g=A.ct(A.ai(A.a([new A.eE(B.ih,a3,52,a2),B.bD,A.ax(A.a6(A.a([A.e(A.b("{minutes} Min. diese Woche",A.y(["minutes",o],j,i)),a2,a2,a2,a2,a2,A.d(a4).ok.w,a2,a2,a2),A.e(A.b("Mit Stimme, Text und Zeitanzeige. W\xe4hle eine \xdcbung und leg los.",a2),a2,a2,a2,a2,a2,A.d(a4).ok.Q,a2,a2,a2)],h),B.P,B.r,B.v,0,B.E),1)],h),B.F,B.r,B.v,0,a2,a2),a2,a2,a2,a2,B.b9,18,a2)
 f=A.b("Mit Stimme und leisem Klang",a2)
 e=A.b("Eine ruhige Stimme liest dir jeden Schritt vor (die Stimme deines Handys, abschaltbar). Darunter liegt ein leiser, selbst gemachter Klang, den du ebenfalls ausschalten kannst.",a2)
 d=A.a([A.hQ(a2,A.e(A.b("Alle",a2),a2,a2,a2,a2,a2,a2,a2,a2,a2),new A.bfj(a1),a1.w==null,a2)],h)
@@ -76887,7 +76887,7 @@ a=A.b("{label} \xb7 {minutes} Min.",A.y(["label",A.bN2(k.c),"minutes",B.m.aB(k.g
 a0=A.d(a4).ok.at
 e.push(new A.cZ(1,B.aT,A.a6(A.a([d,A.e(a,a2,a2,a2,a2,a2,a0==null?a2:a0.an(a3),a2,a2,a2),B.bR,A.e(A.b(k.d,a2),a2,a2,a2,a2,a2,A.d(a4).ok.Q,a2,a2,a2)],h),B.P,B.r,B.v,0,B.E),a2))
 e.push(A.ay(B.Mj,a3,a2,a2,30))
-g.push(new A.W(B.cu,new A.iv(A.ai(e,B.P,B.r,B.v,0,a2,a2),new A.bfm(a1,a4,k),B.b8,a2,a2,18,a2,a2),a2))}g.push(B.av)
+g.push(new A.W(B.cu,new A.iv(A.ai(e,B.P,B.r,B.v,0,a2,a2),new A.bfm(a1,a4,k),B.b9,a2,a2,18,a2,a2),a2))}g.push(B.av)
 g.push(A.e(A.b("Diese \xdcbungen k\xf6nnen beim Entspannen helfen und sind keine Behandlung. H\xe4ltst du dich \xfcber Wochen niedergeschlagen, \xe4ngstlich oder ersch\xf6pft, sprich mit deiner Hebamme oder \xc4rztin. Die Telefonseelsorge ist rund um die Uhr unter 0800 111 0 111 erreichbar. Stand 09/2026.",a2),a2,a2,a2,a2,a2,A.d(a4).ok.Q,a2,a2,a2))
 g.push(B.CG)
 return A.bT(m,a2,A.bS(g,a2,B.cI,a2,B.Z,!1),a2,a2,a2)},
@@ -76964,7 +76964,7 @@ f=t._
 e=n.H1(a3,f)
 if(J.iO(e==null?B.is:e)){f=n.H1(a3,f)
 f.toString
-g.push(A.e(J.bDI(f,", "),a1,a1,a1,a1,a1,A.d(a6).ok.Q,a1,a1,a1))}h.push(A.ct(A.ai(A.a([new A.wn(k,40,a1,a1),B.bD,A.ax(A.a6(g,B.P,B.r,B.v,0,B.E),1)],i),B.F,B.r,B.v,0,a1,a1),a1,a1,a1,a1,B.b8,18,a1))}else{k=A.b("Wie geht es dir heute?",a1)
+g.push(A.e(J.bDI(f,", "),a1,a1,a1,a1,a1,A.d(a6).ok.Q,a1,a1,a1))}h.push(A.ct(A.ai(A.a([new A.wn(k,40,a1,a1),B.bD,A.ax(A.a6(g,B.P,B.r,B.v,0,B.E),1)],i),B.F,B.r,B.v,0,a1,a1),a1,a1,a1,a1,B.b9,18,a1))}else{k=A.b("Wie geht es dir heute?",a1)
 h.push(new A.cH(A.b("Ein kurzer Eintrag pro Tag zeigt dir mit der Zeit, was dir guttut, und hilft dir, beim Arzttermin genauer zu berichten.",a1),k,B.DZ,B.cU,a1,a1))}if(o.length>=2){k=A.b("Verlauf",a1)
 g=A.a([],t.n)
 for(f=o.length,d=0;d<o.length;o.length===f||(0,A.B)(o),++d){e=A.dN(o[d].c.h(0,a2))
@@ -77052,12 +77052,12 @@ i=j?o:B.ab
 i=A.nd(new A.wn(l,34,j?c:q,d),d,B.as,new A.b1(i,d,d,d,d,d,B.bB),B.fZ,d,d,d,B.h_,d)
 h=A.fG(B.yF)[n]
 j=p.a===l?c:q
-j=A.a6(A.a([i,A.e(h,d,2,d,d,d,new A.S(!0,j,d,d,d,d,11,B.bm,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d),B.ba,d,d)],s),B.F,B.r,B.v,0,B.E)
+j=A.a6(A.a([i,A.e(h,d,2,d,d,d,new A.S(!0,j,d,d,d,d,11,B.bm,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d),B.b7,d,d)],s),B.F,B.r,B.v,0,B.E)
 r.push(new A.cZ(1,B.aT,new A.j4(new A.r2(d,d,d,d,d,m===l,!0,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,k,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,B.S,d,d,d,d),!1,!1,d,!1,!1,new A.w4(j,new A.aNm(p,b,n),d,d,d,d,d,d,d,d,d,d,d,d,d,!1,B.bB,d,d,d,d,d,d,d,d,d,!0,!1,d,!1,d,!0,d,d,d),d),d))}c=A.ai(r,B.P,B.r,B.v,0,d,d)
 r=A.a([],s)
 for(q=A.ch7(e.b.gdR()),o=q.length,m=e.c,g=0;g<q.length;q.length===o||(0,A.B)(q),++g){f=q[g]
 r.push(A.bEM(A.e(f,d,d,d,d,d,d,d,d,d),new A.aNn(b,m,f),m.n(0,f)))}q=e.d
-return A.a6(A.a([c,B.a1,A.ka(B.dg,r,B.dR,8,8),B.cB,A.dS(d,B.b1,!1,d,!0,B.X,d,A.e_(),q,d,d,d,d,d,2,A.dQ(d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,A.b("Notiz (optional)",d),!0,!0,!1,d,d,d,d,d,d,d,d,d,d,d,d,d,d),B.a4,!0,d,!0,d,!1,d,B.b4,d,d,d,d,d,d,d,d,d,2,d,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,B.aJ,d,d,d,d,d,d,d,d,d,d,d,d,!0,B.aE,d,B.c0,d,d,d,d),B.a1,A.d3(A.e(A.b("Speichern",d),d,d,d,d,d,d,d,d,d),d,new A.aNo(p,e.e,e.f,m,q,a),d)],s),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([c,B.a1,A.ka(B.dg,r,B.dR,8,8),B.cB,A.dS(d,B.b1,!1,d,!0,B.X,d,A.e_(),q,d,d,d,d,d,2,A.dQ(d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,A.b("Notiz (optional)",d),!0,!0,!1,d,d,d,d,d,d,d,d,d,d,d,d,d,d),B.a4,!0,d,!0,d,!1,d,B.b4,d,d,d,d,d,d,d,d,d,2,d,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,B.aJ,d,d,d,d,d,d,d,d,d,d,d,d,!0,B.aE,d,B.c0,d,d,d,d),B.a1,A.d3(A.e(A.b("Speichern",d),d,d,d,d,d,d,d,d,d),d,new A.aNo(p,e.e,e.f,m,q,a),d)],s),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.aNm.prototype={
 $0(){return this.b.$1(new A.aNl(this.a,this.c))},
@@ -77287,7 +77287,7 @@ b=A.bFM(i.d)
 a=i.z?"vegetarisch":A.b("mit Fleisch oder Fisch",a4)
 d.push(new A.cZ(1,B.aT,A.a6(A.a([c,B.bZ,A.e(A.b("{label} \xb7 {minutes} Min. \xb7 {x}",A.y(["label",b,"minutes",i.e,"x",a],h,g)),a4,a4,a4,a4,a4,A.d(a6).ok.Q,a4,a4,a4)],f),B.P,B.r,B.v,0,B.E),a4))
 d.push(A.ay(B.bN,e,a4,a4,a4))
-s.push(new A.W(B.cu,new A.iv(A.ai(d,B.F,B.r,B.v,0,a4,a4),new A.bk3(a3,a6,i),B.b8,a4,a4,18,a4,a4),a4))}s.push(B.av)
+s.push(new A.W(B.cu,new A.iv(A.ai(d,B.F,B.r,B.v,0,a4,a4),new A.bk3(a3,a6,i),B.b9,a4,a4,18,a4,a4),a4))}s.push(B.av)
 a5=t.N
 n=t.X
 s.push(A.e(A.b("Allgemeine Rezeptideen, keine individuelle Ern\xe4hrungsberatung. Bei Allergien, Schwangerschaftsdiabetes oder anderen Erkrankungen gilt der Rat deiner \xc4rztin oder Ern\xe4hrungsberatung. Quellen: {recipesSource}.",A.y(["recipesSource",A.b("{quellen} \xb7 Stand 09/2026",A.y(["quellen",B.f.cg(B.xh,", ")],a5,n))],a5,n)),a4,a4,a4,a4,a4,A.d(a6).ok.Q,a4,a4,a4))
@@ -77469,7 +77469,7 @@ j=A.ax(A.i2(n.a>=20?A.b("L\xe4nge\n(vom Scheitel bis Fu\xdf)",a1):A.b("L\xe4nge\
 h=n.c
 if((h==null?0:h)<1)h="< 1"
 else{h.toString
-h=A.ff("#,##0",A.f3($.e9)).aP(h)}return A.bT(s,a1,A.bS(A.a([l,B.a1,new A.W(B.bi,a2,a1),B.dN,new A.W(B.bi,k,a1),B.ai,new A.W(B.bi,i,a1),B.a1,new A.W(B.bi,new A.Ag(A.ai(A.a([j,B.bE,A.ax(A.i2(A.b("Gewicht",a1),"g",h),1)],c),B.b7,B.r,B.v,0,a1,a1),a1),a1),B.a1,new A.W(B.bi,A.ct(new A.M1(o,a1),a1,a1,a1,a1,B.b8,18,a1),a1),B.cx,new A.W(B.bi,A.e(A.b(n.r,a1),a1,a1,a1,a1,a1,A.d(a3).ok.y,a1,a1,a1),a1),new A.W(B.j5,A.e(A.b("Bild und Modell zeigen die Form des Vergleichsobjekts, nicht den Ma\xdfstab. Durchschnittswerte nach Hadlock et al.; jedes Baby w\xe4chst in seinem eigenen Tempo.",a1),a1,a1,a1,a1,a1,A.d(a3).ok.Q,a1,a1,a1),a1),new A.W(B.bi,new A.dW(B.Fs,A.b("Stand 09/2026",a1),a1,a1),a1)],c),a1,B.CW,a1,B.Z,!1),a1,a1,a1)}}
+h=A.ff("#,##0",A.f3($.e9)).aP(h)}return A.bT(s,a1,A.bS(A.a([l,B.a1,new A.W(B.bi,a2,a1),B.dN,new A.W(B.bi,k,a1),B.ai,new A.W(B.bi,i,a1),B.a1,new A.W(B.bi,new A.Ag(A.ai(A.a([j,B.bE,A.ax(A.i2(A.b("Gewicht",a1),"g",h),1)],c),B.b8,B.r,B.v,0,a1,a1),a1),a1),B.a1,new A.W(B.bi,A.ct(new A.M1(o,a1),a1,a1,a1,a1,B.b9,18,a1),a1),B.cx,new A.W(B.bi,A.e(A.b(n.r,a1),a1,a1,a1,a1,a1,A.d(a3).ok.y,a1,a1,a1),a1),new A.W(B.j5,A.e(A.b("Bild und Modell zeigen die Form des Vergleichsobjekts, nicht den Ma\xdfstab. Durchschnittswerte nach Hadlock et al.; jedes Baby w\xe4chst in seinem eigenen Tempo.",a1),a1,a1,a1,a1,a1,A.d(a3).ok.Q,a1,a1,a1),a1),new A.W(B.bi,new A.dW(B.Fs,A.b("Stand 09/2026",a1),a1,a1),a1)],c),a1,B.CW,a1,B.Z,!1),a1,a1,a1)}}
 A.bmc.prototype={
 $1(a){var s=this.a
 return s.M(new A.bmb(s,a))},
@@ -77785,7 +77785,7 @@ i=A.a([A.eH(0,A.bt(e,e,B.O,h?c.d:c.db,e,e,e,e,e,e,e,e,e,2),e,e,i.a.a/2-1,e,0,e)]
 if(h){j=A.aE(a,B.k8,j).w
 i.push(A.eH(e,A.bt(e,e,B.O,e,e,new A.b1(c.d,e,e,e,e,e,B.bB),e,12,e,e,e,e,e,12),e,e,j.a.a/2-6,e,6,e))}c=A.a([],o)
 if(m.length===0){o=A.d(a)
-c.push(new A.W(B.aqT,A.bt(e,A.e(A.b("In dieser Woche steht nichts Besonderes an. Genie\xdf die Zeit.",e),e,e,e,e,e,A.d(a).ok.y,B.ba,e,e),B.O,o.fx,e,e,e,e,e,e,B.e_,e,e,e),e))}for(o=m.length,g=0;g<m.length;m.length===o||(0,A.B)(m),++g)c.push(new A.W(B.j3,new A.arm(m[g],e),e))
+c.push(new A.W(B.aqT,A.bt(e,A.e(A.b("In dieser Woche steht nichts Besonderes an. Genie\xdf die Zeit.",e),e,e,e,e,e,A.d(a).ok.y,B.b7,e,e),B.O,o.fx,e,e,e,e,e,e,B.e_,e,e,e),e))}for(o=m.length,g=0;g<m.length;m.length===o||(0,A.B)(m),++g)c.push(new A.W(B.j3,new A.arm(m[g],e),e))
 i.push(A.bS(c,e,B.arM,e,B.Z,!1))
 k.push(A.ax(A.jR(e,A.dC(B.bA,i,B.X,B.bz,e),B.a4,!1,e,e,e,e,new A.bp4(f,n),e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,e,!1,B.dq),1))
 return A.bT(s,e,A.a6(k,B.F,B.r,B.v,0,B.E),e,e,e)}}
@@ -78094,7 +78094,7 @@ g=t.p
 h=A.ai(A.a([l,new A.hE(1,B.dl,A.e(i,a6,a6,a6,a6,a6,h==null?a6:h.an(a7.a),B.np,a6,a6),a6)],g),B.F,B.r,B.v,0,a6,a6)
 i=B.m.C(m/150,0,1)
 l=a7.a
-i=A.ct(A.a6(A.a([h,B.aO,A.P9(a7.b,A.b9(4),l,8,i),B.aO,A.e(A.b("Ziel der WHO: mindestens 150 Minuten Bewegung pro Woche, zum Beispiel Gehen oder Schwimmen. Hier z\xe4hlen die \xdcbungen und Yoga-Einheiten aus der App.",a6),a6,a6,a6,a6,a6,A.d(a8).ok.Q,a6,a6,a6),new A.dW(B.U1,a6,a6,a6)],g),B.P,B.r,B.v,0,B.E),a6,a6,a6,a6,B.b8,18,a6)
+i=A.ct(A.a6(A.a([h,B.aO,A.P9(a7.b,A.b9(4),l,8,i),B.aO,A.e(A.b("Ziel der WHO: mindestens 150 Minuten Bewegung pro Woche, zum Beispiel Gehen oder Schwimmen. Hier z\xe4hlen die \xdcbungen und Yoga-Einheiten aus der App.",a6),a6,a6,a6,a6,a6,A.d(a8).ok.Q,a6,a6,a6),new A.dW(B.U1,a6,a6,a6)],g),B.P,B.r,B.v,0,B.E),a6,a6,a6,a6,B.b9,18,a6)
 h=A.b("Vor dem \xdcben",a6)
 f=A.b(u.f6,a6)
 e=A.cy(A.e(A.b("Alle Regeln und Warnzeichen",a6),a6,a6,a6,a6,a6,a6,a6,a6,a6),a6,a6,a6,new A.bps(a5,a8),a6,a6)
@@ -78117,7 +78117,7 @@ e=a5.aOC(f)
 d=A.e(A.b(a4.b,a6),a6,a6,a6,a6,a6,A.d(a8).ok.w,a6,a6,a6)
 f=A.bEH(f)
 c=a4.e===B.dj?"leicht":"mittel"
-i.push(new A.W(B.cu,new A.iv(A.ai(A.a([new A.eE(e,l,48,a6),B.bD,new A.cZ(1,B.aT,A.a6(A.a([d,B.bZ,A.e(A.b("{label} \xb7 {x} \xb7 ca. {ceil} Min.",A.y(["label",f,"x",c,"ceil",B.m.fG(a4.gak6()/60)],k,j)),a6,a6,a6,a6,a6,A.d(a8).ok.Q,a6,a6,a6)],g),B.P,B.r,B.v,0,B.E),a6),A.ay(B.bN,a7,a6,a6,a6)],g),B.F,B.r,B.v,0,a6,a6),new A.bpw(a5,a8,a4),B.b8,a6,a6,18,a6,a6),a6))}i.push(B.av)
+i.push(new A.W(B.cu,new A.iv(A.ai(A.a([new A.eE(e,l,48,a6),B.bD,new A.cZ(1,B.aT,A.a6(A.a([d,B.bZ,A.e(A.b("{label} \xb7 {x} \xb7 ca. {ceil} Min.",A.y(["label",f,"x",c,"ceil",B.m.fG(a4.gak6()/60)],k,j)),a6,a6,a6,a6,a6,A.d(a8).ok.Q,a6,a6,a6)],g),B.P,B.r,B.v,0,B.E),a6),A.ay(B.bN,a7,a6,a6,a6)],g),B.F,B.r,B.v,0,a6,a6),new A.bpw(a5,a8,a4),B.b9,a6,a6,18,a6,a6),a6))}i.push(B.av)
 i.push(A.e(A.b("Allgemeine Anleitungen, keine individuelle Trainingsempfehlung und kein Ersatz f\xfcr Geburtsvorbereitung oder R\xfcckbildungskurs. Videos gibt es nicht, die \xdcbungen sind Schritt f\xfcr Schritt beschrieben.",a6),a6,a6,a6,a6,a6,A.d(a8).ok.Q,a6,a6,a6))
 i.push(new A.dW(B.ET,A.b("Stand 09/2026",a6),a6,a6))
 return A.bT(s,a6,A.bS(i,a6,B.cI,a6,B.Z,!1),a6,a6,a6)},
@@ -78257,7 +78257,7 @@ r=["zwillinge-ueberblick","zwillinge-vorsorge","zwillinge-ernaehrung-gewicht","z
 q=A.c3(d,d,d,!0,!0,d,d,1,d,d,d,!1,d,!1,d,d,d,d,!0,d,d,d,d,d,A.e(A.b("Zwillinge",d),d,d,d,d,d,d,d,d,d),d,d,d,1,d,!0)
 p=A.e(A.b("Ich erwarte Zwillinge",d),d,d,d,d,d,A.d(a).ok.w,d,d,d)
 o=t.p
-s=A.a([A.ct(A.x1(B.an,d,new A.b0E(b),A.e(A.b("Dann passt Babyliebe das Gewichtstagebuch an die Richtwerte f\xfcr Zwillinge an.",d),d,d,d,d,d,d,d,d,d),p,s>=2),d,d,d,d,B.b8,18,d),new A.bM(A.b("Welche Form?",d),d,d,new A.T(0,20,0,8),d),A.e(A.b("Wichtiger als eineiig oder zweieiig ist, ob sich die Kinder einen Mutterkuchen teilen. Das bestimmt deine \xc4rztin im Ultraschall, am besten im ersten Drittel.",d),d,d,d,d,d,A.d(a).ok.z,d,d,d),B.aO],o)
+s=A.a([A.ct(A.x1(B.an,d,new A.b0E(b),A.e(A.b("Dann passt Babyliebe das Gewichtstagebuch an die Richtwerte f\xfcr Zwillinge an.",d),d,d,d,d,d,d,d,d,d),p,s>=2),d,d,d,d,B.b9,18,d),new A.bM(A.b("Welche Form?",d),d,d,new A.T(0,20,0,8),d),A.e(A.b("Wichtiger als eineiig oder zweieiig ist, ob sich die Kinder einen Mutterkuchen teilen. Das bestimmt deine \xc4rztin im Ultraschall, am besten im ersten Drittel.",d),d,d,d,d,d,A.d(a).ok.z,d,d,d),B.aO],o)
 for(p=c.a,n=0;n<3;++n){m=B.bo6[n]
 l=A.e(A.b(m.a,d),d,d,d,d,d,A.d(a).ok.w,d,d,d)
 k=A.b(m.b,d)
@@ -78265,7 +78265,7 @@ j=A.d(a).ok.at
 k=A.e(k,d,d,d,d,d,j==null?d:j.an(p),d,d,d)
 j=A.b(m.c,d)
 i=A.d(a).ok.z
-s.push(new A.W(B.cu,new A.iv(A.a6(A.a([l,k,B.b6,A.e(j,d,d,d,d,d,i==null?d:i.eH(1.45),d,d,d),B.b6,A.e(A.b(m.d,d),d,d,d,d,d,A.d(a).ok.Q,d,d,d)],o),B.P,B.r,B.v,0,B.E),d,B.b8,d,d,18,d,d),d))}s.push(new A.bM(A.b("Kontrollen als Orientierung",d),d,d,new A.T(0,14,0,8),d))
+s.push(new A.W(B.cu,new A.iv(A.a6(A.a([l,k,B.b6,A.e(j,d,d,d,d,d,i==null?d:i.eH(1.45),d,d,d),B.b6,A.e(A.b(m.d,d),d,d,d,d,d,A.d(a).ok.Q,d,d,d)],o),B.P,B.r,B.v,0,B.E),d,B.b9,d,d,18,d,d),d))}s.push(new A.bM(A.b("Kontrollen als Orientierung",d),d,d,new A.T(0,14,0,8),d))
 l=A.a([],o)
 k=A.a([],t.Wy)
 for(n=0;n<6;++n){j=B.bn7[n]
@@ -78286,13 +78286,13 @@ l.push(new A.W(B.KN,A.ai(A.a([new A.cZ(1,B.aT,A.e(g.b,d,d,d,d,d,A.d(a).ok.z,d,d,
 l.push(A.e(A.b("Nach dem BMI vor der Schwangerschaft. Richtwerte des Institute of Medicine (2009), keine Vorgabe. Was f\xfcr dich passt, kl\xe4rst du mit \xc4rztin oder Hebamme.",d),d,d,d,d,d,A.d(a).ok.Q,d,d,d))
 l.push(B.b6)
 l.push(A.cy(A.e(A.b("Zum Gewichtstagebuch",d),d,d,d,d,d,d,d,d,d),d,d,d,new A.b0F(a),d,d))
-s.push(A.ct(A.a6(l,B.P,B.r,B.v,0,B.E),d,d,d,d,B.b8,18,d))
+s.push(A.ct(A.a6(l,B.P,B.r,B.v,0,B.E),d,d,d,d,B.b9,18,d))
 s.push(new A.bM(A.b("Ratgeber f\xfcr Zwillinge",d),d,d,new A.T(0,20,0,8),d))
 for(l=r.length,c=c.ch,n=0;n<l;++n){e=A.au4(r[n])
 k={}
 k.a=null
 if(e!=null){k.a=e
-s.push(new A.W(B.cu,new A.iv(A.ai(A.a([new A.eE(B.ii,p,48,d),B.bD,new A.cZ(1,B.aT,A.a6(A.a([A.e(A.b(e.b,d),d,d,d,d,d,A.d(a).ok.x,d,d,d),A.e(A.b("{readMinutes} Min. Lesezeit",A.y(["readMinutes",B.q.C(B.m.fG(B.o.ma(A.b(k.a.r,d),A.bq("\\s+",!0,!1,!1)).length/200),1,20)],i,h)),d,d,d,d,d,A.d(a).ok.Q,d,d,d)],o),B.P,B.r,B.v,0,B.E),d),A.ay(B.bN,c,d,d,d)],o),B.F,B.r,B.v,0,d,d),new A.b0G(k,a),B.b8,d,d,18,d,d),d))}}s.push(A.tT(B.aC2,A.e(A.b("Fragen zu Zwillingen (Thema w\xe4hlen)",d),d,d,d,d,d,d,d,d,d),new A.b0H(a),d))
+s.push(new A.W(B.cu,new A.iv(A.ai(A.a([new A.eE(B.ii,p,48,d),B.bD,new A.cZ(1,B.aT,A.a6(A.a([A.e(A.b(e.b,d),d,d,d,d,d,A.d(a).ok.x,d,d,d),A.e(A.b("{readMinutes} Min. Lesezeit",A.y(["readMinutes",B.q.C(B.m.fG(B.o.ma(A.b(k.a.r,d),A.bq("\\s+",!0,!1,!1)).length/200),1,20)],i,h)),d,d,d,d,d,A.d(a).ok.Q,d,d,d)],o),B.P,B.r,B.v,0,B.E),d),A.ay(B.bN,c,d,d,d)],o),B.F,B.r,B.v,0,d,d),new A.b0G(k,a),B.b9,d,d,18,d,d),d))}}s.push(A.tT(B.aC2,A.e(A.b("Fragen zu Zwillingen (Thema w\xe4hlen)",d),d,d,d,d,d,d,d,d,d),new A.b0H(a),d))
 s.push(B.a1)
 c=A.b("Bei diesen Zeichen sofort Hilfe holen",d)
 s.push(new A.cH(A.b("Blutung, Fruchtwasserabgang, regelm\xe4\xdfige Wehen, starke Kopfschmerzen mit Sehst\xf6rungen, Atemnot oder ein Bauch, der innerhalb weniger Tage deutlich w\xe4chst: ruf Praxis oder Klinik an, im Notfall die 112.",d),c,B.ip,B.dT,A.cy(A.e(A.b("Notfall und Nummern",d),d,d,d,d,d,d,d,d,d),d,d,d,new A.b0I(a),d,d),d))
@@ -78349,7 +78349,7 @@ else f=""
 B.f.D(e,A.a([B.av,A.e(A.b("Durchschnittlich: {num1} cm{x}.",A.y(["num1",g,"x",f],i,h)),a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0)],d))}e.push(B.b6)
 e.push(A.e(A.b("Richtwerte. Einzelne Kinder k\xf6nnen fr\xfcher oder sp\xe4ter zu erkennen sein.",a0),a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0))
 e.push(new A.dW(B.EW,A.b("Stand 10/2026",a0),a0,a0))
-j=A.a([j,B.ai,new A.W(B.bi,new A.aeu(n,300,a0),a0),B.cB,new A.W(B.bi,A.ct(A.a6(e,B.P,B.r,B.v,0,B.E),a0,a0,a0,a0,B.b8,18,a0),a0),new A.bM(A.b("Deine Basis-Untersuchungen",a0),a0,a0,new A.T(20,22,20,8),a0)],d)
+j=A.a([j,B.ai,new A.W(B.bi,new A.aeu(n,300,a0),a0),B.cB,new A.W(B.bi,A.ct(A.a6(e,B.P,B.r,B.v,0,B.E),a0,a0,a0,a0,B.b9,18,a0),a0),new A.bM(A.b("Deine Basis-Untersuchungen",a0),a0,a0,new A.T(20,22,20,8),a0)],d)
 for(c=0;c<3;++c)j.push(new A.W(B.KX,new A.apr(B.bsb[c],p,q,a0),a0))
 j.push(new A.W(B.bi,A.e(A.b("Die Zeitr\xe4ume stammen aus den Mutterschafts-Richtlinien des G-BA. Deine Praxis vereinbart den Termin. Bei einem medizinischen Anlass gibt es weitere Untersuchungen.",a0),a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0),a0))
 j.push(new A.bM(A.b("Abk\xfcrzungen auf dem Bild",a0),a0,a0,new A.T(20,22,20,8),a0))
@@ -78363,7 +78363,7 @@ for(i=k.length,a2=a2.ch,c=0;c<i;++c){a=A.au4(k[c])
 h={}
 h.a=null
 if(a!=null){h.a=a
-j.push(new A.W(B.KX,new A.iv(A.ai(A.a([new A.eE(B.ii,f,48,a0),B.bD,new A.cZ(1,B.aT,A.e(A.b(a.b,a0),a0,a0,a0,a0,a0,A.d(a3).ok.x,a0,a0,a0),a0),A.ay(B.bN,a2,a0,a0,a0)],d),B.F,B.r,B.v,0,a0,a0),new A.bpJ(h,a3),B.b8,a0,a0,18,a0,a0),a0))}}j.push(new A.W(B.id,A.e(A.b("Die Ultraschall-Ansicht ist aus dem 3D-Modell gerechnet und kein medizinisches Bild. Sie stellt keine Diagnose und ersetzt keine Untersuchung. Echte Untersuchungen gibt es bei deiner Frauenarztpraxis, und Ultraschall ohne medizinischen Grund ist in Deutschland nicht erlaubt.",a0),a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0),a0))
+j.push(new A.W(B.KX,new A.iv(A.ai(A.a([new A.eE(B.ii,f,48,a0),B.bD,new A.cZ(1,B.aT,A.e(A.b(a.b,a0),a0,a0,a0,a0,a0,A.d(a3).ok.x,a0,a0,a0),a0),A.ay(B.bN,a2,a0,a0,a0)],d),B.F,B.r,B.v,0,a0,a0),new A.bpJ(h,a3),B.b9,a0,a0,18,a0,a0),a0))}}j.push(new A.W(B.id,A.e(A.b("Die Ultraschall-Ansicht ist aus dem 3D-Modell gerechnet und kein medizinisches Bild. Sie stellt keine Diagnose und ersetzt keine Untersuchung. Echte Untersuchungen gibt es bei deiner Frauenarztpraxis, und Ultraschall ohne medizinischen Grund ist in Deutschland nicht erlaubt.",a0),a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0),a0))
 return A.bT(s,a0,A.bS(j,a0,B.ol,a0,B.Z,!1),a0,a0,a0)}}
 A.bpI.prototype={
 $1(a){var s=this.a
@@ -78419,7 +78419,7 @@ c=r.c
 g=A.b("{shortNoYear} bis {short} \xb7 Woche {label}",A.y(["shortNoYear",s,"short",A.bR(a1,"dd/MM/yyyy",a1).aP(c),"label",A.b(d,a0)],p,g))
 s=g}s=A.a([f,B.bR,A.e(s,a0,a0,a0,a0,a0,A.d(a3).ok.Q,a0,a0,a0),B.av],e)
 for(p=A.fG(o.f),o=p.length,a2=a2.ch,b=0;b<p.length;p.length===o||(0,A.B)(p),++b){l=p[b]
-s.push(new A.W(B.rj,A.ai(A.a([new A.W(B.rk,A.ay(B.oB,a2,a0,a0,5),a0),new A.cZ(1,B.aT,A.e(l,a0,a0,a0,a0,a0,A.d(a3).ok.z,a0,a0,a0),a0)],e),B.P,B.r,B.v,0,a0,a0),a0))}return A.ct(A.a6(s,B.P,B.r,B.v,0,B.E),q,a0,a0,a0,B.b8,18,a0)}}
+s.push(new A.W(B.rj,A.ai(A.a([new A.W(B.rk,A.ay(B.oB,a2,a0,a0,5),a0),new A.cZ(1,B.aT,A.e(l,a0,a0,a0,a0,a0,A.d(a3).ok.z,a0,a0,a0),a0)],e),B.P,B.r,B.v,0,a0,a0),a0))}return A.ct(A.a6(s,B.P,B.r,B.v,0,B.E),q,a0,a0,a0,B.b9,18,a0)}}
 A.IE.prototype={
 dP(b1,b2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8=null,a9="HH:mm",b0=t.o.a(A.d(b1).c.h(0,A.a0(t.F)))
 b0.toString
@@ -78457,7 +78457,7 @@ for(a0=r.length,b=0;b<r.length;r.length===a0||(0,A.B)(r),++b){a2=r[b]
 a3=B.m.C(n.$1(a2)/o,0.03,1)
 a4=n.$1(a2)>=o?b0:b0.cI(0.45)
 a5=new A.b5(6,6)
-a.push(new A.cZ(1,B.aT,A.a6(A.a([new A.cZ(1,B.aT,new A.eB(B.fT,a8,a8,new A.zV(a8,a3,B.ag,A.bt(a8,a8,B.O,a8,a8,new A.b1(a4,a8,a8,new A.cK(a5,a5,a5,a5),a8,a8,B.aj),a8,a8,a8,B.L4,a8,a8,a8,a8),a8),a8),a8),B.b6,A.e([A.b("Mo",a8),A.b("Di",a8),A.b("Mi",a8),A.b("Do",a8),A.b("Fr",a8),A.b("Sa",a8),A.b("So",a8)][a2.gt5()-1],a8,a8,a8,a8,a8,A.d(b1).ok.Q,a8,a8,a8)],f),B.F,B.pv,B.v,0,B.E),a8))}r=A.a([g,B.dN,e,d,new A.bM(c,a8,a8,new A.T(0,16,0,10),a8),A.ct(new A.aM(a8,130,A.ai(a,B.lP,B.r,B.v,0,a8,a8),a8),a8,a8,a8,a8,B.b8,18,a8)],f)
+a.push(new A.cZ(1,B.aT,A.a6(A.a([new A.cZ(1,B.aT,new A.eB(B.fT,a8,a8,new A.zV(a8,a3,B.ag,A.bt(a8,a8,B.O,a8,a8,new A.b1(a4,a8,a8,new A.cK(a5,a5,a5,a5),a8,a8,B.aj),a8,a8,a8,B.L4,a8,a8,a8,a8),a8),a8),a8),B.b6,A.e([A.b("Mo",a8),A.b("Di",a8),A.b("Mi",a8),A.b("Do",a8),A.b("Fr",a8),A.b("Sa",a8),A.b("So",a8)][a2.gt5()-1],a8,a8,a8,a8,a8,A.d(b1).ok.Q,a8,a8,a8)],f),B.F,B.pv,B.v,0,B.E),a8))}r=A.a([g,B.dN,e,d,new A.bM(c,a8,a8,new A.T(0,16,0,10),a8),A.ct(new A.aM(a8,130,A.ai(a,B.lP,B.r,B.v,0,a8,a8),a8),a8,a8,a8,a8,B.b9,18,a8)],f)
 if(m.length!==0){g=A.a([new A.bM(A.b("Heute",a8),a8,a8,new A.T(0,20,0,4),a8)],f)
 for(f=m.length,b=0;b<m.length;m.length===f||(0,A.B)(m),++b){a6=m[b]
 e=A.ay(B.e2,b0,a8,a8,a8)
@@ -78527,7 +78527,7 @@ return A.t($async$$0,r)},
 $S:4}
 A.b1v.prototype={
 $1(a){var s=null,r=this.a
-return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Menge",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"ml",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.fp,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1u(r,a,this.b),s)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Menge",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"ml",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.fp,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1u(r,a,this.b),s)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.b1u.prototype={
 $0(){var s=0,r=A.u(t.H),q,p=this,o,n
@@ -78597,12 +78597,12 @@ m=A.ff(a9,A.f3($.e9)).aP(m)}m=A.ax(A.i2(A.b("Aktuell",a6),a8,m),1)
 if(h==null)b="\u2013"
 else{b=h>=0?"+":"\u2212"
 b+=A.ff(a9,A.f3($.e9)).aP(Math.abs(h))}b=A.ai(A.a([m,B.bE,A.ax(A.i2(A.b("seit Beginn",a6),a8,b),1)],f),B.F,B.r,B.v,0,a6,a6)
-if(q.length<2)m=A.cR(A.e(A.b("Ab zwei Eintr\xe4gen siehst du hier deine Kurve.",a6),a6,a6,a6,a6,a6,A.d(b5).ok.z,B.ba,a6,a6),a6,a6)
+if(q.length<2)m=A.cR(A.e(A.b("Ab zwei Eintr\xe4gen siehst du hier deine Kurve.",a6),a6,a6,a6,a6,a6,A.d(b5).ok.z,B.b7,a6,a6),a6,a6)
 else{m=A.a([],t.n)
 for(a=q.length,e=0;e<q.length;q.length===a||(0,A.B)(q),++e){a0=A.dN(q[e].c.h(0,a8))
 if(a0==null)a0=a6
 m.push(a0==null?0:a0)}m=A.eU(a6,a6,a6,new A.tI(m,b4.a,b4.db,b4.ch,d,1,a6),B.ay)}m=A.a([b,B.a1,A.ct(new A.aM(a6,210,m,a6),a6,a6,a6,a6,B.om,18,a6),B.ai],f)
-if(g)m.push(A.ct(A.ai(A.a([new A.eE(B.aBt,b4.a,48,a6),B.bD,A.ax(A.a6(A.a([A.e(A.b("Empfohlenen Bereich anzeigen",a6),a6,a6,a6,a6,a6,A.d(b5).ok.w,a6,a6,a6),A.e(A.b("Trag dein Gewicht vor der Schwangerschaft und deine Gr\xf6\xdfe ein.",a6),a6,a6,a6,a6,a6,A.d(b5).ok.Q,a6,a6,a6)],f),B.P,B.r,B.v,0,B.E),1)],f),B.F,B.r,B.v,0,a6,a6),a6,a6,a6,new A.b20(this,b5,b6,s),B.b8,18,a6))
+if(g)m.push(A.ct(A.ai(A.a([new A.eE(B.aBt,b4.a,48,a6),B.bD,A.ax(A.a6(A.a([A.e(A.b("Empfohlenen Bereich anzeigen",a6),a6,a6,a6,a6,a6,A.d(b5).ok.w,a6,a6,a6),A.e(A.b("Trag dein Gewicht vor der Schwangerschaft und deine Gr\xf6\xdfe ein.",a6),a6,a6,a6,a6,a6,A.d(b5).ok.Q,a6,a6,a6)],f),B.P,B.r,B.v,0,B.E),1)],f),B.F,B.r,B.v,0,a6,a6),a6,a6,a6,new A.b20(this,b5,b6,s),B.b9,18,a6))
 else if(j)m.push(A.e(A.b("F\xfcr Drillinge gibt es keine festen Richtwerte zur Gewichtszunahme. Besprich deine Werte bei der Vorsorge.",a6),a6,a6,a6,a6,a6,A.d(b5).ok.z,a6,a6,a6))
 else{b4=A.b("Dein Orientierungsbereich",a6)
 g=A.ff(a9,A.f3($.e9)).aP(l)
@@ -78714,7 +78714,7 @@ $1(a){return new A.l9(new A.b1T(this.a,this.b,this.c),null)},
 $S:57}
 A.b1T.prototype={
 $2(a,b){var s=null,r="d MMMM yyyy",q=this.b,p=A.dS(s,B.b1,!0,s,!0,B.X,s,A.e_(),q,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Gewicht",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"kg",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.iL,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),o=A.b("Datum",s),n=this.a,m=n.a,l=t.p
-return A.a6(A.a([p,B.ai,new A.kr(A.a([A.jQ(o,!0,new A.b1R(n,a,b),A.bR("d. MMMM yyyy",r,r).aP(m))],l),s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1S(n,q,a,this.c),s)],l),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([p,B.ai,new A.kr(A.a([A.jQ(o,!0,new A.b1R(n,a,b),A.bR("d. MMMM yyyy",r,r).aP(m))],l),s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1S(n,q,a,this.c),s)],l),B.b8,B.r,B.v,0,B.E)},
 $S:56}
 A.b1R.prototype={
 $0(){var s=0,r=A.u(t.H),q=this,p,o,n
@@ -78747,7 +78747,7 @@ return A.t($async$$0,r)},
 $S:4}
 A.b1W.prototype={
 $1(a){var s=null,r=this.a,q=this.b
-return A.a6(A.a([A.dS(s,B.b1,!1,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Gewicht vor der Schwangerschaft",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"kg",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.iL,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.ai,A.dS(s,B.b1,!1,s,!0,B.X,s,A.e_(),q,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("K\xf6rpergr\xf6\xdfe",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"cm",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.fp,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1V(r,q,a,this.c),s)],t.p),B.b7,B.r,B.v,0,B.E)},
+return A.a6(A.a([A.dS(s,B.b1,!1,s,!0,B.X,s,A.e_(),r,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("Gewicht vor der Schwangerschaft",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"kg",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.iL,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.ai,A.dS(s,B.b1,!1,s,!0,B.X,s,A.e_(),q,s,s,s,s,s,2,A.dQ(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.b("K\xf6rpergr\xf6\xdfe",s),!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,"cm",s),B.a4,!0,s,!0,s,!1,s,B.b4,s,s,s,s,s,B.fp,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.aJ,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.aE,s,B.c0,s,s,s,s),B.a1,A.d3(A.e(A.b("Speichern",s),s,s,s,s,s,s,s,s,s),s,new A.b1V(r,q,a,this.c),s)],t.p),B.b8,B.r,B.v,0,B.E)},
 $S:49}
 A.b1V.prototype={
 $0(){var s=0,r=A.u(t.H),q,p=this,o,n,m
@@ -78805,7 +78805,7 @@ h.push(new A.lx(new A.cK(f,f,f,f),A.nw(b,B.ag,a0,a0,!0,B.e1,B.fv,!1,64,a0,64),a0
 h.push(B.bD)
 h.push(new A.cZ(1,B.aT,A.a6(A.a([A.e(A.b(c.b,a0),a0,a0,a0,a0,a0,A.d(a2).ok.w,a0,a0,a0),B.bZ,A.e(A.b("{level} \xb7 ca. {minutes} Min. \xb7 {length} Haltungen",A.y(["level",A.b(c.f,a0),"minutes",B.m.aB(c.gHm()/60),"length",c.e.length],l,j)),a0,a0,a0,a0,a0,A.d(a2).ok.Q,a0,a0,a0)],k),B.P,B.r,B.v,0,B.E),a0))
 h.push(A.ay(B.bN,i,a0,a0,a0))
-n.push(new A.W(B.cu,new A.iv(A.ai(h,B.F,B.r,B.v,0,a0,a0),new A.br6(a,a2,c),B.b8,a0,a0,18,a0,a0),a0))}n.push(B.av)
+n.push(new A.W(B.cu,new A.iv(A.ai(h,B.F,B.r,B.v,0,a0,a0),new A.br6(a,a2,c),B.b9,a0,a0,18,a0,a0),a0))}n.push(B.av)
 n.push(A.e(A.b("Allgemeine Anleitungen, keine individuelle Empfehlung und kein Ersatz f\xfcr einen Kurs bei einer Hebamme oder Yogalehrerin. Videos gibt es nicht, die Haltungen sind Schritt f\xfcr Schritt beschrieben. Quellen: {yogaSource}.",A.y(["yogaSource",A.b("{quellen} \xb7 Stand 09/2026",A.y(["quellen",B.f.cg(B.wl,", ")],l,j))],l,j)),a0,a0,a0,a0,a0,A.d(a2).ok.Q,a0,a0,a0))
 return A.bT(s,a0,A.bS(n,a0,B.cI,a0,B.Z,!1),a0,a0,a0)},
 aQn(a,b){A.om(new A.br_(this,b,a),a,!0,!0,!1,t.H)},
@@ -79302,7 +79302,7 @@ for(s=o.length,r=0;r<o.length;o.length===s||(0,A.B)(o),++r){q=o[r]
 if(A.bxy(q).length===0)m.push(q)}o=A.a([],t.p)
 for(s=n.length,r=0;r<n.length;n.length===s||(0,A.B)(n),++r)o.push(new A.W(B.fc,new A.SB(n[r],p,p),p))
 for(s=m.length,r=0;r<m.length;m.length===s||(0,A.B)(m),++r)o.push(new A.W(B.rj,A.e(m[r],p,p,p,p,p,A.d(a).ok.Q,p,p,p),p))
-return A.a6(o,B.b7,B.r,B.v,0,B.E)}}
+return A.a6(o,B.b8,B.r,B.v,0,B.E)}}
 A.SB.prototype={
 B(a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=null,a1=t.o.a(A.d(a2).c.h(0,A.a0(t.F)))
 a1.toString
@@ -82063,7 +82063,7 @@ q=q===!0?s:0
 return A.aT(o,o,o,A.C5(A.xd(new A.aR3(p,n),A.cR(p.f,o,o),B.fa,B.apY,o,new A.aW(q,s,t.Y),t.i),p.d,o),!1,o,o,o,!1,o,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,B.S,r)}}
 A.aR3.prototype={
 $3(a,b,c){var s=this.b
-return A.eU(c,null,null,new A.apb(b,s.d,s.e,this.a.e,null),B.ay)},
+return A.eU(c,null,null,new A.apb(b,s.a,s.b,this.a.e,null),B.ay)},
 $S:213}
 A.apb.prototype={
 aM(a,b){var s,r=this,q=r.e,p=new A.U(0,0,0+b.a,0+b.b).ew(-(q/2))
@@ -82130,18 +82130,18 @@ if(j!=null){if(s)f=f.dx
 else{f=A.d(a).ax
 i=f.e
 f=i==null?f.c:i}B.f.D(k,A.a([B.av,A.bGd(j,new A.x4(A.ij(g,g,g,g,g,g,g,g,g,f,g,g,g,g,g,g,g,g,g,g)))],n))}m.push(A.ax(new A.W(B.e_,A.ai(A.a([l,B.bE,A.ax(A.a6(k,B.P,B.r,B.v,0,B.E),1)],n),B.P,B.r,B.v,0,g,g),g),1))
-return A.bt(g,new A.Ag(A.ai(m,B.b7,B.r,B.v,0,g,g),g),B.cn,g,g,new A.b1(q,g,o,p,g,g,B.aj),g,g,g,g,g,g,g,g)}}
+return A.bt(g,new A.Ag(A.ai(m,B.b8,B.r,B.v,0,g,g),g),B.cn,g,g,new A.b1(q,g,o,p,g,g,B.aj),g,g,g,g,g,g,g,g)}}
 A.E3.prototype={
 I(){return"BannerTone."+this.b}}
 A.jO.prototype={
 B(a){var s,r,q=this,p=null,o=t.o.a(A.d(a).c.h(0,A.a0(t.F))),n=o.r,m=q.r
 m=A.nw("assets/bilder/leer/"+(m===B.L9?"konto_lokal":m.b)+".webp",B.ag,p,new A.aDp(q,o),!0,B.e1,B.nT,!1,104,p,104)
 n=A.bt(p,A.cR(m,p,p),B.O,p,p,new A.b1(n,p,p,p,p,p,B.bB),p,128,p,p,p,p,p,128)
-m=A.e(q.d,p,p,p,p,p,A.d(a).ok.r,B.ba,p,p)
+m=A.e(q.d,p,p,p,p,p,A.d(a).ok.r,B.b7,p,p)
 s=A.d(a).ok.y
 s=s==null?p:s.ug(o.ch,1.45)
 r=t.p
-s=A.a([n,B.GU,m,B.av,new A.eD(B.ai5,A.e(q.e,p,p,p,p,p,s,B.ba,p,p),p)],r)
+s=A.a([n,B.GU,m,B.av,new A.eD(B.ai5,A.e(q.e,p,p,p,p,p,s,B.b7,p,p),p)],r)
 n=q.f
 if(n!=null)B.f.D(s,A.a([B.GU,n],r))
 return A.cR(new A.W(B.as4,A.a6(s,B.F,B.r,B.b2,0,B.E),p),p,p)}}
@@ -82175,7 +82175,7 @@ k=A.d(a).ok.r
 r.push(new A.W(B.aqR,A.e(l,h,h,h,h,h,k==null?h:k.LO(21,1.2857142857142858),h,h,h),h))
 B.f.i9(m,0)
 if(m.length===0)continue}if(B.f.fW(m,new A.aU0()))for(l=m.length,j=0;j<m.length;m.length===l||(0,A.B)(m),++j){i=m[j]
-r.push(new A.W(B.fc,A.ai(A.a([new A.W(B.aqG,A.bt(h,h,B.O,h,h,new A.b1(g,h,h,h,h,h,B.bB),h,6,h,h,h,h,h,6),h),new A.cZ(1,B.aT,A.e(B.o.d4(i,2),h,h,h,h,h,A.d(a).ok.y,h,h,h),h)],s),B.P,B.r,B.v,0,h,h),h))}else r.push(new A.W(B.ok,A.e(B.f.cg(m,"\n"),h,h,h,h,h,A.d(a).ok.y,h,h,h),h))}return A.a6(r,B.b7,B.r,B.v,0,B.E)}}
+r.push(new A.W(B.fc,A.ai(A.a([new A.W(B.aqG,A.bt(h,h,B.O,h,h,new A.b1(g,h,h,h,h,h,B.bB),h,6,h,h,h,h,h,6),h),new A.cZ(1,B.aT,A.e(B.o.d4(i,2),h,h,h,h,h,A.d(a).ok.y,h,h,h),h)],s),B.P,B.r,B.v,0,h,h),h))}else r.push(new A.W(B.ok,A.e(B.f.cg(m,"\n"),h,h,h,h,h,A.d(a).ok.y,h,h,h),h))}return A.a6(r,B.b8,B.r,B.v,0,B.E)}}
 A.aU0.prototype={
 $1(a){return B.o.c8(a,"- ")},
 $S:20}
@@ -82254,14 +82254,14 @@ return null},
 $S:0}
 A.bBP.prototype={
 $1(a){var s=null
-return new A.W(new A.T(0,0,0,A.aE(a,B.qk,t.l).w.f.d),A.p7(A.a6(A.a([A.e(this.a,s,s,s,s,s,A.d(a).ok.r,s,s,s),B.dN,this.b.$1(a)],t.p),B.b7,B.r,B.b2,0,B.E),s,B.a4,B.arr,s,s,B.Z),s)},
+return new A.W(new A.T(0,0,0,A.aE(a,B.qk,t.l).w.f.d),A.p7(A.a6(A.a([A.e(this.a,s,s,s,s,s,A.d(a).ok.r,s,s,s),B.dN,this.b.$1(a)],t.p),B.b8,B.r,B.b2,0,B.E),s,B.a4,B.arr,s,s,B.Z),s)},
 $S:364}
 A.bAV.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j=null,i=A.e(A.b(this.a,j),j,j,j,j,j,A.d(a).ok.r,j,j,j),h=t.p,g=A.a([],h)
 for(s=this.b,r=s.length,q=this.c,p=t.F,o=t.o,n=0;n<s.length;s.length===r||(0,A.B)(s),++n){m=s[n]
 l=A.e(A.b(m,j),j,j,j,j,j,j,j,j,j)
 k=m===q?A.ay(B.rQ,o.a(A.d(a).c.h(0,A.a0(p))).a,j,j,j):j
-g.push(A.f5(!1,j,j,j,!0,j,j,j,!0,j,j,j,j,j,j,new A.bAU(a,m),!1,j,j,j,j,j,j,l,j,k,j))}return A.jt(!0,A.a6(A.a([new A.W(B.art,i,j),new A.hE(1,B.dl,A.bS(g,j,j,j,B.Z,!0),j),B.ai],h),B.b7,B.r,B.b2,0,B.E),B.an,!0)},
+g.push(A.f5(!1,j,j,j,!0,j,j,j,!0,j,j,j,j,j,j,new A.bAU(a,m),!1,j,j,j,j,j,j,l,j,k,j))}return A.jt(!0,A.a6(A.a([new A.W(B.art,i,j),new A.hE(1,B.dl,A.bS(g,j,j,j,B.Z,!0),j),B.ai],h),B.b8,B.r,B.b2,0,B.E),B.an,!0)},
 $S:239}
 A.bAU.prototype={
 $0(){A.cb(this.a,!1).dV(this.b)
@@ -87673,10 +87673,10 @@ this.c.toString
 s=r.d
 return new A.X2(new A.agW(q,s,null,r.f,null),b,this.d,null)}}
 A.agW.prototype={
-B(a){var s=null,r=A.aE(a,B.nF,t.l).w.a.a>=720?24:12,q=A.a([A.e(this.c,s,s,s,s,s,A.d(a).ok.f,B.ba,s,s)],t.p),p=this.d
-if(p!=="")q.push(new A.W(B.CV,A.e(p,s,s,s,s,s,A.d(a).ok.z,B.ba,s,s),s))
+B(a){var s=null,r=A.aE(a,B.nF,t.l).w.a.a>=720?24:12,q=A.a([A.e(this.c,s,s,s,s,s,A.d(a).ok.f,B.b7,s,s)],t.p),p=this.d
+if(p!=="")q.push(new A.W(B.CV,A.e(p,s,s,s,s,s,A.d(a).ok.z,B.b7,s,s),s))
 q.push(B.dN)
-q.push(A.e("Powered by Flutter",s,s,s,s,s,A.d(a).ok.z,B.ba,s,s))
+q.push(A.e("Powered by Flutter",s,s,s,s,s,A.d(a).ok.z,B.b7,s,s))
 return new A.W(new A.T(r,24,r,24),A.a6(q,B.F,B.r,B.v,0,B.E),s)}}
 A.X2.prototype={
 W(){return A.c6Z()}}
@@ -87836,7 +87836,7 @@ o.push(B.bEt)
 for(s=J.b0(this.b);s.q();){r=s.gO()
 q=r.b
 r=r.a
-if(q===-1)o.push(new A.W(B.aqL,A.e(r,p,p,p,p,p,B.li,B.ba,p,p),p))
+if(q===-1)o.push(new A.W(B.aqL,A.e(r,p,p,p,p,p,B.li,B.b7,p,p),p))
 else o.push(new A.W(new A.dI(16*q,8,0,0),A.e(r,p,p,p,p,p,p,p,p,p),p))}},
 $S:0}
 A.bhU.prototype={
@@ -92227,12 +92227,12 @@ s=A.a([],k)
 if(o)s.push(m.f)
 s.push(A.bEw(m.r.p2,l,0,l,l))
 if(n)B.f.D(s,A.a([A.ax(m.a.a,1),m.w],k))
-return A.a6(s,B.b7,B.r,B.b2,0,B.E)
+return A.a6(s,B.b8,B.r,B.b2,0,B.E)
 case 1:k=t.p
 s=A.a([m.f],k)
 s.push(new A.aeQ(0,m.r.p2,l))
-s.push(new A.hE(1,B.dl,A.a6(A.a([A.ax(m.a.a,1),m.w],k),B.b7,B.r,B.b2,0,B.E),l))
-return A.ai(s,B.b7,B.r,B.b2,0,l,l)}},
+s.push(new A.hE(1,B.dl,A.a6(A.a([A.ax(m.a.a,1),m.w],k),B.b8,B.r,B.b2,0,B.E),l))
+return A.ai(s,B.b8,B.r,B.b2,0,l,l)}},
 $S:597}
 A.aoZ.prototype={
 nh(){return this.cy},
@@ -92571,7 +92571,7 @@ o=A.a([],t.p)
 if(k!=null)o.push(k)
 if(j!=null)o.push(new A.hE(1,B.dl,j,g))
 if(i!=null)o.push(i)
-h=A.bMi(A.a6(o,B.b7,B.r,B.b2,0,B.E),g)
+h=A.bMi(A.a6(o,B.b8,B.r,B.b2,0,B.E),g)
 return A.bEr(g,g,p!=null?A.aT(g,g,g,h,!1,g,g,g,!1,g,!0,g,g,g,g,g,g,g,g,g,g,p,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,B.S,g):h,g,g,g,g,B.bQL,g,g,g)}}
 A.Jk.prototype={
 B(a){var s=A.aB7(a)
@@ -104529,7 +104529,7 @@ if(g){g=e.a.e
 f=A.cW(a,B.aP,c)
 f.toString
 g=f.gbS()
-h.push(new A.jP(!0,A.e(g,d,1,B.bd,d,d,q.ok.Q,d,d,d),d))}h=A.ax(A.a6(h,B.b7,B.r,B.v,0,B.E),1)
+h.push(new A.jP(!0,A.e(g,d,1,B.bd,d,d,q.ok.Q,d,d,d),d))}h=A.ax(A.a6(h,B.b8,B.r,B.v,0,B.E),1)
 g=j.y
 j=g==null?A.v(j).i("aQ.T").a(g):g
 g=e.a
@@ -104542,7 +104542,7 @@ if(j){j=e.a.f
 f=A.cW(a,B.aP,c)
 f.toString
 j=f.gbN()
-g.push(new A.jP(!0,A.e(j,d,1,B.bd,d,d,q.ok.Q,d,d,d),d))}k.push(A.ax(new A.W(new A.dI(0,p,0,0),A.ai(A.a([h,new A.Ky(r,d),A.ax(A.a6(g,B.b7,B.r,B.v,0,B.E),1)],o),B.P,B.r,B.v,0,d,B.N),d),1))
+g.push(new A.jP(!0,A.e(j,d,1,B.bd,d,d,q.ok.Q,d,d,d),d))}k.push(A.ax(new A.W(new A.dI(0,p,0,0),A.ai(A.a([h,new A.Ky(r,d),A.ax(A.a6(g,B.b8,B.r,B.v,0,B.E),1)],o),B.P,B.r,B.v,0,d,B.N),d),1))
 if(b&&r!==B.iN)B.f.D(k,A.a([new A.W(B.aqt,new A.J4(e.ga6n(),d),d)],o))
 b=A.a([new A.W(new A.dI(0,0,0,20-p),s,d),A.ai(k,B.P,B.r,B.v,0,d,d)],o)
 s=i.y
@@ -104655,7 +104655,7 @@ b=a1.d.y
 b.toString
 a=d.x
 a0=d.y
-return A.C4(A.bN_(A.Is(l,A.aT(a2,a2,a2,A.bOS(h===!0,b,p,!0,e,f,B.fp,a2,d.z,new A.bd8(a1),a0,a0,"hour_minute_text_form_field",i,B.ba,c,a),!1,a2,a2,a2,!1,a2,!1,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,g,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,B.S,a2))),o)}}
+return A.C4(A.bN_(A.Is(l,A.aT(a2,a2,a2,A.bOS(h===!0,b,p,!0,e,f,B.fp,a2,d.z,new A.bd8(a1),a0,a0,"hour_minute_text_form_field",i,B.b7,c,a),!1,a2,a2,a2,!1,a2,!1,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,g,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,B.S,a2))),o)}}
 A.bda.prototype={
 $0(){var s=this.a
 s.M(new A.bd9(s))},
@@ -104964,10 +104964,10 @@ c=d.y
 d=c==null?A.v(d).i("aQ.T").a(c):c
 b=new A.W(g,new A.jP(!0,A.C4(new A.vt(1,new A.Vh(d,e,a2,a0.gJb(),a0.gaDb(),a1),a1),f),a1),a1)
 switch(p){case 0:p=t.p
-j=A.a6(A.a([new A.W(new A.T(0,0,0,0),new A.Vj(i,a1),a1),A.ax(A.a6(A.a([A.ax(new A.W(new A.T(0,0,0,0),b,a1),1)],p),B.F,B.r,B.b2,0,B.E),1)],p),B.b7,B.r,B.b2,0,B.E)
+j=A.a6(A.a([new A.W(new A.T(0,0,0,0),new A.Vj(i,a1),a1),A.ax(A.a6(A.a([A.ax(new A.W(new A.T(0,0,0,0),b,a1),1)],p),B.F,B.r,B.b2,0,B.E),1)],p),B.b8,B.r,B.b2,0,B.E)
 break
 case 1:p=t.p
-j=A.a6(A.a([A.ax(new A.W(new A.T(0,0,0,0),A.ai(A.a([new A.Vj(i,a1),A.ax(b,1)],p),B.b7,B.r,B.v,0,a1,a1),a1),1)],p),B.F,B.r,B.v,0,B.E)
+j=A.a6(A.a([A.ax(new A.W(new A.T(0,0,0,0),A.ai(A.a([new A.Vj(i,a1),A.ax(b,1)],p),B.b8,B.r,B.v,0,a1,a1),a1),1)],p),B.F,B.r,B.v,0,B.E)
 break}break
 case 1:case 3:i=p.c
 if(i==null)i=a0.e.gb3()
@@ -109937,7 +109937,7 @@ break A}s=null}return s}}
 A.zb.prototype={
 I(){return"CrossAxisAlignment."+this.b},
 CU(a,b){var s,r=this
-A:{if(B.b7===r||B.kn===r){s=0
+A:{if(B.b8===r||B.kn===r){s=0
 break A}if(B.P===r){s=b?a:0
 break A}if(B.F===r){s=a/2
 break A}if(B.lP===r){s=B.P.CU(a,!b)
@@ -109984,7 +109984,7 @@ A:{s=!1
 if(B.kn===r){switch(this.t.a){case 0:s=!0
 break
 case 1:break
-default:s=null}break A}if(B.P===r||B.F===r||B.lP===r||B.b7===r)break A
+default:s=null}break A}if(B.P===r||B.F===r||B.lP===r||B.b8===r)break A
 s=null}return s},
 IK(a){var s
 switch(this.t.a){case 0:s=a.b
@@ -110019,7 +110019,7 @@ break
 default:q=null}break
 default:q=null}return q},
 Rv(a){var s,r,q=null,p=this.Y
-A:{if(B.b7===p){s=!0
+A:{if(B.b8===p){s=!0
 break A}if(B.P===p||B.F===p||B.lP===p||B.kn===p){s=!1
 break A}s=q}switch(this.t.a){case 0:r=a.d
 s=s?A.ib(r,q):new A.av(0,1/0,0,r)
@@ -110036,7 +110036,7 @@ break
 case 1:q=0
 break
 default:q=null}s=this.Y
-A:{if(B.b7===s){r=!0
+A:{if(B.b8===s){r=!0
 break A}if(B.P===s||B.F===s||B.lP===s||B.kn===s){r=!1
 break A}r=null}switch(this.t.a){case 0:r=r?b.d:0
 r=new A.av(q,c,r,b.d)
@@ -164699,7 +164699,7 @@ B.Ki=new A.MY(0,"start")
 B.lP=new A.zb(1,"end")
 B.F=new A.zb(2,"center")
 B.aoP=new A.MY(2,"center")
-B.b7=new A.zb(3,"stretch")
+B.b8=new A.zb(3,"stretch")
 B.aoQ=new A.MY(3,"stretch")
 B.kn=new A.zb(4,"baseline")
 B.ra=new A.fJ(0,0,0.2,1)
@@ -165064,7 +165064,7 @@ B.arl=new A.T(18,0,18,0)
 B.arm=new A.T(18,12,18,0)
 B.arn=new A.T(18,14,18,14)
 B.aro=new A.T(18,14,8,10)
-B.b8=new A.T(18,18,18,18)
+B.b9=new A.T(18,18,18,18)
 B.KW=new A.T(18,4,18,4)
 B.D5=new A.T(18,6,18,6)
 B.arp=new A.T(18,8,8,8)
@@ -166144,11 +166144,11 @@ B.T2=s(["\u0561","\u0570"],t.s)
 B.bjK=s([0,1,2,3,4,6,8,12,16,24,32,48,64,96,128,192,256,384,512,768,1024,1536,2048,3072,4096,6144,8192,12288,16384,24576],t.t)
 B.hS=new A.uz(0,"left")
 B.iK=new A.uz(1,"right")
-B.ba=new A.uz(2,"center")
+B.b7=new A.uz(2,"center")
 B.q4=new A.uz(3,"justify")
 B.aE=new A.uz(4,"start")
 B.np=new A.uz(5,"end")
-B.bks=s([B.hS,B.iK,B.ba,B.q4,B.aE,B.np],A.ac("E<uz>"))
+B.bks=s([B.hS,B.iK,B.b7,B.q4,B.aE,B.np],A.ac("E<uz>"))
 B.bkt=s(["EEEE, d 'ta'\u2019 MMMM y","d 'ta'\u2019 MMMM y","dd MMM y","dd/MM/y"],t.s)
 B.ah=s(["{1} {0}","{1} {0}","{1} {0}","{1} {0}"],t.s)
 B.vg=s(["n","p","u","s","\u0161","p","s"],t.s)
@@ -166267,15 +166267,15 @@ B.Th=s([B.bmL,B.b0I,B.bs3,B.bso,B.bkN,B.blE,B.bpE,B.bno,B.bp2,B.bl3,B.bmO],t.zg)
 B.Ti=s(["EEEE\u060c d MMMM\u060c y","d MMMM\u060c y","d MMM\u060c y","d/M/yy"],t.s)
 B.Tj=s(["v.Chr.","n.Chr."],t.s)
 B.c3=new A.kz(0,"kinderwunsch")
-B.b9=new A.kz(1,"schwanger")
-B.bRa=new A.dV([B.c3,B.b9],t.fi)
+B.ba=new A.kz(1,"schwanger")
+B.bRa=new A.dV([B.c3,B.ba],t.fi)
 B.bUo=new A.k6("folsaeure","Fols\xe4ure","400 \xb5g t\xe4glich","Mindestens vier Wochen vor der Empf\xe4ngnis bis zum Ende der 12. Schwangerschaftswoche. Beugt Neuralrohrdefekten vor.",u.G,B.bRa)
 B.aV=new A.kz(2,"baby")
-B.aaO=new A.dV([B.c3,B.b9,B.aV],t.fi)
+B.aaO=new A.dV([B.c3,B.ba,B.aV],t.fi)
 B.bUr=new A.k6("jod","Jod","100 bis 150 \xb5g t\xe4glich","Zus\xe4tzlich zu jodiertem Salz, Milchprodukten und Seefisch, in Schwangerschaft und Stillzeit. Bei Schilddr\xfcsenerkrankungen vorher \xe4rztlich kl\xe4ren.",u.G,B.aaO)
-B.aaR=new A.dV([B.b9,B.aV],t.fi)
+B.aaR=new A.dV([B.ba,B.aV],t.fi)
 B.bUn=new A.k6("vitd","Vitamin D","nach \xe4rztlicher Empfehlung","Wenn dein Vitamin-D-Wert niedrig ist, empfiehlt deine \xc4rztin ein Pr\xe4parat. Nicht auf Verdacht hoch dosieren.","Leitlinien der DGGG (AWMF)",B.aaR)
-B.eB=new A.dV([B.b9],t.fi)
+B.eB=new A.dV([B.ba],t.fi)
 B.bUq=new A.k6("eisen","Eisen","nur bei Mangel, nach Blutwerten","Ob du Eisen brauchst, zeigen H\xe4moglobin und Ferritin. Nicht ohne R\xfccksprache einnehmen.","Leitlinien der DGGG (AWMF)",B.eB)
 B.bUp=new A.k6("dha","Omega-3 (DHA)","etwa 200 mg DHA t\xe4glich","Wenn du kaum Seefisch isst, kann ein Pr\xe4parat mit DHA sinnvoll sein. Besprich es mit deiner \xc4rztin.","Netzwerk Gesund ins Leben",B.aaR)
 B.bUs=new A.k6("b12","Vitamin B12","bei veganer Ern\xe4hrung notwendig","Wer sich vegan ern\xe4hrt, braucht Vitamin B12 als Pr\xe4parat. Der Wert sollte kontrolliert werden.",u.G,B.aaO)
@@ -168509,7 +168509,7 @@ B.y2=s(["\u062c\u0627\u0646\u0641\u064a","\u0641\u064a\u0641\u0631\u064a","\u064
 B.hH=s(["\u516c\u5143\u524d","\u516c\u5143"],t.s)
 B.Y4=s(["1T","2T","3T","4T"],t.s)
 B.y3=s(["\u043d\u0435\u0434\u0435\u0459\u0430","\u043f\u043e\u043d\u0435\u0434\u0435\u0459\u0430\u043a","\u0443\u0442\u043e\u0440\u0430\u043a","\u0441\u0440\u0435\u0434\u0430","\u0447\u0435\u0442\u0432\u0440\u0442\u0430\u043a","\u043f\u0435\u0442\u0430\u043a","\u0441\u0443\u0431\u043e\u0442\u0430"],t.s)
-B.brS=s([B.c3,B.b9,B.aV],A.ac("E<kz>"))
+B.brS=s([B.c3,B.ba,B.aV],A.ac("E<kz>"))
 B.Fk=s([B.f4,B.Bz,B.BA,B.BB],A.ac("E<rP>"))
 B.aG=s(["S","M","T","W","T","F","S"],t.s)
 B.Y5=s(["g","a"],t.s)
@@ -169838,7 +169838,7 @@ B.bxr=new A.cq([198257,64336,132721,64337,198267,64338,132731,64339,1659,64340,6
 B.brW=s(["groesse","tritte","wehen","kliniktasche"],t.s)
 B.buh=s(["stillen","schlaf","windeln","wachstum"],t.s)
 B.bvo=s(["zyklus","temperatur","check","vitamine"],t.s)
-B.bxs=new A.cq([B.b9,B.brW,B.aV,B.buh,B.c3,B.bvo],A.ac("cq<kz,X<l>>"))
+B.bxs=new A.cq([B.ba,B.brW,B.aV,B.buh,B.c3,B.bvo],A.ac("cq<kz,X<l>>"))
 B.bDz={Mohnsamen:0,Sesamkorn:1,Linse:2,Heidelbeere:3,Himbeere:4,Kirsche:5,Erdbeere:6,Feige:7,Limette:8,Zitrone:9,Nektarine:10,Avocado:11,Birne:12,Paprika:13,Mango:14,Banane:15,Karotte:16,Papaya:17,Grapefruit:18,Maiskolben:19,Blumenkohl:20,Zucchini:21,Kopfsalat:22,Aubergine:23,"Butternussk\xfcrbis":24,"Wei\xdfkohl":25,Kokosnuss:26,Ananas:27,Chinakohl:28,"Cantaloupe-Melone":29,Honigmelone:30,"R\xf6mersalat":31,Mangold:32,Lauchstange:33,"Kleine Wassermelone":34,Wassermelone:35}
 B.bxt=new A.a3(B.bDz,["mohnsamen","sesamkorn","linse","heidelbeere","himbeere","kirsche","erdbeere","feige","limette","zitrone","nektarine","avocado","birne","paprika","mango","banane","karotte","papaya","grapefruit","maiskolben","blumenkohl","zucchini","kopfsalat","aubergine","butternusskuerbis","weisskohl","kokosnuss","ananas","chinakohl","cantaloupe","honigmelone","roemersalat","mangold","lauchstange","kleine_wassermelone","wassermelone"],t.w)
 B.cbZ=new A.Kg(1,"left")
@@ -173548,7 +173548,7 @@ B.bnx=s([B.pl,null,null,B.ps],t.L)
 B.brc=s([B.pm,null,null,B.pu],t.L)
 B.bea=s([B.jH,B.jH,B.kT,null],t.L)
 B.bA_=new A.cq(["*",B.b88,"+",B.brU,"-",B.bmr,".",B.bpy,"/",B.aDk,"0",B.btV,"1",B.bsQ,"2",B.bav,"3",B.bur,"4",B.bsN,"5",B.b8x,"6",B.aW0,"7",B.bkF,"8",B.brZ,"9",B.bsh,"Alt",B.be7,"AltGraph",B.btY,"ArrowDown",B.bns,"ArrowLeft",B.bnt,"ArrowRight",B.bnu,"ArrowUp",B.bud,"Clear",B.bsG,"Control",B.be8,"Delete",B.bqz,"End",B.bnv,"Enter",B.b8q,"Home",B.bnw,"Insert",B.bsH,"Meta",B.be9,"PageDown",B.bnx,"PageUp",B.brc,"Shift",B.bea],A.ac("cq<l,X<z?>>"))
-B.py=new A.cq([B.c3,"Kinderwunsch",B.b9,"Schwanger",B.aV,"Babyzeit"],A.ac("cq<kz,l>"))
+B.py=new A.cq([B.c3,"Kinderwunsch",B.ba,"Schwanger",B.aV,"Babyzeit"],A.ac("cq<kz,l>"))
 B.bDr={Liebesperle:0,Zuckerperle:1,"Gummib\xe4rchen":2,Praline:3,Macaron:4,Marshmallow:5,Muffin:6,Berliner:7,Herzwaffel:8,"Tafel Schokolade":9,Croissant:10,"\xc9clair":11,Lebkuchenmann:12,Zuckerstange:13,Apfelstrudel:14,Baumkuchen:15,Hefezopf:16,Gugelhupf:17,Bienenstich:18,Christstollen:19,Zuckerwatte:20,Riesenlolli:21,Hefekranz:22,"Frankfurter Kranz":23,Sachertorte:24,Schokoladenhase:25,"Schokoladen-Nikolaus":26,"K\xe4sekuchen":27,"Schwarzw\xe4lder Torte":28,"Hochzeitstorten-Etage":29,Geburtstagstorte:30}
 B.bA0=new A.a3(B.bDr,["liebesperle","zuckerperle","gummibaerchen","praline","macaron","marshmallow","muffin","berliner","herzwaffel","tafel_schokolade","croissant","eclair","lebkuchenmann","zuckerstange","apfelstrudel","baumkuchen","hefezopf","gugelhupf","bienenstich","christstollen","zuckerwatte","riesenlolli","hefekranz","frankfurter_kranz","sachertorte","schokoladenhase","schokoladen_nikolaus","kaesekuchen","schwarzwaelder_torte","hochzeitstorten_etage","geburtstagstorte"],t.w)
 B.bD_={".aac":0,".mp3":1,".ogg":2,".opus":3,".wav":4,".weba":5,".mp4":6,".m4a":7,".aif":8,".aifc":9,".aiff":10,".m3u":11}
@@ -174275,7 +174275,7 @@ B.bEp=new A.aai(1,"rootOverlay")
 B.bEq=new A.W(B.bi,B.Bw,null)
 B.aqO=new A.T(0,24,0,24)
 B.bEs=new A.W(B.aqO,B.BY,null)
-B.bEt=new A.W(B.b8,B.CQ,null)
+B.bEt=new A.W(B.b9,B.CQ,null)
 B.bEu=new A.Q7(0,"natural")
 B.bEv=new A.Q7(1,"landscape")
 B.bEw=new A.Q7(2,"portrait")
@@ -176403,7 +176403,7 @@ A.bSo()
 return new A.Oi(new A.bx6(),q,q,q,q,A.a06(q),A.ac("Oi<A>"))})
 s($,"cnP","bJ9",()=>B.aiI.$1$1(new A.bw7(),t.X7))
 s($,"cpa","bJv",()=>{var q=t.PV
-return A.a([A.dD("groesse","Gr\xf6\xdfen-Ratgeber","Wie gro\xdf ist dein Baby?",B.M8,B.hg,new A.bCd(),B.eB),A.dD("ultraschall","Ultraschall verstehen","Deine Termine, was wann zu sehen ist",B.oD,B.hg,new A.bCe(),B.eB),A.dD("zwillinge","Zwillinge","Formen, Kontrollen, Richtwerte, Ratgeber",B.oy,B.hg,new A.bCf(),B.eB),A.dD("zeitleiste","Zeitleiste","Meilensteine und Vorsorge",B.aBz,B.hg,new A.bCq(),B.eB),A.dD("termin","Geburtstermin-Rechner","ET berechnen und anpassen",B.h3,B.hg,new A.bCB(),B.eB),A.dD("tritte","Trittz\xe4hler","Kindsbewegungen z\xe4hlen",B.Mc,B.hg,new A.bCM(),B.eB),A.dD("wehen","Wehen-Timer","Dauer und Abstand messen",B.oz,B.hg,new A.bCQ(),B.eB),A.dD("gewicht","Gewichtstagebuch","Zunahme im Blick behalten",B.aAL,B.hg,new A.bCR(),B.eB),A.dD("bauchfotos","Mein Bauch","Bauchfotos Woche f\xfcr Woche",B.Ml,B.hg,new A.bCS(),B.eB),A.dD("tagebuch","Tagebuch","Gedanken und Erinnerungen",B.mc,B.hg,new A.bCT(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("kalender","Schwangerschaftskalender","Vorsorge und Termine planen",B.h3,B.jY,new A.bCU(),A.bK([B.b9,B.aV],q)),A.dD("kliniktasche","Kliniktasche","F\xfcr dich, Begleitung und Baby",B.Mh,B.jY,new A.bCg(),B.eB),A.dD("geburtsplan","Geburtsplan","W\xfcnsche festhalten und teilen",B.ii,B.jY,new A.bCh(),B.eB),A.dD("todo","To-do-Liste","Was noch zu erledigen ist",B.aBj,B.jY,new A.bCi(),A.bK([B.b9,B.aV],q)),A.dD("einkauf","Baby-Shoppingliste","Erstausstattung planen",B.rO,B.jY,new A.bCj(),B.eB),A.dD("namen","Babynamen","Suchen, merken, teilen",B.DY,B.jY,new A.bCk(),A.bK([B.b9,B.c3],q)),A.dD("arztfragen","Fragen f\xfcr den Termin","Nichts mehr vergessen",B.LU,B.jY,new A.bCl(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("chat","Frag Babyliebe","Fragen stellen, Antworten mit Quellen",B.Mm,B.eF,new A.bCm(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("training","Training","\xdcbungen f\xfcr Schwangerschaft und R\xfcckbildung",B.ik,B.eF,new A.bCn(),A.bK([B.b9,B.aV],q)),A.dD("yoga","Yoga","Sanfte Abl\xe4ufe, gef\xfchrt mit Zeitgeber",B.ih,B.eF,new A.bCo(),A.bK([B.b9,B.aV],q)),A.dD("rezepte","Rezepte","Nahrhaft und sicher, nach Trimester",B.h2,B.eF,new A.bCp(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("meditation","Meditation & Entspannung","Gef\xfchrt, f\xfcr Ruhe und Schlaf",B.ih,B.eF,new A.bCr(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("klaenge","Kl\xe4nge & Musik","Einschlafkl\xe4nge, Spieluhr und Musik zum Entspannen",B.oD,B.eF,new A.bCs(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("atmung","Atem\xfcbungen","Entspannung und Geburtsvorbereitung",B.rN,B.eF,new A.bCt(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("trinken","Trinktagebuch","Genug trinken, jeden Tag",B.e2,B.eF,new A.bCu(),A.bK([B.b9,B.aV],q)),A.dD("vitamine","Vitamine & Erg\xe4nzung","Fols\xe4ure, Jod und mehr mit Erinnerung",B.DR,B.eF,new A.bCv(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("stimmung","Stimmung & Symptome","Wie geht es dir heute?",B.M3,B.eF,new A.bCw(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("blutdruck","Blutdruck","Messwerte festhalten und einordnen",B.oC,B.eF,new A.bCx(),B.eB),A.dD("blutzucker","Blutzucker","Bei Schwangerschaftsdiabetes",B.e2,B.eF,new A.bCy(),B.eB),A.dD("ampel","Lebensmittel-Ampel","Darf ich das essen?",B.h2,B.eF,new A.bCz(),A.bK([B.b9,B.c3],q)),A.dD("notfall","Notfall & Kontakte","Warnzeichen und wichtige Nummern",B.ip,B.eF,new A.bCA(),A.bK([B.b9,B.aV,B.c3],q)),A.dD("wochenbett","Wochenbett-Begleiter","Tag 1 bis 14 nach der Geburt",B.h3,B.hh,new A.bCC(),A.bK([B.aV],q)),A.dD("fristen","Fristen nach der Geburt","Standesamt, Elterngeld, Kindergeld",B.M9,B.hh,new A.bCD(),A.bK([B.aV],q)),A.dD("stillen","Stillen & Fl\xe4schchen","Mahlzeiten mit Timer",B.e2,B.hh,new A.bCE(),A.bK([B.aV],q)),A.dD("schlaf","Schlaf","Schlafzeiten erfassen",B.hv,B.hh,new A.bCF(),A.bK([B.aV],q)),A.dD("windeln","Windeln","Nass und voll im Blick",B.rO,B.hh,new A.bCG(),A.bK([B.aV],q)),A.dD("wachstum","Wachstum","Gewicht, L\xe4nge, Kopfumfang (WHO)",B.M3,B.hh,new A.bCH(),A.bK([B.aV],q)),A.dD("meilensteine","Meilensteine","Erstes L\xe4cheln, erste Schritte",B.aAG,B.hh,new A.bCI(),A.bK([B.aV],q)),A.dD("entwicklung","Bewegung und Entwicklung","Spielideen und Orientierung bis 4 Jahre",B.rP,B.hh,new A.bCJ(),A.bK([B.aV],q)),A.dD("impfungen","Impfkalender","Nach STIKO-Empfehlung",B.kG,B.hh,new A.bCK(),A.bK([B.aV],q)),A.dD("u-untersuchungen","U-Untersuchungen","U1 bis U9 mit Zeitr\xe4umen",B.kG,B.hh,new A.bCL(),A.bK([B.aV],q)),A.dD("zyklus","Zykluskalender","Periode und fruchtbare Tage",B.e2,B.AK,new A.bCN(),A.bK([B.c3],q)),A.dD("temperatur","Basaltemperatur","Kurve zur Eisprung-Bestimmung",B.LT,B.AK,new A.bCO(),A.bK([B.c3],q)),A.dD("check","Bereitschafts-Check","Wo stehst du gerade?",B.DX,B.AK,new A.bCP(),A.bK([B.c3],q))],t.hD)})
+return A.a([A.dD("groesse","Gr\xf6\xdfen-Ratgeber","Wie gro\xdf ist dein Baby?",B.M8,B.hg,new A.bCd(),B.eB),A.dD("ultraschall","Ultraschall verstehen","Deine Termine, was wann zu sehen ist",B.oD,B.hg,new A.bCe(),B.eB),A.dD("zwillinge","Zwillinge","Formen, Kontrollen, Richtwerte, Ratgeber",B.oy,B.hg,new A.bCf(),B.eB),A.dD("zeitleiste","Zeitleiste","Meilensteine und Vorsorge",B.aBz,B.hg,new A.bCq(),B.eB),A.dD("termin","Geburtstermin-Rechner","ET berechnen und anpassen",B.h3,B.hg,new A.bCB(),B.eB),A.dD("tritte","Trittz\xe4hler","Kindsbewegungen z\xe4hlen",B.Mc,B.hg,new A.bCM(),B.eB),A.dD("wehen","Wehen-Timer","Dauer und Abstand messen",B.oz,B.hg,new A.bCQ(),B.eB),A.dD("gewicht","Gewichtstagebuch","Zunahme im Blick behalten",B.aAL,B.hg,new A.bCR(),B.eB),A.dD("bauchfotos","Mein Bauch","Bauchfotos Woche f\xfcr Woche",B.Ml,B.hg,new A.bCS(),B.eB),A.dD("tagebuch","Tagebuch","Gedanken und Erinnerungen",B.mc,B.hg,new A.bCT(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("kalender","Schwangerschaftskalender","Vorsorge und Termine planen",B.h3,B.jY,new A.bCU(),A.bK([B.ba,B.aV],q)),A.dD("kliniktasche","Kliniktasche","F\xfcr dich, Begleitung und Baby",B.Mh,B.jY,new A.bCg(),B.eB),A.dD("geburtsplan","Geburtsplan","W\xfcnsche festhalten und teilen",B.ii,B.jY,new A.bCh(),B.eB),A.dD("todo","To-do-Liste","Was noch zu erledigen ist",B.aBj,B.jY,new A.bCi(),A.bK([B.ba,B.aV],q)),A.dD("einkauf","Baby-Shoppingliste","Erstausstattung planen",B.rO,B.jY,new A.bCj(),B.eB),A.dD("namen","Babynamen","Suchen, merken, teilen",B.DY,B.jY,new A.bCk(),A.bK([B.ba,B.c3],q)),A.dD("arztfragen","Fragen f\xfcr den Termin","Nichts mehr vergessen",B.LU,B.jY,new A.bCl(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("chat","Frag Babyliebe","Fragen stellen, Antworten mit Quellen",B.Mm,B.eF,new A.bCm(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("training","Training","\xdcbungen f\xfcr Schwangerschaft und R\xfcckbildung",B.ik,B.eF,new A.bCn(),A.bK([B.ba,B.aV],q)),A.dD("yoga","Yoga","Sanfte Abl\xe4ufe, gef\xfchrt mit Zeitgeber",B.ih,B.eF,new A.bCo(),A.bK([B.ba,B.aV],q)),A.dD("rezepte","Rezepte","Nahrhaft und sicher, nach Trimester",B.h2,B.eF,new A.bCp(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("meditation","Meditation & Entspannung","Gef\xfchrt, f\xfcr Ruhe und Schlaf",B.ih,B.eF,new A.bCr(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("klaenge","Kl\xe4nge & Musik","Einschlafkl\xe4nge, Spieluhr und Musik zum Entspannen",B.oD,B.eF,new A.bCs(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("atmung","Atem\xfcbungen","Entspannung und Geburtsvorbereitung",B.rN,B.eF,new A.bCt(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("trinken","Trinktagebuch","Genug trinken, jeden Tag",B.e2,B.eF,new A.bCu(),A.bK([B.ba,B.aV],q)),A.dD("vitamine","Vitamine & Erg\xe4nzung","Fols\xe4ure, Jod und mehr mit Erinnerung",B.DR,B.eF,new A.bCv(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("stimmung","Stimmung & Symptome","Wie geht es dir heute?",B.M3,B.eF,new A.bCw(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("blutdruck","Blutdruck","Messwerte festhalten und einordnen",B.oC,B.eF,new A.bCx(),B.eB),A.dD("blutzucker","Blutzucker","Bei Schwangerschaftsdiabetes",B.e2,B.eF,new A.bCy(),B.eB),A.dD("ampel","Lebensmittel-Ampel","Darf ich das essen?",B.h2,B.eF,new A.bCz(),A.bK([B.ba,B.c3],q)),A.dD("notfall","Notfall & Kontakte","Warnzeichen und wichtige Nummern",B.ip,B.eF,new A.bCA(),A.bK([B.ba,B.aV,B.c3],q)),A.dD("wochenbett","Wochenbett-Begleiter","Tag 1 bis 14 nach der Geburt",B.h3,B.hh,new A.bCC(),A.bK([B.aV],q)),A.dD("fristen","Fristen nach der Geburt","Standesamt, Elterngeld, Kindergeld",B.M9,B.hh,new A.bCD(),A.bK([B.aV],q)),A.dD("stillen","Stillen & Fl\xe4schchen","Mahlzeiten mit Timer",B.e2,B.hh,new A.bCE(),A.bK([B.aV],q)),A.dD("schlaf","Schlaf","Schlafzeiten erfassen",B.hv,B.hh,new A.bCF(),A.bK([B.aV],q)),A.dD("windeln","Windeln","Nass und voll im Blick",B.rO,B.hh,new A.bCG(),A.bK([B.aV],q)),A.dD("wachstum","Wachstum","Gewicht, L\xe4nge, Kopfumfang (WHO)",B.M3,B.hh,new A.bCH(),A.bK([B.aV],q)),A.dD("meilensteine","Meilensteine","Erstes L\xe4cheln, erste Schritte",B.aAG,B.hh,new A.bCI(),A.bK([B.aV],q)),A.dD("entwicklung","Bewegung und Entwicklung","Spielideen und Orientierung bis 4 Jahre",B.rP,B.hh,new A.bCJ(),A.bK([B.aV],q)),A.dD("impfungen","Impfkalender","Nach STIKO-Empfehlung",B.kG,B.hh,new A.bCK(),A.bK([B.aV],q)),A.dD("u-untersuchungen","U-Untersuchungen","U1 bis U9 mit Zeitr\xe4umen",B.kG,B.hh,new A.bCL(),A.bK([B.aV],q)),A.dD("zyklus","Zykluskalender","Periode und fruchtbare Tage",B.e2,B.AK,new A.bCN(),A.bK([B.c3],q)),A.dD("temperatur","Basaltemperatur","Kurve zur Eisprung-Bestimmung",B.LT,B.AK,new A.bCO(),A.bK([B.c3],q)),A.dD("check","Bereitschafts-Check","Wo stehst du gerade?",B.DX,B.AK,new A.bCP(),A.bK([B.c3],q))],t.hD)})
 s($,"chP","bTJ",()=>{var q=A.bTq(85995),p=A.c2y()
 p.sFf(B.a5X)
 p.ln(0,507)
