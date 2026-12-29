@@ -20,21 +20,54 @@
   <meta name="robots" content="noindex, nofollow">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Begleitung vom Kinderwunsch über die Schwangerschaft bis zum zweiten Geburtstag deines Babys.">
-  <!-- Farbe der Leiste oben, wenn die App auf dem Handy abgelegt ist: wie der Seitengrund, hell und dunkel -->
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1719">
-  <!-- Der Streifen unter der Fußleiste am iPhone zeigt den Hintergrund der Seite -->
-  <style>html{background:#FFFFFF}@media (prefers-color-scheme:dark){html{background:#172225}}</style>
+  <!-- Vollbild am Handy: Die Seite reicht bis an alle Ränder. Den Streifen hinter Uhrzeit und Akku färbt das Handy selbst, und
+       zwar so, wie die Seite es ihm sagt: beim Start wie das Startbild, danach wie die Seite, die gerade offen ist
+       (lib/ui/full_screen.dart). -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAE3BE">
+  <style>html,body{background-color:#FAE3BE}</style>
+  <script>
+    var babyliebeBildschirm = (function () {
+      var kopf = document.head, leiste = kopf.querySelector('meta[name="theme-color"]');
+      // Flutter ersetzt beim Start die Angabe von oben durch eine eigene ohne „cover“.
+      new MutationObserver(function () {
+        var m = kopf.querySelector('meta[name="viewport"]');
+        if (m && m.content.indexOf('viewport-fit') < 0) m.content += ', viewport-fit=cover';
+      }).observe(kopf, { childList: true });
+      return {
+        // Ältere iPhones und Android lesen „theme-color“, neuere iPhones die Hintergrundfarbe.
+        farben: function (oben, unten) {
+          leiste.content = oben;
+          var seite = document.documentElement.style;
+          seite.backgroundColor = document.body.style.backgroundColor = oben;
+          seite.backgroundImage = 'linear-gradient(' + oben + ' 50%,' + unten + ' 50%)';
+        },
+        // Meldet, wie weit Kamera, Uhrzeit und der Strich unten in die Seite ragen, auch nach dem Drehen.
+        raender: function (melde) {
+          var m = document.createElement('div');
+          m.style.cssText = 'position:fixed;inset:0;visibility:hidden;pointer-events:none;box-sizing:border-box;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';
+          document.body.append(m);
+          new ResizeObserver(function () {
+            var s = getComputedStyle(m), oben = parseFloat(s.paddingTop) || 0;
+            var ganz = innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+            // Manche iPhones nennen den Rand oben auch dann, wenn die Seite schon unter dem Streifen beginnt.
+            if (ganz - innerHeight > oben - 1) oben = 0;
+            melde(oben, parseFloat(s.paddingRight) || 0, parseFloat(s.paddingBottom) || 0, parseFloat(s.paddingLeft) || 0);
+          }).observe(m);
+        }
+      };
+    })();
+  </script>
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Babyliebe">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=2">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/png" href="favicon.png?v=2"/>
 
   <title>Babyliebe</title>
   <link rel="manifest" href="manifest.json">
