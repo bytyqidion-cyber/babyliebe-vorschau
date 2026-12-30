@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Nutzungsbedingungen · Babyliebe</title>
 <style>
-:root { --paper:#FBF8F4; --ink:#14212A; --muted:#55626A; --petrol:#0A5F6B; --line:#E9E2DA; --card:#fff; }
-@media (prefers-color-scheme: dark) { :root { --paper:#121516; --ink:#F2F4F5; --muted:#A7AFB8; --petrol:#5CC9D2; --line:#2A2F33; --card:#1B1F21; } }
+:root { --paper:#FBF8F4; --ink:#14212A; --muted:#55626A; --petrol:#0A5F6B; --line:#E9E2DA; --card:#fff; --warn:#A8321F; }
+@media (prefers-color-scheme: dark) { :root { --paper:#121516; --ink:#F2F4F5; --muted:#A7AFB8; --petrol:#5CC9D2; --line:#2A2F33; --card:#1B1F21; --warn:#F09A87; } }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
@@ -17,9 +17,21 @@ h1 { font-size:34px; line-height:1.15; letter-spacing:-.02em; margin:12px 0 24px
 h2 { font-size:21px; margin:32px 0 8px; letter-spacing:-.01em; }
 ul { padding-left:22px; }
 .knopf { display:inline-block; background:var(--petrol); color:var(--paper); border-radius:999px; padding:13px 24px; font-weight:700; text-decoration:none; }
+button.knopf { border:0; font:inherit; font-weight:700; cursor:pointer; margin-top:24px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:20px; margin:16px 0; }
 .card > p:first-child { margin-top:0; }
 .card > p:last-child { margin-bottom:0; }
+label { display:block; font-weight:700; }
+input { width:100%; margin-top:8px; padding:12px 16px; border:1px solid var(--muted); border-radius:14px; background:var(--paper); color:inherit; font:inherit; }
+input + p { margin:6px 0 20px; }
+input + p, dt { color:var(--muted); font-size:15px; }
+:focus-visible { outline:3px solid var(--petrol); outline-offset:2px; }
+.antwort { font-weight:700; font-size:19px; line-height:1.35; }
+.echt { border:2px solid var(--petrol); }
+.falsch { border:2px solid var(--warn); }
+dl { margin:16px 0 0; }
+dt { border-top:1px solid var(--line); padding-top:10px; }
+dd { margin:0; padding-bottom:10px; overflow-wrap:anywhere; }
 nav a { display:block; padding:14px 0; border-bottom:1px solid var(--line); font-weight:700; text-decoration:none; }
 footer { margin-top:40px; color:var(--muted); font-size:14px; }
 </style>
@@ -29,8 +41,8 @@ footer { margin-top:40px; color:var(--muted); font-size:14px; }
 <a class="brand" href="../">Babyliebe</a>
 <h1>Nutzungsbedingungen</h1>
 <h2>Leistung</h2>
-<p>Babyliebe begleitet dich mit Informationen und Werkzeugen durch Kinderwunsch, Schwangerschaft und Babyzeit. Den vollen Umfang schaltest du mit einem einmaligen Kauf frei (siehe unten).</p>
-<p>Auch ohne Kauf frei zugänglich bleiben Inhalte, bei denen es um deine Sicherheit oder deine Rechte geht: Notfallnummern, Warnzeichen, Kindsbewegungen, Geburtsbeginn, sicherer Babyschlaf, Baby-Blues und Hilfe bei seelischer Belastung, außerdem Impressum, Datenschutz, diese Bedingungen sowie Export und Löschung deiner Daten.</p>
+<p>Babyliebe begleitet dich mit Informationen und Werkzeugen durch Kinderwunsch, Schwangerschaft und Babyzeit. Die App ist kostenlos, es gibt kein Abo und keine Werbung.</p>
+<p>Etwas kostet nur der Onlinekurs „Starker Beckenboden in der Schwangerschaft“, und auch er erst, sobald ihn die Zentrale Prüfstelle Prävention der Krankenkassen anerkannt hat (siehe unten).</p>
 <h2>Mindestalter</h2>
 <p>Babyliebe darfst du ab 16 Jahren nutzen.</p>
 <h2>Kein Ersatz für medizinische Betreuung</h2>
@@ -40,17 +52,16 @@ footer { margin-top:40px; color:var(--muted); font-size:14px; }
 <p>Die Ultraschallbilder sind echte, ohne Namen veröffentlichte Aufnahmen aus der Forschung. Sie zeigen fremde Kinder, sind kein Maßstab für dein Baby und ersetzen keine Untersuchung.</p>
 <p>Die Fotos von Menschen, Gerichten, Tieren, Orten und Gegenständen sind echte Fotografien aus freien Bildsammlungen. Die abgebildeten Personen stehen in keiner Verbindung zu Babyliebe und haben die App nicht empfohlen. Wer die Fotos gemacht hat und unter welcher Lizenz sie stehen, findest du in der App unter „Profil“, „Quellen &amp; Methodik“.</p>
 <p>Die Sprecherin der Meditationen und die Kinderstimme in den Briefen vom Baby sind mit künstlicher Intelligenz erzeugt und gehören keiner echten Person. Die Briefe sind erfunden.</p>
-<h2>KI-Chat</h2>
-<p>Der Chat „Frag Babyliebe“ erzeugt Antworten mit einer künstlichen Intelligenz, wenn du eingewilligt hast. Die Antworten sind allgemeine Informationen, können unvollständig oder falsch sein und ersetzen keine Beratung durch Ärztin, Arzt oder Hebamme. Bitte gib keine Namen oder Kontaktdaten anderer Personen ein.</p>
-<h2>Kauf und Nutzung</h2>
-<p>Babyliebe lädst du kostenlos herunter. Nach der Einrichtung schaltest du die App mit einem einmaligen Kauf frei. Der Kauf gilt dauerhaft für die App Babyliebe, es ist kein Abo und verlängert sich nicht. Den Preis siehst du vor dem Kauf in der App und im App Store bzw. bei Google Play. Die Bezahlung läuft über dein Apple- oder Google-Konto.</p>
-<p>Ohne Kauf frei zugänglich bleiben alle Inhalte zur Sicherheit (Notfall, Warnzeichen, Kindsbewegungen, Geburtsbeginn, Babyschlaf, Baby-Blues), Trittzähler, Wehen-Timer, Wochenbett-Begleiter sowie Impressum, Datenschutz, diese Bedingungen und Export und Löschung deiner Daten. Babyliebe zeigt keine Werbung.</p>
-<p>„Dauerhaft“ heißt: solange wir Babyliebe anbieten und die App auf deinem Gerät läuft. Neue Inhalte und Funktionen, die wir Babyliebe hinzufügen, sind im Kauf enthalten.</p>
-<p>Über „Wiederherstellen“ auf der Kaufseite bekommst du deinen Kauf auf einem neuen Gerät mit demselben Apple- oder Google-Konto zurück. Es gelten ergänzend die Bedingungen von Apple bzw. Google.</p>
+<h2>Chat „Frag Babyliebe“</h2>
+<p>Der Chat sucht zu deiner Frage passende Antworten aus unserer Wissensbibliothek heraus. Sie sind allgemeine Informationen, passen vielleicht nicht zu deiner Lage und ersetzen keine Beratung durch Ärztin, Arzt oder Hebamme.</p>
+<h2>Kauf des Kurses</h2>
+<p>Den Preis des Kurses siehst du vor dem Kauf in der App und im App Store bzw. bei Google Play. Du bezahlst einmal über dein Apple- oder Google-Konto, es ist kein Abo und verlängert sich nicht. Danach ist der Kurs dauerhaft für dich offen, du kannst ihn also auch wiederholen. „Dauerhaft“ heißt: solange wir Babyliebe anbieten und die App auf deinem Gerät läuft.</p>
+<p>Über „Kauf wiederherstellen“ auf der Seite des Kurses bekommst du deinen Kauf auf einem neuen Gerät mit demselben Apple- oder Google-Konto zurück. Es gelten ergänzend die Bedingungen von Apple bzw. Google.</p>
+<p>Bezahlt deine Krankenkasse den Kurs direkt, bekommst du einen Code und zahlst nichts.</p>
 <h2>Widerruf und Erstattung</h2>
-<p>Käufe wickeln Apple bzw. Google ab. Es gelten ihre Widerrufs- und Erstattungsregeln. Eine Erstattung beantragst du bei Apple unter reportaproblem.apple.com bzw. bei Google Play in deinem Bestellverlauf. Bei Fragen hilft dir unser Support unter <a href="mailto:5DORA.AI@gmx.de.">5DORA.AI@gmx.de.</a></p>
+<p>Käufe wickeln Apple bzw. Google ab. Es gelten ihre Widerrufs- und Erstattungsregeln. Eine Erstattung beantragst du bei Apple unter reportaproblem.apple.com bzw. bei Google Play in deinem Bestellverlauf. Bekommst du die Kursgebühr zurück, gilt eine Teilnahmebescheinigung für diesen Kauf nicht mehr. Bei Fragen hilft dir unser Support unter <a href="mailto:5DORA.AI@gmx.de.">5DORA.AI@gmx.de.</a></p>
 <h2>Konto</h2>
-<p>Ein Konto ist freiwillig. Halte dein Passwort geheim. Du kannst dein Konto jederzeit in der App unter „Profil → Konto“ löschen. Dabei werden alle Daten in der Cloud gelöscht. Dein Kauf bleibt bei Apple bzw. Google gespeichert und lässt sich mit „Wiederherstellen“ zurückholen.</p>
+<p>Ein Konto ist freiwillig. Du brauchst es, um deine Einträge zu sichern und auf mehreren Geräten zu nutzen, für die Teilnahmebescheinigung des Kurses, für Nachrichten an die Kursleitung und für einen Code deiner Krankenkasse. Alles andere geht ohne Konto. Halte dein Passwort geheim. Du kannst dein Konto jederzeit in der App unter „Profil → Konto“ löschen. Dabei werden alle Daten in der Cloud gelöscht, bis auf die Angaben zu einer Teilnahmebescheinigung (siehe Datenschutzerklärung). Ein Kauf bleibt bei Apple bzw. Google gespeichert und lässt sich mit „Kauf wiederherstellen“ zurückholen.</p>
 <h2>Kurse</h2>
 <p>Für den Onlinekurs „Starker Beckenboden in der Schwangerschaft“ gelten zusätzlich die Teilnahmebedingungen des Kurses. Du findest sie bei der Anmeldung und unter „Profil“.</p>
 <h2>Haftung</h2>

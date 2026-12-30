@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Teilnahmebedingungen für den Kurs · Babyliebe</title>
 <style>
-:root { --paper:#FBF8F4; --ink:#14212A; --muted:#55626A; --petrol:#0A5F6B; --line:#E9E2DA; --card:#fff; }
-@media (prefers-color-scheme: dark) { :root { --paper:#121516; --ink:#F2F4F5; --muted:#A7AFB8; --petrol:#5CC9D2; --line:#2A2F33; --card:#1B1F21; } }
+:root { --paper:#FBF8F4; --ink:#14212A; --muted:#55626A; --petrol:#0A5F6B; --line:#E9E2DA; --card:#fff; --warn:#A8321F; }
+@media (prefers-color-scheme: dark) { :root { --paper:#121516; --ink:#F2F4F5; --muted:#A7AFB8; --petrol:#5CC9D2; --line:#2A2F33; --card:#1B1F21; --warn:#F09A87; } }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
@@ -17,9 +17,21 @@ h1 { font-size:34px; line-height:1.15; letter-spacing:-.02em; margin:12px 0 24px
 h2 { font-size:21px; margin:32px 0 8px; letter-spacing:-.01em; }
 ul { padding-left:22px; }
 .knopf { display:inline-block; background:var(--petrol); color:var(--paper); border-radius:999px; padding:13px 24px; font-weight:700; text-decoration:none; }
+button.knopf { border:0; font:inherit; font-weight:700; cursor:pointer; margin-top:24px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:20px; margin:16px 0; }
 .card > p:first-child { margin-top:0; }
 .card > p:last-child { margin-bottom:0; }
+label { display:block; font-weight:700; }
+input { width:100%; margin-top:8px; padding:12px 16px; border:1px solid var(--muted); border-radius:14px; background:var(--paper); color:inherit; font:inherit; }
+input + p { margin:6px 0 20px; }
+input + p, dt { color:var(--muted); font-size:15px; }
+:focus-visible { outline:3px solid var(--petrol); outline-offset:2px; }
+.antwort { font-weight:700; font-size:19px; line-height:1.35; }
+.echt { border:2px solid var(--petrol); }
+.falsch { border:2px solid var(--warn); }
+dl { margin:16px 0 0; }
+dt { border-top:1px solid var(--line); padding-top:10px; }
+dd { margin:0; padding-bottom:10px; overflow-wrap:anywhere; }
 nav a { display:block; padding:14px 0; border-bottom:1px solid var(--line); font-weight:700; text-decoration:none; }
 footer { margin-top:40px; color:var(--muted); font-size:14px; }
 </style>
@@ -40,9 +52,14 @@ footer { margin-top:40px; color:var(--muted); font-size:14px; }
 <p>Du nimmst auf eigene Gefahr teil und übst nur so viel, wie dir guttut. Sorge für einen sicheren Platz, einen festen Stand und einen stabilen Stuhl. Höre bei Blutung, Abgang von Fruchtwasser, Wehen, Atemnot, Schwindel oder Schmerzen sofort auf und hol dir Hilfe, im Notfall über die 112. Unsere Haftung richtet sich nach den Nutzungsbedingungen: Bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit haften wir unbeschränkt.</p>
 <h2>Was als Teilnahme zählt</h2>
 <p>Eine Einheit ist geschafft, wenn du alle Teile gemacht und mindestens 45 Minuten geübt und gelesen hast. Die App misst diese Zeit. Lässt du eine Übung aus, füllst du die Zeit mit einer anderen. Die nächste Einheit öffnet sich, wenn die vorige geschafft ist, frühestens sieben Tage nach ihrem Beginn.</p>
-<p>Die Teilnahmebescheinigung gibt es, wenn du alle acht Einheiten geschafft hast.</p>
+<p>Der ganze Kurs dauert also mindestens sieben Wochen und einen Tag. Bleiben bis zu deinem Geburtstermin weniger als acht Wochen, verkaufen wir ihn dir nicht mehr.</p>
 <h2>Kosten und Krankenkasse</h2>
-<p>Der Kurs ist im Kauf von Babyliebe enthalten. Ob und wie viel deine Krankenkasse erstattet, entscheidet sie selbst. Voraussetzung ist, dass der Kurs eine Kurs-ID der Zentralen Prüfstelle Prävention hat. Ob das so ist, steht auf der Seite des Kurses. Ohne Kurs-ID ist die Bescheinigung nur ein Muster, und die Krankenkasse erstattet nichts.</p>
+<p>Hat der Kurs eine Kurs-ID der Zentralen Prüfstelle Prävention, kostet er die Gebühr, die vor dem Kauf in der App steht. Ob es eine Kurs-ID gibt, siehst du auf der Seite des Kurses. Die Gebühr ist für alle gleich, du bezahlst sie einmal über den App Store oder Google Play. Ohne Kurs-ID ist der Kurs kostenlos, die Bescheinigung ist dann nur ein Muster, und die Krankenkasse erstattet nichts.</p>
+<p>Nach dem Kurs kannst du bei deiner Krankenkasse einen Zuschuss beantragen. Ob und wie viel sie bezahlt, entscheidet sie selbst, frag am besten vorher nach. Voraussetzung ist, dass du die Gebühr selbst bezahlt und alle acht Einheiten gemacht hast. Die Kassen bezahlen höchstens zwei Kurse im Kalenderjahr.</p>
+<p>Bezahlt deine Krankenkasse den Kurs direkt, löst du ihren Code ein und zahlst nichts. Einen Zuschuss bekommst du dann nicht noch einmal.</p>
+<h2>Teilnahmebescheinigung</h2>
+<p>Die Bescheinigung gibt es, wenn du alle acht Einheiten geschafft hast und der Kurs bezahlt ist. Unser Server prüft das, darum brauchst du dafür ein Konto. Schreib deinen Namen so, wie er auf deiner Gesundheitskarte steht. Für jede Zahlung gibt es eine Bescheinigung.</p>
+<p>Auf der Bescheinigung steht eine Prüfnummer. Damit kann deine Krankenkasse auf unserer Webseite nachsehen, ob sie echt ist. Bekommst du die Gebühr von Apple oder Google zurück, gilt die Bescheinigung nicht mehr, und du darfst sie nicht einreichen.</p>
 <h2>Kursleitung und Austausch</h2>
 <p>Wer den Kurs leitet, steht auf der Seite des Kurses. Sobald eine Kursleitung benannt ist, beantwortet sie deine Fragen zu den Übungen an Werktagen innerhalb von 48 Stunden. Sie untersucht dich nicht und stellt keine Diagnosen. Bei Beschwerden wende dich an deine Ärztin, deinen Arzt oder deine Hebamme.</p>
 <h2>Was du brauchst</h2>
@@ -50,7 +67,8 @@ footer { margin-top:40px; color:var(--muted); font-size:14px; }
 <h2>Deine Daten</h2>
 <p>Welche Angaben der Kurs speichert und warum, steht in der Datenschutzerklärung im Abschnitt „Kurs“. Deine Antworten auf die Fragen zum Kurs sind freiwillig. Ob sie ohne Namen in die Auswertung dürfen, entscheidest du jedes Mal selbst.</p>
 <h2>Den Kurs beenden</h2>
-<p>Du kannst jederzeit aufhören, ohne Grund und ohne Frist. Mit „Kurs beenden und Daten löschen“ auf der Seite des Kurses entfernst du alle Kursdaten. Eine Bescheinigung lässt sich danach nicht mehr erstellen.</p>
+<p>Du kannst jederzeit aufhören, ohne Grund und ohne Frist. Mit „Kurs beenden und Daten löschen“ auf der Seite des Kurses entfernst du alle Kursdaten. Eine Bescheinigung lässt sich danach nicht mehr erstellen. Eine schon ausgestellte bleibt gültig.</p>
+<p>Kannst du aus gesundheitlichen Gründen nicht weitermachen, schreib uns. Wir suchen mit dir eine Lösung.</p>
 <footer>5DORA AI · Inh. Teuta Bytyqi · <a href="../impressum/">Impressum</a> · <a href="../datenschutz/">Datenschutzerklärung</a> · <a href="../nutzungsbedingungen/">Nutzungsbedingungen</a> · <a href="../kurs/">Teilnahmebedingungen für den Kurs</a></footer>
 </main>
 </body>
