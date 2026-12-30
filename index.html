@@ -20,40 +20,158 @@
   <meta name="robots" content="noindex, nofollow">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Begleitung vom Kinderwunsch über die Schwangerschaft bis zum zweiten Geburtstag deines Babys.">
-  <!-- Vollbild am Handy: Die Seite reicht bis an alle Ränder. Den Streifen hinter Uhrzeit und Akku färbt das Handy selbst, und
-       zwar so, wie die Seite es ihm sagt: beim Start wie das Startbild, danach wie die Seite, die gerade offen ist
-       (lib/ui/full_screen.dart). -->
+  <!-- Vollbild am Handy. Drei Fälle, die App selbst merkt davon nur die Ränder (lib/ui/full_screen.dart):
+       - iPhone ab iOS 26: Safari zeigt hinter Uhrzeit und Adresszeile die Seite, aber nur eine, die sich ganz normal schieben
+         lässt. Ein festgestecktes Blatt, wie Flutter es sonst anlegt, bekommt dort einen einfarbigen Streifen, der seine Farbe
+         nie mehr ändert. Darum ist die App hier so hoch wie der ganze Bildschirm und liegt als normaler Inhalt auf einer
+         etwas höheren Seite. Diese steht so weit geschoben, dass der obere Rand der App hinter der Uhrzeit liegt und der
+         untere hinter der Adresszeile.
+       - Ältere iPhones und Android: Den Streifen färbt das Handy, und zwar so, wie die Seite es ihm sagt.
+       - Rechner: Es gibt keinen Streifen. -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FAE3BE">
-  <style>html,body{background-color:#FAE3BE}</style>
+  <style>
+    html,body{background-color:#FAE3BE}
+    .ganz{overscroll-behavior:none}
+    .ganz body{position:relative!important;overflow:visible!important;touch-action:none!important;height:var(--hoehe)!important;margin:var(--ueber) 0 var(--unter)!important}
+    .ganz flutter-view{overflow:clip!important}
+    .ganz #startbild{position:absolute!important}
+    /* Schon ein einziges festgestecktes Teil am Rand genügt, und Safari malt wieder den Streifen. Flutter legt unsichtbare Zeilen
+       zum Messen an, die sehr lang sind: Rechts angelegt machen sie die Seite nicht breiter. */
+    .ganz body>[style*="fixed"]:not(#startbild){position:absolute!important;left:auto!important;right:0!important}
+    .ganz body [style*="fixed"]:not(#startbild){position:absolute!important}
+  </style>
   <script>
     var babyliebeBildschirm = (function () {
-      var kopf = document.head, leiste = kopf.querySelector('meta[name="theme-color"]');
-      // Flutter ersetzt beim Start die Angabe von oben durch eine eigene ohne „cover“.
+      var kopf = document.head, seite = document.documentElement, leiste = kopf.querySelector('meta[name="theme-color"]');
+      var sicht = window.visualViewport, iphone = /iPhone|iPod/.test(navigator.userAgent);
+      var ganz = iphone && !!sicht && CSS.supports('animation-timeline', 'scroll()');
+      // Platz über und unter der App in der Farbe ihres Randes, falls die Leisten von Safari höher sind als gedacht.
+      var UEBER = 120, UNTER = 240;
+      // So hoch ist der Streifen mit der Uhrzeit, je nach Höhe des Bildschirms. Safari verrät es der Seite nicht.
+      var UHR = { 693: 48, 812: 50, 844: 47, 852: 59, 874: 62, 896: 48, 912: 68, 926: 47, 932: 59, 956: 62 };
+      var probe, melder, nachOben, zuletzt = '', form = '', lage, frei, dunkel = false;
+
+      // Flutter ersetzt beim Start die Angabe von oben durch eine eigene ohne „cover“. Mit „maximum-scale=1“ vergrößert Safari
+      // beim Tippen in ein Feld nicht die ganze Seite.
       new MutationObserver(function () {
         var m = kopf.querySelector('meta[name="viewport"]');
-        if (m && m.content.indexOf('viewport-fit') < 0) m.content += ', viewport-fit=cover';
+        if (m && m.content.indexOf('viewport-fit') < 0) m.content = 'width=device-width, initial-scale=1, ' + (iphone ? 'maximum-scale=1, ' : '') + 'viewport-fit=cover';
       }).observe(kopf, { childList: true });
+
+      // Ränder, die der Browser selbst nennt: oben, rechts, unten, links.
+      function genannt() {
+        if (!probe) {
+          if (!document.body) return [0, 0, 0, 0];
+          probe = document.createElement('div');
+          probe.style.cssText = 'position:absolute;top:0;left:0;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';
+          document.body.append(probe);
+          new ResizeObserver(neu).observe(probe);
+        }
+        var s = getComputedStyle(probe);
+        return [s.paddingTop, s.paddingRight, s.paddingBottom, s.paddingLeft].map(function (x) { return parseFloat(x) || 0; });
+      }
+      function hochkant() { return window.orientation === undefined ? innerWidth < innerHeight : Math.abs(window.orientation) !== 90; }
+      function bildschirm() { return hochkant() ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height); }
+      function tippt() { return /INPUT|TEXTAREA/.test((document.activeElement || {}).tagName); }
+      // So viel vom Bildschirm bedecken die Leisten von Safari. Die Tastatur zählt nicht mit, die kennt Flutter selbst.
+      function verdeckt() {
+        if (!frei || lage !== hochkant() || !tippt()) { lage = hochkant(); frei = innerHeight; }
+        return Math.max(0, bildschirm() - frei);
+      }
+      // So viel davon liegt über dem sichtbaren Teil der Seite.
+      function darueber() {
+        var hoehe = bildschirm(), aussen = verdeckt(), oben = genannt()[0];
+        if (oben > aussen) return 0;
+        if (!hochkant()) return aussen;
+        return Math.min(aussen, UHR[hoehe] || (hoehe / Math.min(screen.width, screen.height) < 2 ? 20 : 62));
+      }
+
+      function halten() {
+        var fehlt = UEBER + darueber() - sicht.pageTop;
+        if (Math.abs(fehlt) > 1) scrollBy(0, fehlt);
+      }
+      function neu() {
+        if (ganz) {
+          seite.style.setProperty('--hoehe', bildschirm() + 'px');
+          halten();
+          // Beim Drehen kennt Safari die neue Höhe manchmal erst nach seiner Meldung. Dann misst Flutter noch einmal.
+          var jetzige = [innerWidth, bildschirm(), darueber()].join();
+          if (form && form !== jetzige) sicht.dispatchEvent(new Event('resize'));
+          form = jetzige;
+        }
+        if (!melder) return;
+        var r = genannt(), aussen = verdeckt(), oben = r[0], unten = r[2];
+        if (ganz) {
+          var d = darueber();
+          oben = d || oben;
+          unten += aussen - d;
+        } else if (aussen > oben - 1) {
+          // Manche iPhones nennen den Rand oben auch dann, wenn die Seite schon unter dem Streifen beginnt.
+          oben = 0;
+        }
+        var jetzt = [oben, r[1], unten, r[3]];
+        if (jetzt.join() === zuletzt) return;
+        zuletzt = jetzt.join();
+        melder.apply(null, jetzt);
+      }
+
+      if (ganz) {
+        seite.classList.add('ganz');
+        seite.style.setProperty('--ueber', UEBER + 'px');
+        seite.style.setProperty('--unter', UNTER + 'px');
+        seite.style.setProperty('--hoehe', bildschirm() + 'px');
+        history.scrollRestoration = 'manual';
+        // Flutter misst die Seite an zwei Stellen. Beide nennen hier die Höhe des ganzen Bildschirms, bei offener Tastatur
+        // den Teil darüber.
+        Object.defineProperty(seite, 'clientHeight', { configurable: true, get: bildschirm });
+        var sichtbar = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(sicht), 'height').get;
+        Object.defineProperty(sicht, 'height', { configurable: true, get: function () { return darueber() + sichtbar.call(sicht); } });
+
+        var bewegt = Date.now();
+        // Ein Tipp auf die Uhrzeit bringt am iPhone jede Seite nach ganz oben. Safari schiebt dabei nur die Hülle: Die kommt
+        // sofort zurück, und die App rollt dafür ihre offene Seite nach oben. Anders als beim Drehen, beim Tippen in ein Feld
+        // oder beim Wischen hat sich vorher nichts anderes getan.
+        addEventListener('scroll', function () {
+          var tipp = nachOben && Date.now() - bewegt > 900 && sicht.pageTop < UEBER + darueber() - 1;
+          if (tipp) bewegt = Date.now();
+          halten();
+          if (tipp) nachOben();
+        }, { passive: true });
+        sicht.addEventListener('scroll', halten);
+        ['touchstart', 'touchend', 'touchcancel'].forEach(function (was) {
+          addEventListener(was, function () { bewegt = Date.now(); }, { capture: true, passive: true });
+        });
+        ['DOMContentLoaded', 'load', 'pageshow', 'resize', 'orientationchange', 'focusin', 'focusout', 'visibilitychange'].forEach(function (was) {
+          addEventListener(was, function () {
+            bewegt = Date.now();
+            neu();
+            [60, 200, 500, 1000].forEach(function (ms) { setTimeout(neu, ms); });
+          }, true);
+        });
+      } else {
+        addEventListener('resize', neu);
+      }
+
       return {
+        neu: neu,
         // Ältere iPhones und Android lesen „theme-color“, neuere iPhones die Hintergrundfarbe.
         farben: function (oben, unten) {
           leiste.content = oben;
-          var seite = document.documentElement.style;
-          seite.backgroundColor = document.body.style.backgroundColor = oben;
-          seite.backgroundImage = 'linear-gradient(' + oben + ' 50%,' + unten + ' 50%)';
+          seite.style.backgroundColor = document.body.style.backgroundColor = oben;
+          seite.style.backgroundImage = 'linear-gradient(' + oben + ' 50%,' + unten + ' 50%)';
+          // Ob die Uhrzeit schwarz oder weiß ist, entscheidet Safari nach dieser Farbe, aber nur, wenn sich die Seite bewegt.
+          // Wechselt sie zwischen hell und dunkel, rückt die Seite darum kurz um zwei Punkte; halten() holt sie sofort zurück.
+          var z = parseInt(oben.slice(1), 16), nacht = ((z >> 16) * 299 + (z >> 8 & 255) * 587 + (z & 255) * 114) / 1000 < 128;
+          if (ganz && nacht !== dunkel) scrollBy(0, 2);
+          dunkel = nacht;
         },
-        // Meldet, wie weit Kamera, Uhrzeit und der Strich unten in die Seite ragen, auch nach dem Drehen.
-        raender: function (melde) {
-          var m = document.createElement('div');
-          m.style.cssText = 'position:fixed;inset:0;visibility:hidden;pointer-events:none;box-sizing:border-box;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';
-          document.body.append(m);
-          new ResizeObserver(function () {
-            var s = getComputedStyle(m), oben = parseFloat(s.paddingTop) || 0;
-            var ganz = innerHeight > innerWidth ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
-            // Manche iPhones nennen den Rand oben auch dann, wenn die Seite schon unter dem Streifen beginnt.
-            if (ganz - innerHeight > oben - 1) oben = 0;
-            melde(oben, parseFloat(s.paddingRight) || 0, parseFloat(s.paddingBottom) || 0, parseFloat(s.paddingLeft) || 0);
-          }).observe(m);
+        // Meldet, wie weit Uhrzeit, Kamera und die Leisten unten in die App ragen, auch nach dem Drehen.
+        raender: function (melde, oben) {
+          melder = melde;
+          nachOben = oben;
+          zuletzt = '';
+          neu();
         }
       };
     })();
@@ -81,6 +199,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>babyliebeBildschirm.neu();</script>
   <!-- Startbild beim Laden (Zeichen aus assets/brand/zeichen.svg); flutter_bootstrap.js entfernt es -->
   <div id="startbild" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 74% 30%,#FFF7F2 0,#FFF7F200 46%),radial-gradient(circle at -12% 50%,#FEC1BE 0,#FEC1BE00 55%),radial-gradient(circle at 108% 98%,#C8D1F6 0,#C8D1F600 60%),linear-gradient(#FAE3BE,#FBD8C1 42%,#E1D5F1)">
     <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644 829" height="96"><path fill="#109CA8" fill-rule="evenodd" d="M0,507L0,94.5A94.5,94.5 0 0 1 189,94.5L189,213.8A322,322 0 1 1 0,507ZM136,510A198,198 0 1 0 532,510A198,198 0 1 0 136,510Z"/><path fill="#109CA8" d="M460.6,659C462.1,656.3 463.8,654.6 465.6,651.8C467.5,649 469.7,645.4 471.7,642.1C473.7,638.8 475.8,635.4 477.7,632C479.6,628.6 481.6,625.4 483.4,622C485.2,618.6 487,615.2 488.7,611.8C490.4,608.4 492.2,605.1 493.8,601.7C495.4,598.3 497,595 498.2,591.5C499.4,588 500.6,584.3 500.9,580.8C501.2,577.3 501.2,573.5 500.1,570.5C499,567.5 496.9,564.4 494.4,562.8C491.9,561.1 488.2,560.4 485,560.6C481.8,560.8 478.3,562.5 475.1,564.2C471.9,565.9 468.9,568.5 465.8,570.9C462.8,573.3 459.8,576 456.8,578.5C453.8,581 450.8,583.5 447.8,585.8C444.8,588.1 441.8,590.4 438.7,592.5C435.6,594.6 432.6,596.6 429.4,598.5C426.2,600.4 423,602.1 419.7,603.7C416.4,605.3 413,606.8 409.5,608C406,609.2 402.4,610.3 398.7,611.2C395,612.1 391.1,612.8 387.3,613.4C383.5,614 379.6,614.5 375.7,614.9C371.8,615.3 367.7,615.5 363.8,615.6C359.9,615.7 355.9,615.6 352.1,615.3C348.3,615 344.5,614.6 340.8,614C337.1,613.4 333.3,612.7 329.7,611.7C326.1,610.7 322.6,609.5 319.1,608.1C315.6,606.7 312.2,605 308.8,603.4C305.4,601.8 302.2,600.1 298.8,598.5C295.4,596.9 292.1,595.2 288.7,593.6C285.3,592 282,590.3 278.7,588.6C275.4,586.9 272.1,585.3 268.8,583.6C265.5,581.9 262.2,580.1 258.9,578.4C255.6,576.7 252.3,574.9 249,573.3C245.7,571.7 242.3,570.2 238.9,568.8C235.5,567.4 232,566.1 228.5,564.9C225,563.7 221.3,562.6 217.7,561.8C214,561 210.2,560.3 206.6,560.2C203,560.1 199.1,560.1 195.9,561.2C192.7,562.3 189.6,564.2 187.6,566.6C185.6,569 184.5,572.4 184.2,575.6C183.9,578.8 184.9,582.6 186,586C187.1,589.4 188.8,592.8 190.6,596.1C192.4,599.4 194.6,602.7 196.7,605.9C198.8,609.1 201.1,612.3 203.4,615.4C205.7,618.5 208.2,621.6 210.7,624.6C213.2,627.6 215.9,630.5 218.6,633.4C221.3,636.3 224,639.1 226.8,641.9C229.6,644.7 232.3,647.5 235.2,650.1C238.1,652.7 241,655.3 244,657.7C247,660.1 249.9,662.4 253,664.6C256.1,666.8 259.2,668.9 262.3,671C265.4,673.1 268.7,675 271.9,677C275.1,679 278.4,680.9 281.6,682.7C284.9,684.6 288.1,686.4 291.4,688.1C294.7,689.8 298.1,691.5 301.5,693.1C304.9,694.7 308.3,696.3 311.7,697.8C315.1,699.3 318.9,700.8 321.9,701.9C324.9,703 327,703.1 329.7,704.5C332.4,705.9 334.6,706.9 338.3,710C342,713.1 347.4,716.6 351.6,723.3C355.8,730 355.9,746.9 363.7,750.2C371.5,753.5 386.9,746.4 398.2,743.3C409.5,740.2 420.6,736.3 431.3,731.6C442,726.9 458.4,722.7 462.3,715.2C466.2,707.7 455.6,694.6 454.7,686.7C453.8,678.8 455.7,672.5 456.7,667.9C457.7,663.3 459.1,661.7 460.6,659Z"/><circle cx="390" cy="495" r="89" fill="#E06688"/></svg>
